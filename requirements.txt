@@ -3,6 +3,7 @@ torch>=2.1
 
 # Identification / optimization
 scipy>=1.10
+numba>=0.58
 
 # Simulation / training utilities
 tqdm>=4.66

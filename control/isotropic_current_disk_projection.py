@@ -55,7 +55,9 @@ def project_voltage(request, estimated, motor, *, dt, vdc, predicted_current_lim
     offset, gain = current_voltage_map(estimated, motor, dt)
     square_gain = gain.T@gain
     magnitude_squared = float(np.trace(square_gain)/2)
-    if magnitude_squared <= 0 or not np.allclose(square_gain, np.eye(2)*magnitude_squared, rtol=1e-10, atol=1e-20):
+    # Orthogonal gain columns have zero dot product up to roundoff on the Gram matrix scale.
+    roundoff = 32 * np.finfo(float).eps * magnitude_squared
+    if magnitude_squared <= 0 or not np.allclose(square_gain, np.eye(2)*magnitude_squared, rtol=1e-10, atol=roundoff):
         raise ValueError("isotropic gain required: do not approximate an anisotropic ellipse as a disk")
     center = -np.linalg.solve(gain, offset)
     limit = .95*vdc/math.sqrt(3.)
