@@ -9,3 +9,6 @@
 *.svg text eol=lf
 *.docx binary
 *.pth binary
+
+# Frozen experiment reports hash the original bundle bytes.
+config/air56b2_fidelity_bundle.json text eol=crlf

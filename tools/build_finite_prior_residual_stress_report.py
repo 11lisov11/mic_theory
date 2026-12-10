@@ -8,9 +8,10 @@ import sys
 
 sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 from tools.study_finite_prior_residual_stress import analyze
+from tools.study_current_only_speed_loop import DEFAULT_BUNDLE
 
 
-def verify(directory, training, bundle=Path("C:/mic_practice/artifacts/air56b2_fidelity_bundle.json")):
+def verify(directory, training, bundle=DEFAULT_BUNDLE):
     path = directory/"results.json"
     data = json.loads(path.read_text(encoding="utf-8"))
     analysis = json.loads((directory/"analysis.json").read_text(encoding="utf-8"))

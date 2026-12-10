@@ -7,7 +7,6 @@ import csv
 from concurrent.futures import ProcessPoolExecutor
 from dataclasses import asdict, replace
 import hashlib
-import importlib.util
 import json
 import math
 import os
@@ -30,10 +29,8 @@ from control.current_only_speed_foc import CurrentOnlySpeedFOC, SpeedFocConfig
 from control.innovation_load_gate import InnovationLoadGate
 
 
-PRACTICE = Path("C:/mic_practice")
-SOURCE = PRACTICE / "research/mic_ai_theory/snh_pwm/source"
-PLANT_SOURCE = SOURCE / "models/induction_motor_current_flux_rk4.py"
-DEFAULT_BUNDLE = PRACTICE / "artifacts/air56b2_fidelity_bundle.json"
+PLANT_SOURCE = ROOT / "models/induction_motor_current_flux_rk4.py"
+DEFAULT_BUNDLE = ROOT / "config/air56b2_fidelity_bundle.json"
 METHODS = ("isotropic_ekf", "diagonal_ekf", "full_covariance_ekf", "full_covariance_load_ff")
 ADAPTIVE_METHODS = ("fixed_load_q_001", "fixed_load_q_01", "coherence_load_gate", "energy_load_gate",
                     "coherence_bounded_gate", "energy_bounded_gate", "fixed_load_q_0001")
@@ -43,13 +40,8 @@ DT = 1.0e-4
 
 
 def load_plant_module():
-    name = "mic_speed_study_independent_plant"
-    if name not in sys.modules:
-        spec = importlib.util.spec_from_file_location(name, PLANT_SOURCE)
-        module = importlib.util.module_from_spec(spec)
-        sys.modules[name] = module
-        spec.loader.exec_module(module)
-    return sys.modules[name]
+    from models import induction_motor_current_flux_rk4
+    return induction_motor_current_flux_rk4
 
 
 def source_hashes() -> dict[str, str]:
