@@ -32,6 +32,7 @@ from safety.ai_pwm_gateway import (
     GatewayLimits,
     has_direct_leg_transition,
     has_shoot_through,
+    nearest_zero_vector,
     transition_waveform,
 )
 from tools.run_safe_neural_horizon_pwm_study import pareto_front, run_fault_injection_matrix, run_matrix, run_study
@@ -46,6 +47,7 @@ from tools.check_safe_neural_horizon_pwm_baselines import analyze_baselines
 from tools.check_safe_neural_horizon_pwm_release import MC_SMOKE_REQUIRED_CONTROLLERS, analyze_release
 from tools.check_safe_neural_horizon_pwm_novelty import COMPARISON_CONTROLLERS, analyze_novelty
 from tools.check_safe_neural_horizon_pwm_theory import analyze_theory
+from tools.analyze_safe_neural_horizon_pwm_revalidation import analyze_payload as analyze_long_revalidation
 from tools.build_safe_neural_horizon_pwm_figures import build_figures
 
 
@@ -234,9 +236,21 @@ def test_gateway_soft_fault_falls_back_without_latching() -> None:
     )
     assert soft.accepted is False
     assert soft.pwm_enabled is True
-    assert soft.vector_id == 4
+    assert soft.vector_id == nearest_zero_vector(4)
     assert soft.fault_latched is False
     assert FaultFlag.CURRENT_SOFT_FAULT in soft.fault_flags
+
+
+def test_gateway_soft_current_fallback_uses_zero_voltage_vector() -> None:
+    for initial in range(8):
+        gateway = AIPwmSafetyGateway(GatewayLimits(i_soft_a=1.0, i_trip_a=4.0), initial_vector_id=initial)
+        decision = gateway.evaluate(
+            AIPwmRequest(3, 100e-6, 0.9, 1.1, 0.5, 300.0, 40.0, 0.1)
+        )
+        assert decision.vector_id in (0, 7)
+        assert decision.vector_id == gateway.current_vector_id
+        assert decision.pwm_enabled is True
+        assert decision.fault_latched is False
 
 
 def test_controller_step_uses_gateway_and_returns_safe_decision() -> None:
@@ -525,6 +539,52 @@ def test_controller_h4_sequence_selection_is_bounded() -> None:
     assert math.isfinite(metrics["cost"])
 
 
+def test_feedback_override_is_recorded_once_and_reported_as_used() -> None:
+    motor = _motor_params()
+    inverter = _inverter_params()
+    gateway = AIPwmSafetyGateway(GatewayLimits(i_soft_a=20.0, i_trip_a=30.0, vdc_max_v=500.0))
+    controller = SafeNeuralHorizonPwmController(motor, inverter, gateway)
+    assert controller.feedback_policy.step_count == 0
+    result = controller.step(
+        omega_ref=20.0,
+        load_torque_nm=0.0,
+        measured_state=AlphaBetaMotorState(),
+        feedback_requested_override=True,
+    )
+    assert result.feedback_requested is True
+    assert controller.feedback_policy.step_count == 1
+    assert controller.feedback_policy.feedback_count == 1
+
+
+def test_neural_cost_shaper_receives_actual_current_ratio() -> None:
+    motor = _motor_params()
+    inverter = _inverter_params()
+    gateway = AIPwmSafetyGateway(GatewayLimits(i_soft_a=20.0, i_trip_a=30.0, vdc_max_v=500.0))
+    controller = SafeNeuralHorizonPwmController(
+        motor,
+        inverter,
+        gateway,
+        NeuralHorizonConfig(horizon=1, dt_s=inverter.t_pwm_s, max_branching=2),
+    )
+    state = AlphaBetaMotorState(psi_s_alpha=0.25, psi_r_alpha=0.04, omega_m=15.0)
+    _, metrics = controller._score_sequence(
+        (1,),
+        state=state,
+        omega_ref=30.0,
+        torque_ref=0.5,
+        load_torque_nm=0.1,
+        feedback_requested=False,
+    )
+    expected = AlphaBetaInductionMotorModel(motor, state).currents().stator_abs / motor.i_limit
+    assert metrics["current_ratio"] == expected
+    assert metrics["current_ratio"] > 0.0
+    assert metrics["robust_peak_i"] >= metrics["peak_i"]
+    assert metrics["planning_i_limit"] < gateway.limits.i_soft_a
+    assert metrics["risk"] == metrics["model_risk"]
+    assert metrics["composite_risk"] == metrics["model_risk"] + metrics["current_risk"]
+    assert 0.0 <= metrics["model_risk"] <= 1.0
+
+
 def test_controller_reports_applied_losses_after_gateway_disable() -> None:
     motor = _motor_params()
     inverter = _inverter_params()
@@ -597,13 +657,33 @@ def test_safe_neural_horizon_pwm_study_quick_smoke() -> None:
     controllers = payload["controllers"]
     assert "safe_neural_horizon_pwm_h2" in controllers
     assert "pareto_front" in payload
+    assert payload["paired_trial_seeds"] is True
+    assert payload["simulated_duration_s"] == 40 * _inverter_params().t_pwm_s
+    assert payload["dynamic_duration_gate_pass"] is False
+    effect = payload["paired_effects_vs_foc_svm"]["safe_neural_horizon_pwm_h2"]
+    assert effect["trial_count"] == 2
+    assert effect["metrics"]["mean_abs_speed_error"]["count"] == 2.0
+    assert math.isfinite(effect["metrics"]["mean_abs_speed_error"]["ci95_normal_low"])
     for metrics in controllers.values():
         assert metrics["safety_violations"]["worst"] == 0.0
+        assert metrics["feedback_decision_mismatch_count"]["worst"] == 0.0
+        assert "fault_oc_fault_steps" in metrics
+        assert "fault_latch_events" in metrics
+
+    rs_means = {metrics["randomized_rs_ohm"]["mean"] for metrics in controllers.values()}
+    rr_means = {metrics["randomized_rr_ohm"]["mean"] for metrics in controllers.values()}
+    assert len(rs_means) == 1
+    assert len(rr_means) == 1
 
 
 def test_safe_neural_horizon_pwm_matrix_smoke() -> None:
     payload = run_matrix(mc=1, steps=20, seed=5, quick=True, scenarios=["start_no_load"], include_ablation=True)
     assert payload["hardware_claim"] is False
+    assert payload["comparison_design"] == "paired_common_random_numbers"
+    assert payload["mechanical_dynamics_claim_supported"] is False
+    effect = payload["paired_effects_vs_foc_svm"]["start_no_load"]["safe_neural_horizon_pwm_h2"]
+    assert effect["baseline"] == "foc_svm_key_baseline"
+    assert effect["delta_definition"].startswith("controller_minus_baseline")
     assert payload["fault_injection"]["all_gateway_cases_no_shoot_through"] is True
     assert payload["fault_injection"]["raw_shoot_through_detector_triggered"] is True
     scenario = payload["matrix"]["start_no_load"]
@@ -617,6 +697,47 @@ def test_safe_neural_horizon_pwm_matrix_smoke() -> None:
     assert "safe_neural_horizon_pwm_h2" in scenario
     assert scenario["safe_neural_horizon_pwm_h2"]["safety_violations"]["worst"] == 0.0
     assert payload["ablation"]["pareto_front"]
+
+
+def test_parallel_matrix_matches_serial_matrix() -> None:
+    serial = run_matrix(
+        mc=2,
+        steps=8,
+        seed=19,
+        quick=True,
+        scenarios=["load_step"],
+        include_ablation=False,
+        workers=1,
+    )
+    parallel = run_matrix(
+        mc=2,
+        steps=8,
+        seed=19,
+        quick=True,
+        scenarios=["load_step"],
+        include_ablation=False,
+        workers=2,
+    )
+    serial["workers"] = parallel["workers"]
+    assert serial == parallel
+
+
+def test_long_revalidation_audit_rejects_short_smoke_matrix() -> None:
+    payload = run_matrix(
+        mc=1,
+        steps=8,
+        seed=23,
+        quick=True,
+        scenarios=["load_step"],
+        include_ablation=False,
+    )
+    audit = analyze_long_revalidation(payload)
+    assert audit["host_long_horizon_ready"] is False
+    assert audit["hardware_ready"] is False
+    assert audit["universal_superiority_supported"] is False
+    assert "all_required_scenarios_present" in audit["failures"]
+    assert "mc_trials_at_least_30" in audit["failures"]
+    assert "duration_at_least_0p2s" in audit["failures"]
 
 
 def test_gateway_fault_injection_matrix_summary() -> None:

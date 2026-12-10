@@ -30,6 +30,9 @@ class NeuralHorizonConfig:
     speed_weight: float = 1.0
     torque_weight: float = 0.7
     current_weight: float = 0.08
+    current_uncertainty_gain: float = 0.25
+    planning_current_margin: float = 0.9
+    current_barrier_weight: float = 25.0
     switching_weight: float = 0.025
     loss_weight: float = 0.002
     thermal_weight: float = 0.01
@@ -142,17 +145,28 @@ class EventTriggeredFeedbackPolicy:
     def usage_ratio(self) -> float:
         return self.feedback_count / max(self.step_count, 1)
 
-    def should_sample(self, *, speed_error: float, uncertainty: float, residual_norm: float) -> bool:
-        self.step_count += 1
-        periodic = self.step_count % max(int(self.cfg.feedback_base_period_steps), 1) == 0
+    def evaluate(self, *, speed_error: float, uncertainty: float, residual_norm: float) -> bool:
+        next_step = self.step_count + 1
+        periodic = next_step % max(int(self.cfg.feedback_base_period_steps), 1) == 0
         event = (
             abs(float(speed_error)) >= float(self.cfg.feedback_error_threshold_rad_s)
             or float(uncertainty) >= float(self.cfg.feedback_uncertainty_threshold)
             or float(residual_norm) >= 0.5
         )
-        out = periodic or event
-        if out:
+        return periodic or event
+
+    def record(self, used: bool) -> None:
+        self.step_count += 1
+        if bool(used):
             self.feedback_count += 1
+
+    def should_sample(self, *, speed_error: float, uncertainty: float, residual_norm: float) -> bool:
+        out = self.evaluate(
+            speed_error=speed_error,
+            uncertainty=uncertainty,
+            residual_norm=residual_norm,
+        )
+        self.record(out)
         return out
 
 
@@ -250,7 +264,8 @@ class SafeNeuralHorizonPwmController:
         flux_error_total = 0.0
 
         speed_norm = abs(float(omega_ref) - float(state.omega_m)) / max(abs(float(omega_ref)), 1.0)
-        current_ratio = 0.0
+        state_current = model.currents(state).stator_abs
+        current_ratio = state_current / max(float(self.motor_params.i_limit), 1.0e-9)
         temp_ratio = max(0.0, (self.tj_c - self.inverter_params.ambient_c) / max(self.cfg.temp_trip_c, 1.0))
         shape = self.shaper.shape((speed_norm, current_ratio, self.twin.uncertainty, temp_ratio))
 
@@ -286,21 +301,27 @@ class SafeNeuralHorizonPwmController:
         speed_error = abs(float(omega_ref) - local_state.omega_m)
         torque_error = abs(torque_ref - torque_last)
         current_mean = total_current / n
-        risk = self.twin.uncertainty
+        model_risk = min(1.0, self.twin.uncertainty + 0.35 * self.twin.residual_norm)
+        robust_peak_i = peak_i * (1.0 + self.cfg.current_uncertainty_gain * self.twin.uncertainty)
+        planning_i_limit = self.cfg.planning_current_margin * float(self.gateway.limits.i_soft_a)
+        current_excess = max(0.0, robust_peak_i - planning_i_limit)
+        current_risk = 0.0
         if self.motor_params.i_limit > 0.0:
-            risk += max(0.0, peak_i / self.motor_params.i_limit - 0.8)
+            current_risk = max(0.0, robust_peak_i / self.motor_params.i_limit - 0.8)
+        composite_risk = model_risk + current_risk
         feedback_penalty = 1.0 if feedback_requested else 0.0
 
         cost = (
             self.cfg.speed_weight * shape["speed"] * speed_error
             + self.cfg.torque_weight * torque_error
             + self.cfg.current_weight * shape["current"] * current_mean
+            + self.cfg.current_barrier_weight * current_excess * current_excess
             + self.cfg.flux_weight * (flux_error_total / n)
             + self.cfg.switching_weight * shape["switching"] * total_switch
             + self.cfg.loss_weight * total_loss
             + self.cfg.torque_ripple_weight * total_ripple
             + self.cfg.feedback_weight * feedback_penalty
-            + self.cfg.risk_weight * shape["risk"] * risk
+            + self.cfg.risk_weight * shape["risk"] * composite_risk
             + self.cfg.thermal_weight * shape["thermal"] * max(0.0, self.tj_c - self.inverter_params.ambient_c)
             + 1.0e-4 * cmv_abs
         )
@@ -309,11 +330,18 @@ class SafeNeuralHorizonPwmController:
             "torque_error": float(torque_error),
             "current_mean": float(current_mean),
             "peak_i": float(peak_i),
+            "robust_peak_i": float(robust_peak_i),
+            "planning_i_limit": float(planning_i_limit),
+            "current_barrier": float(current_excess),
             "switch_events": float(total_switch),
             "loss_w": float(total_loss),
             "torque_ripple_proxy": float(total_ripple),
             "flux_error": float(flux_error_total / n),
-            "risk": float(risk),
+            "risk": float(model_risk),
+            "model_risk": float(model_risk),
+            "current_risk": float(current_risk),
+            "composite_risk": float(composite_risk),
+            "current_ratio": float(current_ratio),
             "feedback_usage_ratio": float(self.feedback_policy.usage_ratio),
         }
 
@@ -348,6 +376,14 @@ class SafeNeuralHorizonPwmController:
         best_metrics["torque_ref"] = float(torque_ref)
         return best_sequence, best_metrics
 
+    def feedback_needed(self, *, omega_ref: float) -> bool:
+        speed_error = float(omega_ref) - float(self.twin.state_hat.omega_m)
+        return self.feedback_policy.evaluate(
+            speed_error=speed_error,
+            uncertainty=self.twin.uncertainty,
+            residual_norm=self.twin.residual_norm,
+        )
+
     def step(
         self,
         *,
@@ -356,6 +392,7 @@ class SafeNeuralHorizonPwmController:
         measured_state: AlphaBetaMotorState | None = None,
         measured_i_abs: float = 0.0,
         vdc: float | None = None,
+        feedback_requested_override: bool | None = None,
     ) -> ControllerStepResult:
         if measured_state is not None:
             self.twin.correct(measured_state)
@@ -365,12 +402,16 @@ class SafeNeuralHorizonPwmController:
         omega_e_cmd = float(self.motor_params.p) * float(omega_ref)
         self.theta_cmd = (self.theta_cmd + omega_e_cmd * float(self.cfg.dt_s)) % (2.0 * math.pi)
 
-        speed_error = float(omega_ref) - float(self.twin.state_hat.omega_m)
-        feedback_requested = self.feedback_policy.should_sample(
-            speed_error=speed_error,
-            uncertainty=self.twin.uncertainty,
-            residual_norm=self.twin.residual_norm,
-        )
+        if feedback_requested_override is None:
+            speed_error = float(omega_ref) - float(self.twin.state_hat.omega_m)
+            feedback_requested = self.feedback_policy.should_sample(
+                speed_error=speed_error,
+                uncertainty=self.twin.uncertainty,
+                residual_norm=self.twin.residual_norm,
+            )
+        else:
+            feedback_requested = bool(feedback_requested_override)
+            self.feedback_policy.record(feedback_requested)
         sequence, metrics = self.select_sequence(
             omega_ref=omega_ref,
             load_torque_nm=load_torque_nm,
@@ -385,6 +426,9 @@ class SafeNeuralHorizonPwmController:
             self.cfg.dt_s,
         )
         confidence = max(float(self.cfg.confidence_floor), self.twin.confidence())
+        robust_predicted_i_abs = predicted_i_abs * (
+            1.0 + self.cfg.current_uncertainty_gain * self.twin.uncertainty
+        )
         predicted_risk = float(metrics.get("risk", self.twin.uncertainty))
         prev_vector_id = self.gateway.current_vector_id
         pre_apply_currents = AlphaBetaInductionMotorModel(
@@ -396,7 +440,7 @@ class SafeNeuralHorizonPwmController:
                 vector_id=vector_id,
                 dwell_s=self.cfg.dt_s,
                 confidence=confidence,
-                predicted_i_abs=predicted_i_abs,
+                predicted_i_abs=robust_predicted_i_abs,
                 measured_i_abs=measured_i_abs,
                 vdc=float(self.inverter_params.Vdc if vdc is None else vdc),
                 tj_c=self.tj_c,
@@ -440,6 +484,8 @@ class SafeNeuralHorizonPwmController:
                 "loss_w": applied_loss_w,
                 "switch_events": applied_switch_events,
                 "predicted_torque": float(predicted_torque),
+                "predicted_i_abs_nominal": float(predicted_i_abs),
+                "predicted_i_abs_robust": float(robust_predicted_i_abs),
                 "accepted": 1.0 if decision.accepted else 0.0,
                 "fault_flags": float(int(decision.fault_flags)),
                 "tj_c": float(self.tj_c),
@@ -450,7 +496,7 @@ class SafeNeuralHorizonPwmController:
             vector_id=applied_vector,
             feedback_requested=feedback_requested,
             confidence=confidence,
-            predicted_i_abs=float(predicted_i_abs),
+            predicted_i_abs=float(robust_predicted_i_abs),
             predicted_risk=predicted_risk,
             metrics=metrics,
         )

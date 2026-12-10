@@ -1,0 +1,2533 @@
+{
+  "status": "synthetic_current_residual_only",
+  "root_seed": 20261005,
+  "splits": 20,
+  "train": 100,
+  "calibration": 200,
+  "test": 300,
+  "ood": 60,
+  "steps": 40,
+  "burn_in": 20,
+  "alpha": 0.05,
+  "methods": [
+    "raw_global",
+    "sectorwise",
+    "c6_current",
+    "continuous_current",
+    "c6_voltage"
+  ],
+  "rows": [
+    {
+      "split": 0,
+      "method": "raw_global",
+      "coverage": 0.9466666666666667,
+      "covered": 284,
+      "area": 0.009479002423503908,
+      "ood_coverage": 0.9833333333333333,
+      "tube": {
+        "method": "raw_global",
+        "alpha": 0.05,
+        "quantile": 2.692971944493663,
+        "rank": 191,
+        "scales": {
+          "0": [
+            0.017926989149150228,
+            0.01822768981557168
+          ]
+        }
+      },
+      "split_seed_digest": "5c781723ca04fd26fde65b03dbfdb78e9f2124bba26910b2f184d9dd9bc500d8"
+    },
+    {
+      "split": 0,
+      "method": "sectorwise",
+      "coverage": 0.9366666666666666,
+      "covered": 281,
+      "area": 0.009141435143355588,
+      "ood_coverage": 0.9666666666666667,
+      "tube": {
+        "method": "sectorwise",
+        "alpha": 0.05,
+        "quantile": 2.661385645273507,
+        "rank": 191,
+        "scales": {
+          "0": [
+            0.01827968336635649,
+            0.018546842440660804
+          ],
+          "1": [
+            0.018252634223175745,
+            0.01841157698420394
+          ],
+          "2": [
+            0.01718496186019908,
+            0.018392185786720597
+          ],
+          "3": [
+            0.017655584183394333,
+            0.017222372916490956
+          ],
+          "4": [
+            0.01730535149982838,
+            0.018113506250994477
+          ],
+          "5": [
+            0.0184309895810122,
+            0.017507612441369065
+          ]
+        }
+      },
+      "split_seed_digest": "5c781723ca04fd26fde65b03dbfdb78e9f2124bba26910b2f184d9dd9bc500d8"
+    },
+    {
+      "split": 0,
+      "method": "c6_current",
+      "coverage": 0.9566666666666667,
+      "covered": 287,
+      "area": 0.00936138573562391,
+      "ood_coverage": 0.9833333333333333,
+      "tube": {
+        "method": "c6_current",
+        "alpha": 0.05,
+        "quantile": 2.694916792691752,
+        "rank": 191,
+        "scales": {
+          "0": [
+            0.01816911203204308,
+            0.017736001847591727
+          ]
+        }
+      },
+      "split_seed_digest": "5c781723ca04fd26fde65b03dbfdb78e9f2124bba26910b2f184d9dd9bc500d8"
+    },
+    {
+      "split": 0,
+      "method": "continuous_current",
+      "coverage": 0.9366666666666666,
+      "covered": 281,
+      "area": 0.008757997881538056,
+      "ood_coverage": 0.9666666666666667,
+      "tube": {
+        "method": "continuous_current",
+        "alpha": 0.05,
+        "quantile": 2.621401123054804,
+        "rank": 191,
+        "scales": {
+          "0": [
+            0.018063413599878553,
+            0.017639166353547422
+          ]
+        }
+      },
+      "split_seed_digest": "5c781723ca04fd26fde65b03dbfdb78e9f2124bba26910b2f184d9dd9bc500d8"
+    },
+    {
+      "split": 0,
+      "method": "c6_voltage",
+      "coverage": 0.9466666666666667,
+      "covered": 284,
+      "area": 0.00944380184154012,
+      "ood_coverage": 0.9833333333333333,
+      "tube": {
+        "method": "c6_voltage",
+        "alpha": 0.05,
+        "quantile": 2.7005423707196075,
+        "rank": 191,
+        "scales": {
+          "0": [
+            0.0180173841798542,
+            0.01796772715875372
+          ]
+        }
+      },
+      "split_seed_digest": "5c781723ca04fd26fde65b03dbfdb78e9f2124bba26910b2f184d9dd9bc500d8"
+    },
+    {
+      "split": 1,
+      "method": "raw_global",
+      "coverage": 0.94,
+      "covered": 282,
+      "area": 0.008752091508037756,
+      "ood_coverage": 0.9,
+      "tube": {
+        "method": "raw_global",
+        "alpha": 0.05,
+        "quantile": 2.6110218119977247,
+        "rank": 191,
+        "scales": {
+          "0": [
+            0.017670674977739248,
+            0.018162587515188282
+          ]
+        }
+      },
+      "split_seed_digest": "cac11bed92ea9fb1399d04c14210ab1036449a55ca9679944000a791e66d6f7c"
+    },
+    {
+      "split": 1,
+      "method": "sectorwise",
+      "coverage": 0.93,
+      "covered": 279,
+      "area": 0.008795673399165814,
+      "ood_coverage": 0.9166666666666666,
+      "tube": {
+        "method": "sectorwise",
+        "alpha": 0.05,
+        "quantile": 2.6158042237903145,
+        "rank": 191,
+        "scales": {
+          "0": [
+            0.016751724138514418,
+            0.01863419409211294
+          ],
+          "1": [
+            0.01835751190469271,
+            0.017380463528241876
+          ],
+          "2": [
+            0.017994006226631387,
+            0.017880990530584607
+          ],
+          "3": [
+            0.017660055362241318,
+            0.017836190408359327
+          ],
+          "4": [
+            0.01763445427171438,
+            0.019768390374149142
+          ],
+          "5": [
+            0.017310918182548693,
+            0.01797247468699144
+          ]
+        }
+      },
+      "split_seed_digest": "cac11bed92ea9fb1399d04c14210ab1036449a55ca9679944000a791e66d6f7c"
+    },
+    {
+      "split": 1,
+      "method": "c6_current",
+      "coverage": 0.9633333333333334,
+      "covered": 289,
+      "area": 0.009458011608486078,
+      "ood_coverage": 0.9166666666666666,
+      "tube": {
+        "method": "c6_current",
+        "alpha": 0.05,
+        "quantile": 2.7014593567627263,
+        "rank": 191,
+        "scales": {
+          "0": [
+            0.018028673215357633,
+            0.017971288185582492
+          ]
+        }
+      },
+      "split_seed_digest": "cac11bed92ea9fb1399d04c14210ab1036449a55ca9679944000a791e66d6f7c"
+    },
+    {
+      "split": 1,
+      "method": "continuous_current",
+      "coverage": 0.97,
+      "covered": 291,
+      "area": 0.00898527344019398,
+      "ood_coverage": 0.9,
+      "tube": {
+        "method": "continuous_current",
+        "alpha": 0.05,
+        "quantile": 2.629346586387706,
+        "rank": 191,
+        "scales": {
+          "0": [
+            0.018075661429130516,
+            0.01797551890737039
+          ]
+        }
+      },
+      "split_seed_digest": "cac11bed92ea9fb1399d04c14210ab1036449a55ca9679944000a791e66d6f7c"
+    },
+    {
+      "split": 1,
+      "method": "c6_voltage",
+      "coverage": 0.9666666666666667,
+      "covered": 290,
+      "area": 0.009532833819899207,
+      "ood_coverage": 0.95,
+      "tube": {
+        "method": "c6_voltage",
+        "alpha": 0.05,
+        "quantile": 2.7298301503921247,
+        "rank": 191,
+        "scales": {
+          "0": [
+            0.017982445729299176,
+            0.017784514767355587
+          ]
+        }
+      },
+      "split_seed_digest": "cac11bed92ea9fb1399d04c14210ab1036449a55ca9679944000a791e66d6f7c"
+    },
+    {
+      "split": 2,
+      "method": "raw_global",
+      "coverage": 0.9133333333333333,
+      "covered": 274,
+      "area": 0.008397042659183583,
+      "ood_coverage": 0.9166666666666666,
+      "tube": {
+        "method": "raw_global",
+        "alpha": 0.05,
+        "quantile": 2.607771863200407,
+        "rank": 191,
+        "scales": {
+          "0": [
+            0.017721469629701194,
+            0.017419169417144102
+          ]
+        }
+      },
+      "split_seed_digest": "04a020ca61cb6341c712eb2b97439914a5eb275cf1bfb78baa3bb724ef82d0b3"
+    },
+    {
+      "split": 2,
+      "method": "sectorwise",
+      "coverage": 0.9166666666666666,
+      "covered": 275,
+      "area": 0.008678485040875466,
+      "ood_coverage": 0.95,
+      "tube": {
+        "method": "sectorwise",
+        "alpha": 0.05,
+        "quantile": 2.6468388168955412,
+        "rank": 191,
+        "scales": {
+          "0": [
+            0.017269100331097093,
+            0.018264965460492295
+          ],
+          "1": [
+            0.017137647597532456,
+            0.016928076833532823
+          ],
+          "2": [
+            0.017740821009158515,
+            0.01737473773714923
+          ],
+          "3": [
+            0.016668620014242807,
+            0.01758220066028154
+          ],
+          "4": [
+            0.0187098049861453,
+            0.01775555481835306
+          ],
+          "5": [
+            0.019065566183228917,
+            0.01689903565882959
+          ]
+        }
+      },
+      "split_seed_digest": "04a020ca61cb6341c712eb2b97439914a5eb275cf1bfb78baa3bb724ef82d0b3"
+    },
+    {
+      "split": 2,
+      "method": "c6_current",
+      "coverage": 0.9233333333333333,
+      "covered": 277,
+      "area": 0.008376711085722232,
+      "ood_coverage": 0.9166666666666666,
+      "tube": {
+        "method": "c6_current",
+        "alpha": 0.05,
+        "quantile": 2.6283842471495826,
+        "rank": 191,
+        "scales": {
+          "0": [
+            0.01724389443676131,
+            0.017579255514389193
+          ]
+        }
+      },
+      "split_seed_digest": "04a020ca61cb6341c712eb2b97439914a5eb275cf1bfb78baa3bb724ef82d0b3"
+    },
+    {
+      "split": 2,
+      "method": "continuous_current",
+      "coverage": 0.91,
+      "covered": 273,
+      "area": 0.008103947502014932,
+      "ood_coverage": 0.9166666666666666,
+      "tube": {
+        "method": "continuous_current",
+        "alpha": 0.05,
+        "quantile": 2.5726868854232,
+        "rank": 191,
+        "scales": {
+          "0": [
+            0.017322489188320064,
+            0.01767064749507935
+          ]
+        }
+      },
+      "split_seed_digest": "04a020ca61cb6341c712eb2b97439914a5eb275cf1bfb78baa3bb724ef82d0b3"
+    },
+    {
+      "split": 2,
+      "method": "c6_voltage",
+      "coverage": 0.9133333333333333,
+      "covered": 274,
+      "area": 0.0083609115395378,
+      "ood_coverage": 0.9333333333333333,
+      "tube": {
+        "method": "c6_voltage",
+        "alpha": 0.05,
+        "quantile": 2.6078699887413443,
+        "rank": 191,
+        "scales": {
+          "0": [
+            0.01782389770112501,
+            0.017243248348053717
+          ]
+        }
+      },
+      "split_seed_digest": "04a020ca61cb6341c712eb2b97439914a5eb275cf1bfb78baa3bb724ef82d0b3"
+    },
+    {
+      "split": 3,
+      "method": "raw_global",
+      "coverage": 0.9733333333333334,
+      "covered": 292,
+      "area": 0.009437847339496885,
+      "ood_coverage": 0.9333333333333333,
+      "tube": {
+        "method": "raw_global",
+        "alpha": 0.05,
+        "quantile": 2.7181015673911553,
+        "rank": 191,
+        "scales": {
+          "0": [
+            0.017782272110934416,
+            0.017959504202423503
+          ]
+        }
+      },
+      "split_seed_digest": "30826fda63257a26f95652d1f37b6aef18a0d89aaf732d82bc3595cf5d7927f2"
+    },
+    {
+      "split": 3,
+      "method": "sectorwise",
+      "coverage": 0.98,
+      "covered": 294,
+      "area": 0.009531421182042865,
+      "ood_coverage": 0.9166666666666666,
+      "tube": {
+        "method": "sectorwise",
+        "alpha": 0.05,
+        "quantile": 2.728602959025568,
+        "rank": 191,
+        "scales": {
+          "0": [
+            0.018966337996441932,
+            0.01688824563856712
+          ],
+          "1": [
+            0.017660395344192583,
+            0.018432211668196474
+          ],
+          "2": [
+            0.017181750122138097,
+            0.018036245691635415
+          ],
+          "3": [
+            0.017718100479908794,
+            0.018272441325341282
+          ],
+          "4": [
+            0.017951915195765184,
+            0.01827878364876935
+          ],
+          "5": [
+            0.0171511091734916,
+            0.017889438058819616
+          ]
+        }
+      },
+      "split_seed_digest": "30826fda63257a26f95652d1f37b6aef18a0d89aaf732d82bc3595cf5d7927f2"
+    },
+    {
+      "split": 3,
+      "method": "c6_current",
+      "coverage": 0.95,
+      "covered": 285,
+      "area": 0.009217352055007273,
+      "ood_coverage": 0.9,
+      "tube": {
+        "method": "c6_current",
+        "alpha": 0.05,
+        "quantile": 2.7016738284006205,
+        "rank": 191,
+        "scales": {
+          "0": [
+            0.018126261483458795,
+            0.017416950283410323
+          ]
+        }
+      },
+      "split_seed_digest": "30826fda63257a26f95652d1f37b6aef18a0d89aaf732d82bc3595cf5d7927f2"
+    },
+    {
+      "split": 3,
+      "method": "continuous_current",
+      "coverage": 0.9466666666666667,
+      "covered": 284,
+      "area": 0.00882289369879652,
+      "ood_coverage": 0.8666666666666667,
+      "tube": {
+        "method": "continuous_current",
+        "alpha": 0.05,
+        "quantile": 2.6646712475052574,
+        "rank": 191,
+        "scales": {
+          "0": [
+            0.018064068738586753,
+            0.01719682241966836
+          ]
+        }
+      },
+      "split_seed_digest": "30826fda63257a26f95652d1f37b6aef18a0d89aaf732d82bc3595cf5d7927f2"
+    },
+    {
+      "split": 3,
+      "method": "c6_voltage",
+      "coverage": 0.9633333333333334,
+      "covered": 289,
+      "area": 0.009375367901027226,
+      "ood_coverage": 0.9333333333333333,
+      "tube": {
+        "method": "c6_voltage",
+        "alpha": 0.05,
+        "quantile": 2.710644056915267,
+        "rank": 191,
+        "scales": {
+          "0": [
+            0.018069487383922396,
+            0.01765377186250358
+          ]
+        }
+      },
+      "split_seed_digest": "30826fda63257a26f95652d1f37b6aef18a0d89aaf732d82bc3595cf5d7927f2"
+    },
+    {
+      "split": 4,
+      "method": "raw_global",
+      "coverage": 0.9466666666666667,
+      "covered": 284,
+      "area": 0.00840868344699454,
+      "ood_coverage": 0.9666666666666667,
+      "tube": {
+        "method": "raw_global",
+        "alpha": 0.05,
+        "quantile": 2.5670243716370185,
+        "rank": 191,
+        "scales": {
+          "0": [
+            0.01770394225059359,
+            0.018019305312945967
+          ]
+        }
+      },
+      "split_seed_digest": "8722c8352bdf60fbddad7ef6c9bd48eafbb38f047bcc69e831b8d6f9d6eb9b6c"
+    },
+    {
+      "split": 4,
+      "method": "sectorwise",
+      "coverage": 0.93,
+      "covered": 279,
+      "area": 0.008305672323562666,
+      "ood_coverage": 0.95,
+      "tube": {
+        "method": "sectorwise",
+        "alpha": 0.05,
+        "quantile": 2.5452704158982655,
+        "rank": 191,
+        "scales": {
+          "0": [
+            0.01739976585121369,
+            0.019342214117121982
+          ],
+          "1": [
+            0.018271328885802955,
+            0.018107943314184503
+          ],
+          "2": [
+            0.018000820968814557,
+            0.017702410793233626
+          ],
+          "3": [
+            0.018474516328862593,
+            0.018271402592048094
+          ],
+          "4": [
+            0.01667324094046149,
+            0.017147647795647876
+          ],
+          "5": [
+            0.01771204583591321,
+            0.017740580817481703
+          ]
+        }
+      },
+      "split_seed_digest": "8722c8352bdf60fbddad7ef6c9bd48eafbb38f047bcc69e831b8d6f9d6eb9b6c"
+    },
+    {
+      "split": 4,
+      "method": "c6_current",
+      "coverage": 0.9366666666666666,
+      "covered": 281,
+      "area": 0.008456755181590074,
+      "ood_coverage": 0.9333333333333333,
+      "tube": {
+        "method": "c6_current",
+        "alpha": 0.05,
+        "quantile": 2.545309317780827,
+        "rank": 191,
+        "scales": {
+          "0": [
+            0.018015762340273734,
+            0.01811381750889513
+          ]
+        }
+      },
+      "split_seed_digest": "8722c8352bdf60fbddad7ef6c9bd48eafbb38f047bcc69e831b8d6f9d6eb9b6c"
+    },
+    {
+      "split": 4,
+      "method": "continuous_current",
+      "coverage": 0.95,
+      "covered": 285,
+      "area": 0.008366215175484875,
+      "ood_coverage": 0.9666666666666667,
+      "tube": {
+        "method": "continuous_current",
+        "alpha": 0.05,
+        "quantile": 2.540694271261626,
+        "rank": 191,
+        "scales": {
+          "0": [
+            0.018164091627068172,
+            0.017838179847902338
+          ]
+        }
+      },
+      "split_seed_digest": "8722c8352bdf60fbddad7ef6c9bd48eafbb38f047bcc69e831b8d6f9d6eb9b6c"
+    },
+    {
+      "split": 4,
+      "method": "c6_voltage",
+      "coverage": 0.9566666666666667,
+      "covered": 287,
+      "area": 0.009020003697412925,
+      "ood_coverage": 0.9666666666666667,
+      "tube": {
+        "method": "c6_voltage",
+        "alpha": 0.05,
+        "quantile": 2.650445336417302,
+        "rank": 191,
+        "scales": {
+          "0": [
+            0.01788775254662564,
+            0.017945404110570915
+          ]
+        }
+      },
+      "split_seed_digest": "8722c8352bdf60fbddad7ef6c9bd48eafbb38f047bcc69e831b8d6f9d6eb9b6c"
+    },
+    {
+      "split": 5,
+      "method": "raw_global",
+      "coverage": 0.9633333333333334,
+      "covered": 289,
+      "area": 0.008893769766883273,
+      "ood_coverage": 0.95,
+      "tube": {
+        "method": "raw_global",
+        "alpha": 0.05,
+        "quantile": 2.6684489370317768,
+        "rank": 191,
+        "scales": {
+          "0": [
+            0.017523734748080267,
+            0.017818922022153048
+          ]
+        }
+      },
+      "split_seed_digest": "deb091306fdb1370c5b73dc1eb097bdc5f824db3caa0e35f75328d9ed86c70de"
+    },
+    {
+      "split": 5,
+      "method": "sectorwise",
+      "coverage": 0.9633333333333334,
+      "covered": 289,
+      "area": 0.008816576360584276,
+      "ood_coverage": 0.9666666666666667,
+      "tube": {
+        "method": "sectorwise",
+        "alpha": 0.05,
+        "quantile": 2.6595956382093036,
+        "rank": 191,
+        "scales": {
+          "0": [
+            0.017231406104526004,
+            0.0178437929645834
+          ],
+          "1": [
+            0.01760357127575895,
+            0.017697696276721644
+          ],
+          "2": [
+            0.017710857831505663,
+            0.018167090718729913
+          ],
+          "3": [
+            0.01784955505815064,
+            0.01703045058529748
+          ],
+          "4": [
+            0.0170271845690592,
+            0.01866688687124695
+          ],
+          "5": [
+            0.01781734109679997,
+            0.01737373117908489
+          ]
+        }
+      },
+      "split_seed_digest": "deb091306fdb1370c5b73dc1eb097bdc5f824db3caa0e35f75328d9ed86c70de"
+    },
+    {
+      "split": 5,
+      "method": "c6_current",
+      "coverage": 0.97,
+      "covered": 291,
+      "area": 0.008951797096425523,
+      "ood_coverage": 0.9666666666666667,
+      "tube": {
+        "method": "c6_current",
+        "alpha": 0.05,
+        "quantile": 2.6502437340814913,
+        "rank": 191,
+        "scales": {
+          "0": [
+            0.017733189514995747,
+            0.017967669490949897
+          ]
+        }
+      },
+      "split_seed_digest": "deb091306fdb1370c5b73dc1eb097bdc5f824db3caa0e35f75328d9ed86c70de"
+    },
+    {
+      "split": 5,
+      "method": "continuous_current",
+      "coverage": 0.9533333333333334,
+      "covered": 286,
+      "area": 0.00872018644624394,
+      "ood_coverage": 0.9333333333333333,
+      "tube": {
+        "method": "continuous_current",
+        "alpha": 0.05,
+        "quantile": 2.5974525558704182,
+        "rank": 191,
+        "scales": {
+          "0": [
+            0.017874051851995164,
+            0.018077880806013042
+          ]
+        }
+      },
+      "split_seed_digest": "deb091306fdb1370c5b73dc1eb097bdc5f824db3caa0e35f75328d9ed86c70de"
+    },
+    {
+      "split": 5,
+      "method": "c6_voltage",
+      "coverage": 0.97,
+      "covered": 291,
+      "area": 0.009150131573973016,
+      "ood_coverage": 0.9833333333333333,
+      "tube": {
+        "method": "c6_voltage",
+        "alpha": 0.05,
+        "quantile": 2.6905822541703115,
+        "rank": 191,
+        "scales": {
+          "0": [
+            0.01769257631770171,
+            0.017860093294353355
+          ]
+        }
+      },
+      "split_seed_digest": "deb091306fdb1370c5b73dc1eb097bdc5f824db3caa0e35f75328d9ed86c70de"
+    },
+    {
+      "split": 6,
+      "method": "raw_global",
+      "coverage": 0.97,
+      "covered": 291,
+      "area": 0.008801811912334272,
+      "ood_coverage": 0.95,
+      "tube": {
+        "method": "raw_global",
+        "alpha": 0.05,
+        "quantile": 2.6906560309494654,
+        "rank": 191,
+        "scales": {
+          "0": [
+            0.01760033978187255,
+            0.017269297718725502
+          ]
+        }
+      },
+      "split_seed_digest": "09db15ae206f988d0b5abaf6f1fc757f65dcb96f6d415aa11c02a870b3c8f4f3"
+    },
+    {
+      "split": 6,
+      "method": "sectorwise",
+      "coverage": 0.9766666666666667,
+      "covered": 293,
+      "area": 0.008963489639816328,
+      "ood_coverage": 0.9666666666666667,
+      "tube": {
+        "method": "sectorwise",
+        "alpha": 0.05,
+        "quantile": 2.705354903047873,
+        "rank": 191,
+        "scales": {
+          "0": [
+            0.016756248409702523,
+            0.01669535208417959
+          ],
+          "1": [
+            0.01839882786282991,
+            0.01732362570105095
+          ],
+          "2": [
+            0.017165004912347154,
+            0.017099337570543778
+          ],
+          "3": [
+            0.017921373147806646,
+            0.01666280475530906
+          ],
+          "4": [
+            0.01862006218488596,
+            0.01818844611723336
+          ],
+          "5": [
+            0.01718519925924284,
+            0.01813354181840599
+          ]
+        }
+      },
+      "split_seed_digest": "09db15ae206f988d0b5abaf6f1fc757f65dcb96f6d415aa11c02a870b3c8f4f3"
+    },
+    {
+      "split": 6,
+      "method": "c6_current",
+      "coverage": 0.98,
+      "covered": 294,
+      "area": 0.008868964385301808,
+      "ood_coverage": 0.95,
+      "tube": {
+        "method": "c6_current",
+        "alpha": 0.05,
+        "quantile": 2.6984094616520142,
+        "rank": 191,
+        "scales": {
+          "0": [
+            0.017454797117332808,
+            0.01744545947874233
+          ]
+        }
+      },
+      "split_seed_digest": "09db15ae206f988d0b5abaf6f1fc757f65dcb96f6d415aa11c02a870b3c8f4f3"
+    },
+    {
+      "split": 6,
+      "method": "continuous_current",
+      "coverage": 0.97,
+      "covered": 291,
+      "area": 0.008827515148351743,
+      "ood_coverage": 0.9166666666666666,
+      "tube": {
+        "method": "continuous_current",
+        "alpha": 0.05,
+        "quantile": 2.6976837151056636,
+        "rank": 191,
+        "scales": {
+          "0": [
+            0.01759220121253637,
+            0.017237577666127334
+          ]
+        }
+      },
+      "split_seed_digest": "09db15ae206f988d0b5abaf6f1fc757f65dcb96f6d415aa11c02a870b3c8f4f3"
+    },
+    {
+      "split": 6,
+      "method": "c6_voltage",
+      "coverage": 0.9733333333333334,
+      "covered": 292,
+      "area": 0.00896571087835278,
+      "ood_coverage": 0.95,
+      "tube": {
+        "method": "c6_voltage",
+        "alpha": 0.05,
+        "quantile": 2.7176331233065083,
+        "rank": 191,
+        "scales": {
+          "0": [
+            0.017797488279331832,
+            0.017052355125668876
+          ]
+        }
+      },
+      "split_seed_digest": "09db15ae206f988d0b5abaf6f1fc757f65dcb96f6d415aa11c02a870b3c8f4f3"
+    },
+    {
+      "split": 7,
+      "method": "raw_global",
+      "coverage": 0.9533333333333334,
+      "covered": 286,
+      "area": 0.00887978520511063,
+      "ood_coverage": 0.9666666666666667,
+      "tube": {
+        "method": "raw_global",
+        "alpha": 0.05,
+        "quantile": 2.6642729387206616,
+        "rank": 191,
+        "scales": {
+          "0": [
+            0.017841061096561025,
+            0.017529291439932555
+          ]
+        }
+      },
+      "split_seed_digest": "a9ed0319f38fff161cc391776ecf961a244cfa9276daf30171073c12cbfe981c"
+    },
+    {
+      "split": 7,
+      "method": "sectorwise",
+      "coverage": 0.96,
+      "covered": 288,
+      "area": 0.009285628351022108,
+      "ood_coverage": 0.9666666666666667,
+      "tube": {
+        "method": "sectorwise",
+        "alpha": 0.05,
+        "quantile": 2.7242090331422157,
+        "rank": 191,
+        "scales": {
+          "0": [
+            0.018338830398244355,
+            0.017673497205049103
+          ],
+          "1": [
+            0.019038584610617793,
+            0.016222388805292105
+          ],
+          "2": [
+            0.01714964494377329,
+            0.017693026568838133
+          ],
+          "3": [
+            0.01777347506621682,
+            0.017376450876819487
+          ],
+          "4": [
+            0.018092787218998034,
+            0.01876596246472348
+          ],
+          "5": [
+            0.0170573017009859,
+            0.01753329666221496
+          ]
+        }
+      },
+      "split_seed_digest": "a9ed0319f38fff161cc391776ecf961a244cfa9276daf30171073c12cbfe981c"
+    },
+    {
+      "split": 7,
+      "method": "c6_current",
+      "coverage": 0.9233333333333333,
+      "covered": 277,
+      "area": 0.00871810258601064,
+      "ood_coverage": 0.9333333333333333,
+      "tube": {
+        "method": "c6_current",
+        "alpha": 0.05,
+        "quantile": 2.6441489858067295,
+        "rank": 191,
+        "scales": {
+          "0": [
+            0.017866643648104603,
+            0.017448060731678598
+          ]
+        }
+      },
+      "split_seed_digest": "a9ed0319f38fff161cc391776ecf961a244cfa9276daf30171073c12cbfe981c"
+    },
+    {
+      "split": 7,
+      "method": "continuous_current",
+      "coverage": 0.9333333333333333,
+      "covered": 280,
+      "area": 0.008763450476226705,
+      "ood_coverage": 0.95,
+      "tube": {
+        "method": "continuous_current",
+        "alpha": 0.05,
+        "quantile": 2.6387754345463676,
+        "rank": 191,
+        "scales": {
+          "0": [
+            0.018123097745250887,
+            0.017361124352750206
+          ]
+        }
+      },
+      "split_seed_digest": "a9ed0319f38fff161cc391776ecf961a244cfa9276daf30171073c12cbfe981c"
+    },
+    {
+      "split": 7,
+      "method": "c6_voltage",
+      "coverage": 0.95,
+      "covered": 285,
+      "area": 0.008937371175667818,
+      "ood_coverage": 0.95,
+      "tube": {
+        "method": "c6_voltage",
+        "alpha": 0.05,
+        "quantile": 2.67003373100535,
+        "rank": 191,
+        "scales": {
+          "0": [
+            0.017731051741902426,
+            0.017675911178894083
+          ]
+        }
+      },
+      "split_seed_digest": "a9ed0319f38fff161cc391776ecf961a244cfa9276daf30171073c12cbfe981c"
+    },
+    {
+      "split": 8,
+      "method": "raw_global",
+      "coverage": 0.9666666666666667,
+      "covered": 290,
+      "area": 0.009047012837120049,
+      "ood_coverage": 0.95,
+      "tube": {
+        "method": "raw_global",
+        "alpha": 0.05,
+        "quantile": 2.7158817076251913,
+        "rank": 191,
+        "scales": {
+          "0": [
+            0.017400676143093794,
+            0.01762208903404286
+          ]
+        }
+      },
+      "split_seed_digest": "6dd72e65f9478d7169e8b0cd43375df6587b49e07ee9630001598f579319c089"
+    },
+    {
+      "split": 8,
+      "method": "sectorwise",
+      "coverage": 0.9766666666666667,
+      "covered": 293,
+      "area": 0.009454943663996955,
+      "ood_coverage": 0.9333333333333333,
+      "tube": {
+        "method": "sectorwise",
+        "alpha": 0.05,
+        "quantile": 2.7748850957932447,
+        "rank": 191,
+        "scales": {
+          "0": [
+            0.017977369804102947,
+            0.017426280244471883
+          ],
+          "1": [
+            0.01732685764585613,
+            0.017812499142126643
+          ],
+          "2": [
+            0.017075577148993354,
+            0.017378013334806562
+          ],
+          "3": [
+            0.016556054452166596,
+            0.018319386212123867
+          ],
+          "4": [
+            0.01777020413945509,
+            0.016893662538747287
+          ],
+          "5": [
+            0.017801734378904144,
+            0.018257060800605355
+          ]
+        }
+      },
+      "split_seed_digest": "6dd72e65f9478d7169e8b0cd43375df6587b49e07ee9630001598f579319c089"
+    },
+    {
+      "split": 8,
+      "method": "c6_current",
+      "coverage": 0.9466666666666667,
+      "covered": 284,
+      "area": 0.00920885616914111,
+      "ood_coverage": 0.9666666666666667,
+      "tube": {
+        "method": "c6_current",
+        "alpha": 0.05,
+        "quantile": 2.7518797075939814,
+        "rank": 191,
+        "scales": {
+          "0": [
+            0.01748026497794764,
+            0.017391570251282507
+          ]
+        }
+      },
+      "split_seed_digest": "6dd72e65f9478d7169e8b0cd43375df6587b49e07ee9630001598f579319c089"
+    },
+    {
+      "split": 8,
+      "method": "continuous_current",
+      "coverage": 0.93,
+      "covered": 279,
+      "area": 0.008628200158921748,
+      "ood_coverage": 0.95,
+      "tube": {
+        "method": "continuous_current",
+        "alpha": 0.05,
+        "quantile": 2.6478614627653267,
+        "rank": 191,
+        "scales": {
+          "0": [
+            0.01770364376580009,
+            0.017378289998822873
+          ]
+        }
+      },
+      "split_seed_digest": "6dd72e65f9478d7169e8b0cd43375df6587b49e07ee9630001598f579319c089"
+    },
+    {
+      "split": 8,
+      "method": "c6_voltage",
+      "coverage": 0.9733333333333334,
+      "covered": 292,
+      "area": 0.009175659372177009,
+      "ood_coverage": 0.9666666666666667,
+      "tube": {
+        "method": "c6_voltage",
+        "alpha": 0.05,
+        "quantile": 2.728006305735495,
+        "rank": 191,
+        "scales": {
+          "0": [
+            0.017569673078239534,
+            0.01754376782673753
+          ]
+        }
+      },
+      "split_seed_digest": "6dd72e65f9478d7169e8b0cd43375df6587b49e07ee9630001598f579319c089"
+    },
+    {
+      "split": 9,
+      "method": "raw_global",
+      "coverage": 0.98,
+      "covered": 294,
+      "area": 0.009161025087643672,
+      "ood_coverage": 0.85,
+      "tube": {
+        "method": "raw_global",
+        "alpha": 0.05,
+        "quantile": 2.6849086241150872,
+        "rank": 191,
+        "scales": {
+          "0": [
+            0.017757155163704103,
+            0.01789170264724516
+          ]
+        }
+      },
+      "split_seed_digest": "9264f41e895615f70a55b371e6da8049177a9a2cb6bc4bdff2e5e8ab3b674f4c"
+    },
+    {
+      "split": 9,
+      "method": "sectorwise",
+      "coverage": 0.9766666666666667,
+      "covered": 293,
+      "area": 0.008991109130214822,
+      "ood_coverage": 0.85,
+      "tube": {
+        "method": "sectorwise",
+        "alpha": 0.05,
+        "quantile": 2.6594775084784668,
+        "rank": 191,
+        "scales": {
+          "0": [
+            0.018254624279164466,
+            0.01690028779110045
+          ],
+          "1": [
+            0.01683319675648565,
+            0.0180629979199457
+          ],
+          "2": [
+            0.01769964078841985,
+            0.018934086250153227
+          ],
+          "3": [
+            0.01798676260123205,
+            0.018145752062061024
+          ],
+          "4": [
+            0.017773849861736857,
+            0.017612823670953716
+          ],
+          "5": [
+            0.017059364759888524,
+            0.018482722827256128
+          ]
+        }
+      },
+      "split_seed_digest": "9264f41e895615f70a55b371e6da8049177a9a2cb6bc4bdff2e5e8ab3b674f4c"
+    },
+    {
+      "split": 9,
+      "method": "c6_current",
+      "coverage": 0.9366666666666666,
+      "covered": 281,
+      "area": 0.00828838721197049,
+      "ood_coverage": 0.8,
+      "tube": {
+        "method": "c6_current",
+        "alpha": 0.05,
+        "quantile": 2.5555737265805245,
+        "rank": 191,
+        "scales": {
+          "0": [
+            0.01814113135029655,
+            0.017489155681130696
+          ]
+        }
+      },
+      "split_seed_digest": "9264f41e895615f70a55b371e6da8049177a9a2cb6bc4bdff2e5e8ab3b674f4c"
+    },
+    {
+      "split": 9,
+      "method": "continuous_current",
+      "coverage": 0.96,
+      "covered": 288,
+      "area": 0.008856053956408205,
+      "ood_coverage": 0.8166666666666667,
+      "tube": {
+        "method": "continuous_current",
+        "alpha": 0.05,
+        "quantile": 2.6486948151481866,
+        "rank": 191,
+        "scales": {
+          "0": [
+            0.01818419199086773,
+            0.01735491183131917
+          ]
+        }
+      },
+      "split_seed_digest": "9264f41e895615f70a55b371e6da8049177a9a2cb6bc4bdff2e5e8ab3b674f4c"
+    },
+    {
+      "split": 9,
+      "method": "c6_voltage",
+      "coverage": 0.9666666666666667,
+      "covered": 290,
+      "area": 0.008741098131456125,
+      "ood_coverage": 0.8666666666666667,
+      "tube": {
+        "method": "c6_voltage",
+        "alpha": 0.05,
+        "quantile": 2.6229601592386715,
+        "rank": 191,
+        "scales": {
+          "0": [
+            0.017915802057242348,
+            0.017729086581898607
+          ]
+        }
+      },
+      "split_seed_digest": "9264f41e895615f70a55b371e6da8049177a9a2cb6bc4bdff2e5e8ab3b674f4c"
+    },
+    {
+      "split": 10,
+      "method": "raw_global",
+      "coverage": 0.94,
+      "covered": 282,
+      "area": 0.008721636594378008,
+      "ood_coverage": 0.9333333333333333,
+      "tube": {
+        "method": "raw_global",
+        "alpha": 0.05,
+        "quantile": 2.6252416671685985,
+        "rank": 191,
+        "scales": {
+          "0": [
+            0.01831062196573453,
+            0.017278113471101232
+          ]
+        }
+      },
+      "split_seed_digest": "2e1d151925c4162452da7053c2a8950f304c0d29c88771c17e198b2d0d55a791"
+    },
+    {
+      "split": 10,
+      "method": "sectorwise",
+      "coverage": 0.9533333333333334,
+      "covered": 286,
+      "area": 0.00910019371524514,
+      "ood_coverage": 0.95,
+      "tube": {
+        "method": "sectorwise",
+        "alpha": 0.05,
+        "quantile": 2.688922597727591,
+        "rank": 191,
+        "scales": {
+          "0": [
+            0.018589636648380696,
+            0.01636496629212711
+          ],
+          "1": [
+            0.01859756872916929,
+            0.017447417776592773
+          ],
+          "2": [
+            0.01811183709019329,
+            0.017914980088571883
+          ],
+          "3": [
+            0.016937576969855775,
+            0.016803075473843066
+          ],
+          "4": [
+            0.018887205976634753,
+            0.01713830919503851
+          ],
+          "5": [
+            0.018488153079735448,
+            0.017756139522594916
+          ]
+        }
+      },
+      "split_seed_digest": "2e1d151925c4162452da7053c2a8950f304c0d29c88771c17e198b2d0d55a791"
+    },
+    {
+      "split": 10,
+      "method": "c6_current",
+      "coverage": 0.95,
+      "covered": 285,
+      "area": 0.00873944971794155,
+      "ood_coverage": 0.8833333333333333,
+      "tube": {
+        "method": "c6_current",
+        "alpha": 0.05,
+        "quantile": 2.640975111708932,
+        "rank": 191,
+        "scales": {
+          "0": [
+            0.017950088747288304,
+            0.01745134400870142
+          ]
+        }
+      },
+      "split_seed_digest": "2e1d151925c4162452da7053c2a8950f304c0d29c88771c17e198b2d0d55a791"
+    },
+    {
+      "split": 10,
+      "method": "continuous_current",
+      "coverage": 0.95,
+      "covered": 285,
+      "area": 0.008714783097308628,
+      "ood_coverage": 0.9166666666666666,
+      "tube": {
+        "method": "continuous_current",
+        "alpha": 0.05,
+        "quantile": 2.6535545875017474,
+        "rank": 191,
+        "scales": {
+          "0": [
+            0.01783397579987596,
+            0.017349715827207804
+          ]
+        }
+      },
+      "split_seed_digest": "2e1d151925c4162452da7053c2a8950f304c0d29c88771c17e198b2d0d55a791"
+    },
+    {
+      "split": 10,
+      "method": "c6_voltage",
+      "coverage": 0.9566666666666667,
+      "covered": 287,
+      "area": 0.00872276559875495,
+      "ood_coverage": 0.9333333333333333,
+      "tube": {
+        "method": "c6_voltage",
+        "alpha": 0.05,
+        "quantile": 2.644606412147841,
+        "rank": 191,
+        "scales": {
+          "0": [
+            0.018178898035156446,
+            0.01715159700363999
+          ]
+        }
+      },
+      "split_seed_digest": "2e1d151925c4162452da7053c2a8950f304c0d29c88771c17e198b2d0d55a791"
+    },
+    {
+      "split": 11,
+      "method": "raw_global",
+      "coverage": 0.9766666666666667,
+      "covered": 293,
+      "area": 0.009042550414865434,
+      "ood_coverage": 0.95,
+      "tube": {
+        "method": "raw_global",
+        "alpha": 0.05,
+        "quantile": 2.638842606045391,
+        "rank": 191,
+        "scales": {
+          "0": [
+            0.01793196745308187,
+            0.018104062095974423
+          ]
+        }
+      },
+      "split_seed_digest": "3769cc0733ec87b1ad3d02a79420b36ee35b5d5fef62aeb90346428c0d9d7e2d"
+    },
+    {
+      "split": 11,
+      "method": "sectorwise",
+      "coverage": 0.9766666666666667,
+      "covered": 293,
+      "area": 0.009162051770788849,
+      "ood_coverage": 0.9666666666666667,
+      "tube": {
+        "method": "sectorwise",
+        "alpha": 0.05,
+        "quantile": 2.661550698247218,
+        "rank": 191,
+        "scales": {
+          "0": [
+            0.0183042318362271,
+            0.01832997403568244
+          ],
+          "1": [
+            0.01779331371582363,
+            0.018036018675523402
+          ],
+          "2": [
+            0.017723441143324033,
+            0.017743949850683748
+          ],
+          "3": [
+            0.01763109365909046,
+            0.016834541612721594
+          ],
+          "4": [
+            0.018195054741349064,
+            0.018756148625068626
+          ],
+          "5": [
+            0.0175813756541777,
+            0.019132070156580378
+          ]
+        }
+      },
+      "split_seed_digest": "3769cc0733ec87b1ad3d02a79420b36ee35b5d5fef62aeb90346428c0d9d7e2d"
+    },
+    {
+      "split": 11,
+      "method": "c6_current",
+      "coverage": 0.96,
+      "covered": 288,
+      "area": 0.008656165796413482,
+      "ood_coverage": 0.95,
+      "tube": {
+        "method": "c6_current",
+        "alpha": 0.05,
+        "quantile": 2.5904269767752757,
+        "rank": 191,
+        "scales": {
+          "0": [
+            0.01839375612730401,
+            0.017532846973731357
+          ]
+        }
+      },
+      "split_seed_digest": "3769cc0733ec87b1ad3d02a79420b36ee35b5d5fef62aeb90346428c0d9d7e2d"
+    },
+    {
+      "split": 11,
+      "method": "continuous_current",
+      "coverage": 0.97,
+      "covered": 291,
+      "area": 0.009088635041067366,
+      "ood_coverage": 0.9666666666666667,
+      "tube": {
+        "method": "continuous_current",
+        "alpha": 0.05,
+        "quantile": 2.6461621568314526,
+        "rank": 191,
+        "scales": {
+          "0": [
+            0.018344285024612796,
+            0.017689068960218636
+          ]
+        }
+      },
+      "split_seed_digest": "3769cc0733ec87b1ad3d02a79420b36ee35b5d5fef62aeb90346428c0d9d7e2d"
+    },
+    {
+      "split": 11,
+      "method": "c6_voltage",
+      "coverage": 0.98,
+      "covered": 294,
+      "area": 0.009068719820287193,
+      "ood_coverage": 0.9666666666666667,
+      "tube": {
+        "method": "c6_voltage",
+        "alpha": 0.05,
+        "quantile": 2.641716004639947,
+        "rank": 191,
+        "scales": {
+          "0": [
+            0.018158065566799726,
+            0.017891393126118937
+          ]
+        }
+      },
+      "split_seed_digest": "3769cc0733ec87b1ad3d02a79420b36ee35b5d5fef62aeb90346428c0d9d7e2d"
+    },
+    {
+      "split": 12,
+      "method": "raw_global",
+      "coverage": 0.93,
+      "covered": 279,
+      "area": 0.009029456886574748,
+      "ood_coverage": 0.9666666666666667,
+      "tube": {
+        "method": "raw_global",
+        "alpha": 0.05,
+        "quantile": 2.654273659816816,
+        "rank": 191,
+        "scales": {
+          "0": [
+            0.01762924525139824,
+            0.018175088039398286
+          ]
+        }
+      },
+      "split_seed_digest": "2d19be16b7aa9ead5866dd18284d1e9b78a3e01abe0197d0fb7de3bad2e4ce18"
+    },
+    {
+      "split": 12,
+      "method": "sectorwise",
+      "coverage": 0.95,
+      "covered": 285,
+      "area": 0.009133770393321366,
+      "ood_coverage": 0.9833333333333333,
+      "tube": {
+        "method": "sectorwise",
+        "alpha": 0.05,
+        "quantile": 2.670040788630747,
+        "rank": 191,
+        "scales": {
+          "0": [
+            0.017565852669108543,
+            0.018189169001491604
+          ],
+          "1": [
+            0.01827116100102308,
+            0.017375426311405297
+          ],
+          "2": [
+            0.01804493040094016,
+            0.018315751762979126
+          ],
+          "3": [
+            0.01757314226615025,
+            0.019338048138685855
+          ],
+          "4": [
+            0.016953739945114565,
+            0.01760904377397668
+          ],
+          "5": [
+            0.017238776514568153,
+            0.018120535000193054
+          ]
+        }
+      },
+      "split_seed_digest": "2d19be16b7aa9ead5866dd18284d1e9b78a3e01abe0197d0fb7de3bad2e4ce18"
+    },
+    {
+      "split": 12,
+      "method": "c6_current",
+      "coverage": 0.9666666666666667,
+      "covered": 290,
+      "area": 0.009378094043511394,
+      "ood_coverage": 0.9833333333333333,
+      "tube": {
+        "method": "c6_current",
+        "alpha": 0.05,
+        "quantile": 2.67235243201212,
+        "rank": 191,
+        "scales": {
+          "0": [
+            0.018038716349462396,
+            0.018199585514608055
+          ]
+        }
+      },
+      "split_seed_digest": "2d19be16b7aa9ead5866dd18284d1e9b78a3e01abe0197d0fb7de3bad2e4ce18"
+    },
+    {
+      "split": 12,
+      "method": "continuous_current",
+      "coverage": 0.97,
+      "covered": 291,
+      "area": 0.009737854830723966,
+      "ood_coverage": 0.9833333333333333,
+      "tube": {
+        "method": "continuous_current",
+        "alpha": 0.05,
+        "quantile": 2.7296890135693617,
+        "rank": 191,
+        "scales": {
+          "0": [
+            0.018117430163692213,
+            0.01803351415325744
+          ]
+        }
+      },
+      "split_seed_digest": "2d19be16b7aa9ead5866dd18284d1e9b78a3e01abe0197d0fb7de3bad2e4ce18"
+    },
+    {
+      "split": 12,
+      "method": "c6_voltage",
+      "coverage": 0.9666666666666667,
+      "covered": 290,
+      "area": 0.00942991135576694,
+      "ood_coverage": 0.9666666666666667,
+      "tube": {
+        "method": "c6_voltage",
+        "alpha": 0.05,
+        "quantile": 2.7182516659694644,
+        "rank": 191,
+        "scales": {
+          "0": [
+            0.017538123725710716,
+            0.018192197559045553
+          ]
+        }
+      },
+      "split_seed_digest": "2d19be16b7aa9ead5866dd18284d1e9b78a3e01abe0197d0fb7de3bad2e4ce18"
+    },
+    {
+      "split": 13,
+      "method": "raw_global",
+      "coverage": 0.9533333333333334,
+      "covered": 286,
+      "area": 0.009301262468711905,
+      "ood_coverage": 0.9166666666666666,
+      "tube": {
+        "method": "raw_global",
+        "alpha": 0.05,
+        "quantile": 2.7030886053316907,
+        "rank": 191,
+        "scales": {
+          "0": [
+            0.017312302042526234,
+            0.018382582524386605
+          ]
+        }
+      },
+      "split_seed_digest": "36fc65692e4229ec3505096f4c59c258425c2238f7cf561e73d0e7c5b0732d05"
+    },
+    {
+      "split": 13,
+      "method": "sectorwise",
+      "coverage": 0.9533333333333334,
+      "covered": 286,
+      "area": 0.009360993233648,
+      "ood_coverage": 0.9166666666666666,
+      "tube": {
+        "method": "sectorwise",
+        "alpha": 0.05,
+        "quantile": 2.7112660437535006,
+        "rank": 191,
+        "scales": {
+          "0": [
+            0.01743344956440336,
+            0.018773184759512472
+          ],
+          "1": [
+            0.017421106488057267,
+            0.018553985738223942
+          ],
+          "2": [
+            0.016697053558046272,
+            0.018698294563085176
+          ],
+          "3": [
+            0.017882881206707616,
+            0.01831662948491839
+          ],
+          "4": [
+            0.018177311611446624,
+            0.017401868914450034
+          ],
+          "5": [
+            0.016391233453247635,
+            0.018727723150478322
+          ]
+        }
+      },
+      "split_seed_digest": "36fc65692e4229ec3505096f4c59c258425c2238f7cf561e73d0e7c5b0732d05"
+    },
+    {
+      "split": 13,
+      "method": "c6_current",
+      "coverage": 0.9733333333333334,
+      "covered": 292,
+      "area": 0.009949452577329293,
+      "ood_coverage": 0.9833333333333333,
+      "tube": {
+        "method": "c6_current",
+        "alpha": 0.05,
+        "quantile": 2.7950777267396156,
+        "rank": 191,
+        "scales": {
+          "0": [
+            0.017943409813759876,
+            0.017743792085393527
+          ]
+        }
+      },
+      "split_seed_digest": "36fc65692e4229ec3505096f4c59c258425c2238f7cf561e73d0e7c5b0732d05"
+    },
+    {
+      "split": 13,
+      "method": "continuous_current",
+      "coverage": 0.9633333333333334,
+      "covered": 289,
+      "area": 0.009969118466637367,
+      "ood_coverage": 0.9666666666666667,
+      "tube": {
+        "method": "continuous_current",
+        "alpha": 0.05,
+        "quantile": 2.79258295295889,
+        "rank": 191,
+        "scales": {
+          "0": [
+            0.018033493376345102,
+            0.017721673695445708
+          ]
+        }
+      },
+      "split_seed_digest": "36fc65692e4229ec3505096f4c59c258425c2238f7cf561e73d0e7c5b0732d05"
+    },
+    {
+      "split": 13,
+      "method": "c6_voltage",
+      "coverage": 0.9766666666666667,
+      "covered": 293,
+      "area": 0.009479302336010824,
+      "ood_coverage": 0.9333333333333333,
+      "tube": {
+        "method": "c6_voltage",
+        "alpha": 0.05,
+        "quantile": 2.7240418567872684,
+        "rank": 191,
+        "scales": {
+          "0": [
+            0.01755689038772094,
+            0.018190357435290933
+          ]
+        }
+      },
+      "split_seed_digest": "36fc65692e4229ec3505096f4c59c258425c2238f7cf561e73d0e7c5b0732d05"
+    },
+    {
+      "split": 14,
+      "method": "raw_global",
+      "coverage": 0.98,
+      "covered": 294,
+      "area": 0.009409091475841963,
+      "ood_coverage": 0.9,
+      "tube": {
+        "method": "raw_global",
+        "alpha": 0.05,
+        "quantile": 2.7115378418515332,
+        "rank": 191,
+        "scales": {
+          "0": [
+            0.017953616234953156,
+            0.01781986551725763
+          ]
+        }
+      },
+      "split_seed_digest": "5d41e95aa0afc1cfd0618afc97ad9c94812989322fc53a44223c8b9b10a9afc0"
+    },
+    {
+      "split": 14,
+      "method": "sectorwise",
+      "coverage": 0.98,
+      "covered": 294,
+      "area": 0.009376819003998544,
+      "ood_coverage": 0.9166666666666666,
+      "tube": {
+        "method": "sectorwise",
+        "alpha": 0.05,
+        "quantile": 2.7097658807945164,
+        "rank": 191,
+        "scales": {
+          "0": [
+            0.01795797973401139,
+            0.017495229450112934
+          ],
+          "1": [
+            0.017963840225547388,
+            0.017976558630037706
+          ],
+          "2": [
+            0.017132204148324736,
+            0.01778536331090316
+          ],
+          "3": [
+            0.01881822019832945,
+            0.0180297699852052
+          ],
+          "4": [
+            0.017891940210733433,
+            0.018456377729154788
+          ],
+          "5": [
+            0.01785435375663381,
+            0.016916618363637694
+          ]
+        }
+      },
+      "split_seed_digest": "5d41e95aa0afc1cfd0618afc97ad9c94812989322fc53a44223c8b9b10a9afc0"
+    },
+    {
+      "split": 14,
+      "method": "c6_current",
+      "coverage": 0.98,
+      "covered": 294,
+      "area": 0.009464119453175839,
+      "ood_coverage": 0.9666666666666667,
+      "tube": {
+        "method": "c6_current",
+        "alpha": 0.05,
+        "quantile": 2.727214744057477,
+        "rank": 191,
+        "scales": {
+          "0": [
+            0.017850413109283755,
+            0.0178210495697198
+          ]
+        }
+      },
+      "split_seed_digest": "5d41e95aa0afc1cfd0618afc97ad9c94812989322fc53a44223c8b9b10a9afc0"
+    },
+    {
+      "split": 14,
+      "method": "continuous_current",
+      "coverage": 0.9633333333333334,
+      "covered": 289,
+      "area": 0.00916148446919409,
+      "ood_coverage": 1.0,
+      "tube": {
+        "method": "continuous_current",
+        "alpha": 0.05,
+        "quantile": 2.673144781514473,
+        "rank": 191,
+        "scales": {
+          "0": [
+            0.01810719210073893,
+            0.017701488465838657
+          ]
+        }
+      },
+      "split_seed_digest": "5d41e95aa0afc1cfd0618afc97ad9c94812989322fc53a44223c8b9b10a9afc0"
+    },
+    {
+      "split": 14,
+      "method": "c6_voltage",
+      "coverage": 0.98,
+      "covered": 294,
+      "area": 0.00943976046854996,
+      "ood_coverage": 0.9333333333333333,
+      "tube": {
+        "method": "c6_voltage",
+        "alpha": 0.05,
+        "quantile": 2.7233107714729896,
+        "rank": 191,
+        "scales": {
+          "0": [
+            0.01787600237516204,
+            0.017800662729907088
+          ]
+        }
+      },
+      "split_seed_digest": "5d41e95aa0afc1cfd0618afc97ad9c94812989322fc53a44223c8b9b10a9afc0"
+    },
+    {
+      "split": 15,
+      "method": "raw_global",
+      "coverage": 0.9633333333333334,
+      "covered": 289,
+      "area": 0.009375305240176102,
+      "ood_coverage": 0.9833333333333333,
+      "tube": {
+        "method": "raw_global",
+        "alpha": 0.05,
+        "quantile": 2.7127120540569423,
+        "rank": 191,
+        "scales": {
+          "0": [
+            0.018105052084729432,
+            0.017592122968802148
+          ]
+        }
+      },
+      "split_seed_digest": "0d4a4e8687d10c25efbec1b8ef1ece3ea1662033569b625f9aa3badaca1828d7"
+    },
+    {
+      "split": 15,
+      "method": "sectorwise",
+      "coverage": 0.96,
+      "covered": 288,
+      "area": 0.00912783724555735,
+      "ood_coverage": 0.9666666666666667,
+      "tube": {
+        "method": "sectorwise",
+        "alpha": 0.05,
+        "quantile": 2.7021578023153987,
+        "rank": 191,
+        "scales": {
+          "0": [
+            0.018562631722459404,
+            0.016414082635175884
+          ],
+          "1": [
+            0.01820479085093621,
+            0.017808118787933508
+          ],
+          "2": [
+            0.01740082635779172,
+            0.01741724771502091
+          ],
+          "3": [
+            0.017852736338228176,
+            0.01821498540701108
+          ],
+          "4": [
+            0.01796945007752615,
+            0.017851755863173946
+          ],
+          "5": [
+            0.01806492064594458,
+            0.016384213317214662
+          ]
+        }
+      },
+      "split_seed_digest": "0d4a4e8687d10c25efbec1b8ef1ece3ea1662033569b625f9aa3badaca1828d7"
+    },
+    {
+      "split": 15,
+      "method": "c6_current",
+      "coverage": 0.9433333333333334,
+      "covered": 283,
+      "area": 0.009099570399911914,
+      "ood_coverage": 0.9833333333333333,
+      "tube": {
+        "method": "c6_current",
+        "alpha": 0.05,
+        "quantile": 2.69820721110496,
+        "rank": 191,
+        "scales": {
+          "0": [
+            0.017628700926379286,
+            0.017725152924818712
+          ]
+        }
+      },
+      "split_seed_digest": "0d4a4e8687d10c25efbec1b8ef1ece3ea1662033569b625f9aa3badaca1828d7"
+    },
+    {
+      "split": 15,
+      "method": "continuous_current",
+      "coverage": 0.9766666666666667,
+      "covered": 293,
+      "area": 0.009048031248289462,
+      "ood_coverage": 0.9833333333333333,
+      "tube": {
+        "method": "continuous_current",
+        "alpha": 0.05,
+        "quantile": 2.686711352481204,
+        "rank": 191,
+        "scales": {
+          "0": [
+            0.017732159555305712,
+            0.017672193136012305
+          ]
+        }
+      },
+      "split_seed_digest": "0d4a4e8687d10c25efbec1b8ef1ece3ea1662033569b625f9aa3badaca1828d7"
+    },
+    {
+      "split": 15,
+      "method": "c6_voltage",
+      "coverage": 0.9666666666666667,
+      "covered": 290,
+      "area": 0.009573803085493689,
+      "ood_coverage": 0.9833333333333333,
+      "tube": {
+        "method": "c6_voltage",
+        "alpha": 0.05,
+        "quantile": 2.7729614667356937,
+        "rank": 191,
+        "scales": {
+          "0": [
+            0.018120890896828216,
+            0.017177394287350354
+          ]
+        }
+      },
+      "split_seed_digest": "0d4a4e8687d10c25efbec1b8ef1ece3ea1662033569b625f9aa3badaca1828d7"
+    },
+    {
+      "split": 16,
+      "method": "raw_global",
+      "coverage": 0.9666666666666667,
+      "covered": 290,
+      "area": 0.00956510769330775,
+      "ood_coverage": 0.9833333333333333,
+      "tube": {
+        "method": "raw_global",
+        "alpha": 0.05,
+        "quantile": 2.784088765442329,
+        "rank": 191,
+        "scales": {
+          "0": [
+            0.01753536019689867,
+            0.01759336957920014
+          ]
+        }
+      },
+      "split_seed_digest": "429b8f6cd88a8f2a38647fd3993c02eba55365bc8cde5ef7a9eb45980f491792"
+    },
+    {
+      "split": 16,
+      "method": "sectorwise",
+      "coverage": 0.97,
+      "covered": 291,
+      "area": 0.009786299351192532,
+      "ood_coverage": 0.9833333333333333,
+      "tube": {
+        "method": "sectorwise",
+        "alpha": 0.05,
+        "quantile": 2.8064353252218286,
+        "rank": 191,
+        "scales": {
+          "0": [
+            0.017138945389185447,
+            0.016933023809290952
+          ],
+          "1": [
+            0.01669731942074898,
+            0.017445867794002756
+          ],
+          "2": [
+            0.0182002328228959,
+            0.017525046952841183
+          ],
+          "3": [
+            0.018389761038592137,
+            0.01797257588079523
+          ],
+          "4": [
+            0.018155171170100005,
+            0.01778331842506497
+          ],
+          "5": [
+            0.01694482458031884,
+            0.01797825083321855
+          ]
+        }
+      },
+      "split_seed_digest": "429b8f6cd88a8f2a38647fd3993c02eba55365bc8cde5ef7a9eb45980f491792"
+    },
+    {
+      "split": 16,
+      "method": "c6_current",
+      "coverage": 0.9866666666666667,
+      "covered": 296,
+      "area": 0.010182862796919667,
+      "ood_coverage": 1.0,
+      "tube": {
+        "method": "c6_current",
+        "alpha": 0.05,
+        "quantile": 2.8847449932335656,
+        "rank": 191,
+        "scales": {
+          "0": [
+            0.017518162823471236,
+            0.017462502677302698
+          ]
+        }
+      },
+      "split_seed_digest": "429b8f6cd88a8f2a38647fd3993c02eba55365bc8cde5ef7a9eb45980f491792"
+    },
+    {
+      "split": 16,
+      "method": "continuous_current",
+      "coverage": 0.9833333333333333,
+      "covered": 295,
+      "area": 0.01011121172545809,
+      "ood_coverage": 0.9833333333333333,
+      "tube": {
+        "method": "continuous_current",
+        "alpha": 0.05,
+        "quantile": 2.8718366080368884,
+        "rank": 191,
+        "scales": {
+          "0": [
+            0.017715040570644935,
+            0.017301414357502917
+          ]
+        }
+      },
+      "split_seed_digest": "429b8f6cd88a8f2a38647fd3993c02eba55365bc8cde5ef7a9eb45980f491792"
+    },
+    {
+      "split": 16,
+      "method": "c6_voltage",
+      "coverage": 0.97,
+      "covered": 291,
+      "area": 0.009885414402764277,
+      "ood_coverage": 0.9833333333333333,
+      "tube": {
+        "method": "c6_voltage",
+        "alpha": 0.05,
+        "quantile": 2.8279416456537265,
+        "rank": 191,
+        "scales": {
+          "0": [
+            0.017883851417133435,
+            0.017279570696953482
+          ]
+        }
+      },
+      "split_seed_digest": "429b8f6cd88a8f2a38647fd3993c02eba55365bc8cde5ef7a9eb45980f491792"
+    },
+    {
+      "split": 17,
+      "method": "raw_global",
+      "coverage": 0.9066666666666666,
+      "covered": 272,
+      "area": 0.007995677011604169,
+      "ood_coverage": 0.9,
+      "tube": {
+        "method": "raw_global",
+        "alpha": 0.05,
+        "quantile": 2.5210893924440647,
+        "rank": 191,
+        "scales": {
+          "0": [
+            0.017989924023906572,
+            0.017481932199174068
+          ]
+        }
+      },
+      "split_seed_digest": "acd89f2df7ea7083ef8e16aa07a3952636fd2612209a5e4fb060283d2e27f84e"
+    },
+    {
+      "split": 17,
+      "method": "sectorwise",
+      "coverage": 0.9633333333333334,
+      "covered": 289,
+      "area": 0.009132909839031004,
+      "ood_coverage": 0.9166666666666666,
+      "tube": {
+        "method": "sectorwise",
+        "alpha": 0.05,
+        "quantile": 2.707171320062148,
+        "rank": 191,
+        "scales": {
+          "0": [
+            0.019352807123708182,
+            0.01679045381614505
+          ],
+          "1": [
+            0.017652761159276772,
+            0.01694318306284225
+          ],
+          "2": [
+            0.017843776818626273,
+            0.01751431101164438
+          ],
+          "3": [
+            0.018291938804245223,
+            0.015950392414929203
+          ],
+          "4": [
+            0.018079084816370047,
+            0.019296957416741367
+          ],
+          "5": [
+            0.01646088899690258,
+            0.017893345511166045
+          ]
+        }
+      },
+      "split_seed_digest": "acd89f2df7ea7083ef8e16aa07a3952636fd2612209a5e4fb060283d2e27f84e"
+    },
+    {
+      "split": 17,
+      "method": "c6_current",
+      "coverage": 0.9233333333333333,
+      "covered": 277,
+      "area": 0.008537809347683568,
+      "ood_coverage": 0.9,
+      "tube": {
+        "method": "c6_current",
+        "alpha": 0.05,
+        "quantile": 2.6122504339928754,
+        "rank": 191,
+        "scales": {
+          "0": [
+            0.01795229583591572,
+            0.017423557981103285
+          ]
+        }
+      },
+      "split_seed_digest": "acd89f2df7ea7083ef8e16aa07a3952636fd2612209a5e4fb060283d2e27f84e"
+    },
+    {
+      "split": 17,
+      "method": "continuous_current",
+      "coverage": 0.93,
+      "covered": 279,
+      "area": 0.008774726814513136,
+      "ood_coverage": 0.9333333333333333,
+      "tube": {
+        "method": "continuous_current",
+        "alpha": 0.05,
+        "quantile": 2.6260840229648514,
+        "rank": 191,
+        "scales": {
+          "0": [
+            0.018479181306826672,
+            0.01721367708118505
+          ]
+        }
+      },
+      "split_seed_digest": "acd89f2df7ea7083ef8e16aa07a3952636fd2612209a5e4fb060283d2e27f84e"
+    },
+    {
+      "split": 17,
+      "method": "c6_voltage",
+      "coverage": 0.9033333333333333,
+      "covered": 271,
+      "area": 0.007909456582803414,
+      "ood_coverage": 0.8833333333333333,
+      "tube": {
+        "method": "c6_voltage",
+        "alpha": 0.05,
+        "quantile": 2.509142468784083,
+        "rank": 191,
+        "scales": {
+          "0": [
+            0.018037500739902273,
+            0.01741244071571877
+          ]
+        }
+      },
+      "split_seed_digest": "acd89f2df7ea7083ef8e16aa07a3952636fd2612209a5e4fb060283d2e27f84e"
+    },
+    {
+      "split": 18,
+      "method": "raw_global",
+      "coverage": 0.9766666666666667,
+      "covered": 293,
+      "area": 0.009514093226059174,
+      "ood_coverage": 0.9666666666666667,
+      "tube": {
+        "method": "raw_global",
+        "alpha": 0.05,
+        "quantile": 2.7196029860320237,
+        "rank": 191,
+        "scales": {
+          "0": [
+            0.01831315594880345,
+            0.017560351261581737
+          ]
+        }
+      },
+      "split_seed_digest": "c3857695daa3286f8b549449a5de4feaf4c3ec27982f241178f4146b28dacc0c"
+    },
+    {
+      "split": 18,
+      "method": "sectorwise",
+      "coverage": 0.97,
+      "covered": 291,
+      "area": 0.00931887282830996,
+      "ood_coverage": 0.9333333333333333,
+      "tube": {
+        "method": "sectorwise",
+        "alpha": 0.05,
+        "quantile": 2.7057895314889873,
+        "rank": 191,
+        "scales": {
+          "0": [
+            0.019209322032509607,
+            0.016575841889483182
+          ],
+          "1": [
+            0.018707328395977038,
+            0.017834765511498943
+          ],
+          "2": [
+            0.018955494284225223,
+            0.01730491271024362
+          ],
+          "3": [
+            0.017667360868875423,
+            0.017702288240821915
+          ],
+          "4": [
+            0.017509141007170444,
+            0.017667008778159864
+          ],
+          "5": [
+            0.017324061855837812,
+            0.01791231690091838
+          ]
+        }
+      },
+      "split_seed_digest": "c3857695daa3286f8b549449a5de4feaf4c3ec27982f241178f4146b28dacc0c"
+    },
+    {
+      "split": 18,
+      "method": "c6_current",
+      "coverage": 0.9633333333333334,
+      "covered": 289,
+      "area": 0.008968836974419109,
+      "ood_coverage": 0.95,
+      "tube": {
+        "method": "c6_current",
+        "alpha": 0.05,
+        "quantile": 2.64368434534542,
+        "rank": 191,
+        "scales": {
+          "0": [
+            0.01811430472088881,
+            0.01771068140685549
+          ]
+        }
+      },
+      "split_seed_digest": "c3857695daa3286f8b549449a5de4feaf4c3ec27982f241178f4146b28dacc0c"
+    },
+    {
+      "split": 18,
+      "method": "continuous_current",
+      "coverage": 0.97,
+      "covered": 291,
+      "area": 0.00908599148632762,
+      "ood_coverage": 0.95,
+      "tube": {
+        "method": "continuous_current",
+        "alpha": 0.05,
+        "quantile": 2.6849634123846724,
+        "rank": 191,
+        "scales": {
+          "0": [
+            0.018034093182257037,
+            0.017471946083917802
+          ]
+        }
+      },
+      "split_seed_digest": "c3857695daa3286f8b549449a5de4feaf4c3ec27982f241178f4146b28dacc0c"
+    },
+    {
+      "split": 18,
+      "method": "c6_voltage",
+      "coverage": 0.99,
+      "covered": 297,
+      "area": 0.009426424723136253,
+      "ood_coverage": 0.9333333333333333,
+      "tube": {
+        "method": "c6_voltage",
+        "alpha": 0.05,
+        "quantile": 2.7242649912237344,
+        "rank": 191,
+        "scales": {
+          "0": [
+            0.01836038583216654,
+            0.017294440245393002
+          ]
+        }
+      },
+      "split_seed_digest": "c3857695daa3286f8b549449a5de4feaf4c3ec27982f241178f4146b28dacc0c"
+    },
+    {
+      "split": 19,
+      "method": "raw_global",
+      "coverage": 0.9533333333333334,
+      "covered": 286,
+      "area": 0.00946372600519531,
+      "ood_coverage": 0.9666666666666667,
+      "tube": {
+        "method": "raw_global",
+        "alpha": 0.05,
+        "quantile": 2.7301163736800875,
+        "rank": 191,
+        "scales": {
+          "0": [
+            0.018097443328945945,
+            0.017539718627971265
+          ]
+        }
+      },
+      "split_seed_digest": "7cf5b5bae957fe34265eb2fd74709b21a6f6fdfd29558f96216b64aa7d31bd69"
+    },
+    {
+      "split": 19,
+      "method": "sectorwise",
+      "coverage": 0.9566666666666667,
+      "covered": 287,
+      "area": 0.00957076398219668,
+      "ood_coverage": 0.9666666666666667,
+      "tube": {
+        "method": "sectorwise",
+        "alpha": 0.05,
+        "quantile": 2.7527379863609673,
+        "rank": 191,
+        "scales": {
+          "0": [
+            0.018472892288225018,
+            0.01720055631129593
+          ],
+          "1": [
+            0.01785787613766547,
+            0.017735314541605204
+          ],
+          "2": [
+            0.018458097306091256,
+            0.017518860384224698
+          ],
+          "3": [
+            0.017683920266799324,
+            0.017993429599362315
+          ],
+          "4": [
+            0.017456269047974402,
+            0.01710102713899489
+          ],
+          "5": [
+            0.018461323049113118,
+            0.017592707993152174
+          ]
+        }
+      },
+      "split_seed_digest": "7cf5b5bae957fe34265eb2fd74709b21a6f6fdfd29558f96216b64aa7d31bd69"
+    },
+    {
+      "split": 19,
+      "method": "c6_current",
+      "coverage": 0.9733333333333334,
+      "covered": 292,
+      "area": 0.009306091533722714,
+      "ood_coverage": 0.9666666666666667,
+      "tube": {
+        "method": "c6_current",
+        "alpha": 0.05,
+        "quantile": 2.731544079945643,
+        "rank": 191,
+        "scales": {
+          "0": [
+            0.0178014002385576,
+            0.01751607262642409
+          ]
+        }
+      },
+      "split_seed_digest": "7cf5b5bae957fe34265eb2fd74709b21a6f6fdfd29558f96216b64aa7d31bd69"
+    },
+    {
+      "split": 19,
+      "method": "continuous_current",
+      "coverage": 0.98,
+      "covered": 294,
+      "area": 0.009778764612537655,
+      "ood_coverage": 0.9666666666666667,
+      "tube": {
+        "method": "continuous_current",
+        "alpha": 0.05,
+        "quantile": 2.8041377249199044,
+        "rank": 191,
+        "scales": {
+          "0": [
+            0.01762438320881571,
+            0.0176405204270803
+          ]
+        }
+      },
+      "split_seed_digest": "7cf5b5bae957fe34265eb2fd74709b21a6f6fdfd29558f96216b64aa7d31bd69"
+    },
+    {
+      "split": 19,
+      "method": "c6_voltage",
+      "coverage": 0.96,
+      "covered": 288,
+      "area": 0.009465702106978903,
+      "ood_coverage": 0.95,
+      "tube": {
+        "method": "c6_voltage",
+        "alpha": 0.05,
+        "quantile": 2.7324819041175346,
+        "rank": 191,
+        "scales": {
+          "0": [
+            0.017956479771526358,
+            0.01765050159660318
+          ]
+        }
+      },
+      "split_seed_digest": "7cf5b5bae957fe34265eb2fd74709b21a6f6fdfd29558f96216b64aa7d31bd69"
+    }
+  ],
+  "source_sha256": {
+    "tools/study_current_residual_c6.py": "9480689aa5607ea207da810aee872d53ff9920a7c8845009e7db5387579bf806",
+    "tools/study_consensus_regret_pwm.py": "43d3e140590afc2f6eb43abea0181a7931b0fc467f9a61d98d8ac5b981da014b",
+    "control/cyclic_conformal_reachability.py": "ea02aa3e702e70460ba58c95e107445b26381a4bda72b8b0e016d5fe2217de36",
+    "control/cyclic_robust_viability_pwm.py": "4dd5ce55b1d3bf7a9571c0b5b1cac3df585441e93d31123f29539e9cce71412d",
+    "models/induction_motor_alpha_beta.py": "c008ef84727815c3844bd09c9f61470bc7a4b7de6047fd5bd7a3d059b7750c57",
+    "models/two_level_inverter.py": "99db8b14ba1368303b751a8a263c3873bcf737e2c6fa4b0f832d6fa6583b050d",
+    "tools/run_safe_neural_horizon_pwm_study.py": "52460999dde524d00fe9a240c26ea09e64a4562d3f9ff8aa8f12c9b859299407",
+    "config/env.py": "d1a6e106e0838f75bebc99783c9ffce76ff97acef60687dbb94b5bdc03c4d400"
+  },
+  "true_flux_speed_angle_used_by_policy": false,
+  "hardware_claim": false
+}

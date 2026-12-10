@@ -1,0 +1,1393 @@
+{
+  "selected": {
+    "coefficients": [
+      0.5773502691896257,
+      0.7071067811865476,
+      0.408248290463863
+    ],
+    "score": 0.7926982775434744,
+    "model_variance_ratios": [
+      0.7921183823538062,
+      0.7926982775434744
+    ],
+    "budgets": {
+      "phase_advance_rad": 12.566370614359172,
+      "deviation_energy_rad2s": 0.002500000000000001,
+      "derivative_energy_rad2_per_s": 3.5530575843921697,
+      "peak_deviation_upper_rad": 0.16927053408400364,
+      "peak_rate_deviation_upper_rad_s": 5.9563491689124355
+    }
+  },
+  "candidates": [
+    {
+      "coefficients": [
+        -0.0,
+        -1.0,
+        -0.0
+      ],
+      "score": 1.0000002777943025,
+      "model_variance_ratios": [
+        0.9999999999999974,
+        1.0000002777943025
+      ],
+      "budgets": {
+        "phase_advance_rad": 12.566370614359172,
+        "deviation_energy_rad2s": 0.0025000000000000005,
+        "derivative_energy_rad2_per_s": 3.5530575843921697,
+        "peak_deviation_upper_rad": 0.1,
+        "peak_rate_deviation_upper_rad_s": 3.7699111843077517
+      }
+    },
+    {
+      "coefficients": [
+        -0.0,
+        -1.0,
+        0.0
+      ],
+      "score": 1.0000002777943025,
+      "model_variance_ratios": [
+        0.9999999999999974,
+        1.0000002777943025
+      ],
+      "budgets": {
+        "phase_advance_rad": 12.566370614359172,
+        "deviation_energy_rad2s": 0.0025000000000000005,
+        "derivative_energy_rad2_per_s": 3.5530575843921697,
+        "peak_deviation_upper_rad": 0.1,
+        "peak_rate_deviation_upper_rad_s": 3.7699111843077517
+      }
+    },
+    {
+      "coefficients": [
+        -0.0,
+        1.0,
+        -0.0
+      ],
+      "score": 1.0,
+      "model_variance_ratios": [
+        1.0,
+        1.0
+      ],
+      "budgets": {
+        "phase_advance_rad": 12.566370614359172,
+        "deviation_energy_rad2s": 0.0025000000000000005,
+        "derivative_energy_rad2_per_s": 3.5530575843921697,
+        "peak_deviation_upper_rad": 0.1,
+        "peak_rate_deviation_upper_rad_s": 3.7699111843077517
+      }
+    },
+    {
+      "coefficients": [
+        -0.0,
+        1.0,
+        0.0
+      ],
+      "score": 1.0,
+      "model_variance_ratios": [
+        1.0,
+        1.0
+      ],
+      "budgets": {
+        "phase_advance_rad": 12.566370614359172,
+        "deviation_energy_rad2s": 0.0025000000000000005,
+        "derivative_energy_rad2_per_s": 3.5530575843921697,
+        "peak_deviation_upper_rad": 0.1,
+        "peak_rate_deviation_upper_rad_s": 3.7699111843077517
+      }
+    },
+    {
+      "coefficients": [
+        0.0,
+        -1.0,
+        -0.0
+      ],
+      "score": 1.0000002777943025,
+      "model_variance_ratios": [
+        0.9999999999999974,
+        1.0000002777943025
+      ],
+      "budgets": {
+        "phase_advance_rad": 12.566370614359172,
+        "deviation_energy_rad2s": 0.0025000000000000005,
+        "derivative_energy_rad2_per_s": 3.5530575843921697,
+        "peak_deviation_upper_rad": 0.1,
+        "peak_rate_deviation_upper_rad_s": 3.7699111843077517
+      }
+    },
+    {
+      "coefficients": [
+        0.0,
+        -1.0,
+        0.0
+      ],
+      "score": 1.0000002777943025,
+      "model_variance_ratios": [
+        0.9999999999999974,
+        1.0000002777943025
+      ],
+      "budgets": {
+        "phase_advance_rad": 12.566370614359172,
+        "deviation_energy_rad2s": 0.0025000000000000005,
+        "derivative_energy_rad2_per_s": 3.5530575843921697,
+        "peak_deviation_upper_rad": 0.1,
+        "peak_rate_deviation_upper_rad_s": 3.7699111843077517
+      }
+    },
+    {
+      "coefficients": [
+        0.0,
+        1.0,
+        -0.0
+      ],
+      "score": 1.0,
+      "model_variance_ratios": [
+        1.0,
+        1.0
+      ],
+      "budgets": {
+        "phase_advance_rad": 12.566370614359172,
+        "deviation_energy_rad2s": 0.0025000000000000005,
+        "derivative_energy_rad2_per_s": 3.5530575843921697,
+        "peak_deviation_upper_rad": 0.1,
+        "peak_rate_deviation_upper_rad_s": 3.7699111843077517
+      }
+    },
+    {
+      "coefficients": [
+        0.0,
+        1.0,
+        0.0
+      ],
+      "score": 1.0,
+      "model_variance_ratios": [
+        1.0,
+        1.0
+      ],
+      "budgets": {
+        "phase_advance_rad": 12.566370614359172,
+        "deviation_energy_rad2s": 0.0025000000000000005,
+        "derivative_energy_rad2_per_s": 3.5530575843921697,
+        "peak_deviation_upper_rad": 0.1,
+        "peak_rate_deviation_upper_rad_s": 3.7699111843077517
+      }
+    },
+    {
+      "coefficients": [
+        -0.28867513459481287,
+        -0.9354143466934853,
+        -0.2041241452319315
+      ],
+      "score": 0.8486247306843251,
+      "model_variance_ratios": [
+        0.8481833913852036,
+        0.8486247306843251
+      ],
+      "budgets": {
+        "phase_advance_rad": 12.566370614359172,
+        "deviation_energy_rad2s": 0.0025000000000000005,
+        "derivative_energy_rad2_per_s": 3.5530575843921697,
+        "peak_deviation_upper_rad": 0.142821362652023,
+        "peak_rate_deviation_upper_rad_s": 5.171738710570407
+      }
+    },
+    {
+      "coefficients": [
+        -0.28867513459481287,
+        -0.9354143466934853,
+        0.2041241452319315
+      ],
+      "score": 1.2067991404379015,
+      "model_variance_ratios": [
+        1.2067991404379015,
+        1.2057953022160564
+      ],
+      "budgets": {
+        "phase_advance_rad": 12.566370614359172,
+        "deviation_energy_rad2s": 0.0025000000000000005,
+        "derivative_energy_rad2_per_s": 3.5530575843921697,
+        "peak_deviation_upper_rad": 0.142821362652023,
+        "peak_rate_deviation_upper_rad_s": 5.171738710570407
+      }
+    },
+    {
+      "coefficients": [
+        -0.28867513459481287,
+        0.9354143466934853,
+        -0.2041241452319315
+      ],
+      "score": 1.234243256480085,
+      "model_variance_ratios": [
+        1.234243256480085,
+        1.23325526889616
+      ],
+      "budgets": {
+        "phase_advance_rad": 12.566370614359172,
+        "deviation_energy_rad2s": 0.0025000000000000005,
+        "derivative_energy_rad2_per_s": 3.5530575843921697,
+        "peak_deviation_upper_rad": 0.142821362652023,
+        "peak_rate_deviation_upper_rad_s": 5.171738710570407
+      }
+    },
+    {
+      "coefficients": [
+        -0.28867513459481287,
+        0.9354143466934853,
+        0.2041241452319315
+      ],
+      "score": 0.856214770487878,
+      "model_variance_ratios": [
+        0.8557434800195703,
+        0.856214770487878
+      ],
+      "budgets": {
+        "phase_advance_rad": 12.566370614359172,
+        "deviation_energy_rad2s": 0.0025000000000000005,
+        "derivative_energy_rad2_per_s": 3.5530575843921697,
+        "peak_deviation_upper_rad": 0.142821362652023,
+        "peak_rate_deviation_upper_rad_s": 5.171738710570407
+      }
+    },
+    {
+      "coefficients": [
+        0.28867513459481287,
+        -0.9354143466934853,
+        -0.2041241452319315
+      ],
+      "score": 0.8562152242315044,
+      "model_variance_ratios": [
+        0.8557434800195715,
+        0.8562152242315044
+      ],
+      "budgets": {
+        "phase_advance_rad": 12.566370614359172,
+        "deviation_energy_rad2s": 0.0025000000000000005,
+        "derivative_energy_rad2_per_s": 3.5530575843921697,
+        "peak_deviation_upper_rad": 0.142821362652023,
+        "peak_rate_deviation_upper_rad_s": 5.171738710570407
+      }
+    },
+    {
+      "coefficients": [
+        0.28867513459481287,
+        -0.9354143466934853,
+        0.2041241452319315
+      ],
+      "score": 1.2342432564800843,
+      "model_variance_ratios": [
+        1.2342432564800843,
+        1.2332551782438894
+      ],
+      "budgets": {
+        "phase_advance_rad": 12.566370614359172,
+        "deviation_energy_rad2s": 0.0025000000000000005,
+        "derivative_energy_rad2_per_s": 3.5530575843921697,
+        "peak_deviation_upper_rad": 0.142821362652023,
+        "peak_rate_deviation_upper_rad_s": 5.171738710570407
+      }
+    },
+    {
+      "coefficients": [
+        0.28867513459481287,
+        0.9354143466934853,
+        -0.2041241452319315
+      ],
+      "score": 1.2067991404379022,
+      "model_variance_ratios": [
+        1.2067991404379022,
+        1.2057952457795482
+      ],
+      "budgets": {
+        "phase_advance_rad": 12.566370614359172,
+        "deviation_energy_rad2s": 0.0025000000000000005,
+        "derivative_energy_rad2_per_s": 3.5530575843921697,
+        "peak_deviation_upper_rad": 0.142821362652023,
+        "peak_rate_deviation_upper_rad_s": 5.171738710570407
+      }
+    },
+    {
+      "coefficients": [
+        0.28867513459481287,
+        0.9354143466934853,
+        0.2041241452319315
+      ],
+      "score": 0.8486240998695491,
+      "model_variance_ratios": [
+        0.8481833913852053,
+        0.8486240998695491
+      ],
+      "budgets": {
+        "phase_advance_rad": 12.566370614359172,
+        "deviation_energy_rad2s": 0.0025000000000000005,
+        "derivative_energy_rad2_per_s": 3.5530575843921697,
+        "peak_deviation_upper_rad": 0.142821362652023,
+        "peak_rate_deviation_upper_rad_s": 5.171738710570407
+      }
+    },
+    {
+      "coefficients": [
+        -0.408248290463863,
+        -0.8660254037844386,
+        -0.28867513459481287
+      ],
+      "score": 0.8126001344700162,
+      "model_variance_ratios": [
+        0.8120733678065903,
+        0.8126001344700162
+      ],
+      "budgets": {
+        "phase_advance_rad": 12.566370614359172,
+        "deviation_energy_rad2s": 0.0025,
+        "derivative_energy_rad2_per_s": 3.5530575843921697,
+        "peak_deviation_upper_rad": 0.15629488288431145,
+        "peak_rate_deviation_upper_rad_s": 5.591658151920556
+      }
+    },
+    {
+      "coefficients": [
+        -0.408248290463863,
+        -0.8660254037844386,
+        0.28867513459481287
+      ],
+      "score": 1.2893355881316133,
+      "model_variance_ratios": [
+        1.2893355881316133,
+        1.2878146190186164
+      ],
+      "budgets": {
+        "phase_advance_rad": 12.566370614359172,
+        "deviation_energy_rad2s": 0.0025,
+        "derivative_energy_rad2_per_s": 3.5530575843921697,
+        "peak_deviation_upper_rad": 0.15629488288431145,
+        "peak_rate_deviation_upper_rad_s": 5.591658151920556
+      }
+    },
+    {
+      "coefficients": [
+        -0.408248290463863,
+        0.8660254037844386,
+        -0.28867513459481287
+      ],
+      "score": 1.335099665778581,
+      "model_variance_ratios": [
+        1.335099665778581,
+        1.3335711552115954
+      ],
+      "budgets": {
+        "phase_advance_rad": 12.566370614359172,
+        "deviation_energy_rad2s": 0.0025,
+        "derivative_energy_rad2_per_s": 3.5530575843921697,
+        "peak_deviation_upper_rad": 0.15629488288431145,
+        "peak_rate_deviation_upper_rad_s": 5.591658151920556
+      }
+    },
+    {
+      "coefficients": [
+        -0.408248290463863,
+        0.8660254037844386,
+        0.28867513459481287
+      ],
+      "score": 0.8196385701260847,
+      "model_variance_ratios": [
+        0.8190798543450363,
+        0.8196385701260847
+      ],
+      "budgets": {
+        "phase_advance_rad": 12.566370614359172,
+        "deviation_energy_rad2s": 0.0025,
+        "derivative_energy_rad2_per_s": 3.5530575843921697,
+        "peak_deviation_upper_rad": 0.15629488288431145,
+        "peak_rate_deviation_upper_rad_s": 5.591658151920556
+      }
+    },
+    {
+      "coefficients": [
+        0.408248290463863,
+        -0.8660254037844386,
+        -0.28867513459481287
+      ],
+      "score": 0.8196390669151008,
+      "model_variance_ratios": [
+        0.8190798543450373,
+        0.8196390669151008
+      ],
+      "budgets": {
+        "phase_advance_rad": 12.566370614359172,
+        "deviation_energy_rad2s": 0.0025,
+        "derivative_energy_rad2_per_s": 3.5530575843921697,
+        "peak_deviation_upper_rad": 0.15629488288431145,
+        "peak_rate_deviation_upper_rad_s": 5.591658151920556
+      }
+    },
+    {
+      "coefficients": [
+        0.408248290463863,
+        -0.8660254037844386,
+        0.28867513459481287
+      ],
+      "score": 1.3350996657785779,
+      "model_variance_ratios": [
+        1.3350996657785779,
+        1.3335710432541918
+      ],
+      "budgets": {
+        "phase_advance_rad": 12.566370614359172,
+        "deviation_energy_rad2s": 0.0025,
+        "derivative_energy_rad2_per_s": 3.5530575843921697,
+        "peak_deviation_upper_rad": 0.15629488288431145,
+        "peak_rate_deviation_upper_rad_s": 5.591658151920556
+      }
+    },
+    {
+      "coefficients": [
+        0.408248290463863,
+        0.8660254037844386,
+        -0.28867513459481287
+      ],
+      "score": 1.2893355881316122,
+      "model_variance_ratios": [
+        1.2893355881316122,
+        1.287814620720807
+      ],
+      "budgets": {
+        "phase_advance_rad": 12.566370614359172,
+        "deviation_energy_rad2s": 0.0025,
+        "derivative_energy_rad2_per_s": 3.5530575843921697,
+        "peak_deviation_upper_rad": 0.15629488288431145,
+        "peak_rate_deviation_upper_rad_s": 5.591658151920556
+      }
+    },
+    {
+      "coefficients": [
+        0.408248290463863,
+        0.8660254037844386,
+        0.28867513459481287
+      ],
+      "score": 0.8125994126001264,
+      "model_variance_ratios": [
+        0.8120733678065905,
+        0.8125994126001264
+      ],
+      "budgets": {
+        "phase_advance_rad": 12.566370614359172,
+        "deviation_energy_rad2s": 0.0025,
+        "derivative_energy_rad2_per_s": 3.5530575843921697,
+        "peak_deviation_upper_rad": 0.15629488288431145,
+        "peak_rate_deviation_upper_rad_s": 5.591658151920556
+      }
+    },
+    {
+      "coefficients": [
+        -0.5,
+        -0.7905694150420949,
+        -0.3535533905932738
+      ],
+      "score": 0.7965852721309432,
+      "model_variance_ratios": [
+        0.7960195492961251,
+        0.7965852721309432
+      ],
+      "budgets": {
+        "phase_advance_rad": 12.566370614359172,
+        "deviation_energy_rad2s": 0.002500000000000001,
+        "derivative_energy_rad2_per_s": 3.5530575843921697,
+        "peak_deviation_upper_rad": 0.16441228056353688,
+        "peak_rate_deviation_upper_rad_s": 5.830136479535972
+      }
+    },
+    {
+      "coefficients": [
+        -0.5,
+        -0.7905694150420949,
+        0.3535533905932738
+      ],
+      "score": 1.3335692272381,
+      "model_variance_ratios": [
+        1.3335692272381,
+        1.331732043559528
+      ],
+      "budgets": {
+        "phase_advance_rad": 12.566370614359172,
+        "deviation_energy_rad2s": 0.002500000000000001,
+        "derivative_energy_rad2_per_s": 3.5530575843921697,
+        "peak_deviation_upper_rad": 0.16441228056353688,
+        "peak_rate_deviation_upper_rad_s": 5.830136479535972
+      }
+    },
+    {
+      "coefficients": [
+        -0.5,
+        0.7905694150420949,
+        -0.3535533905932738
+      ],
+      "score": 1.3939108085817467,
+      "model_variance_ratios": [
+        1.3939108085817467,
+        1.3920391070495004
+      ],
+      "budgets": {
+        "phase_advance_rad": 12.566370614359172,
+        "deviation_energy_rad2s": 0.002500000000000001,
+        "derivative_energy_rad2_per_s": 3.5530575843921697,
+        "peak_deviation_upper_rad": 0.16441228056353688,
+        "peak_rate_deviation_upper_rad_s": 5.830136479535972
+      }
+    },
+    {
+      "coefficients": [
+        -0.5,
+        0.7905694150420949,
+        0.3535533905932738
+      ],
+      "score": 0.8019243433668383,
+      "model_variance_ratios": [
+        0.801331158326991,
+        0.8019243433668383
+      ],
+      "budgets": {
+        "phase_advance_rad": 12.566370614359172,
+        "deviation_energy_rad2s": 0.002500000000000001,
+        "derivative_energy_rad2_per_s": 3.5530575843921697,
+        "peak_deviation_upper_rad": 0.16441228056353688,
+        "peak_rate_deviation_upper_rad_s": 5.830136479535972
+      }
+    },
+    {
+      "coefficients": [
+        0.5,
+        -0.7905694150420949,
+        -0.3535533905932738
+      ],
+      "score": 0.8019248591949422,
+      "model_variance_ratios": [
+        0.8013311583269933,
+        0.8019248591949422
+      ],
+      "budgets": {
+        "phase_advance_rad": 12.566370614359172,
+        "deviation_energy_rad2s": 0.002500000000000001,
+        "derivative_energy_rad2_per_s": 3.5530575843921697,
+        "peak_deviation_upper_rad": 0.16441228056353688,
+        "peak_rate_deviation_upper_rad_s": 5.830136479535972
+      }
+    },
+    {
+      "coefficients": [
+        0.5,
+        -0.7905694150420949,
+        0.3535533905932738
+      ],
+      "score": 1.393910808581745,
+      "model_variance_ratios": [
+        1.393910808581745,
+        1.392039085077051
+      ],
+      "budgets": {
+        "phase_advance_rad": 12.566370614359172,
+        "deviation_energy_rad2s": 0.002500000000000001,
+        "derivative_energy_rad2_per_s": 3.5530575843921697,
+        "peak_deviation_upper_rad": 0.16441228056353688,
+        "peak_rate_deviation_upper_rad_s": 5.830136479535972
+      }
+    },
+    {
+      "coefficients": [
+        0.5,
+        0.7905694150420949,
+        -0.3535533905932738
+      ],
+      "score": 1.3335692272381028,
+      "model_variance_ratios": [
+        1.3335692272381028,
+        1.33173205823799
+      ],
+      "budgets": {
+        "phase_advance_rad": 12.566370614359172,
+        "deviation_energy_rad2s": 0.002500000000000001,
+        "derivative_energy_rad2_per_s": 3.5530575843921697,
+        "peak_deviation_upper_rad": 0.16441228056353688,
+        "peak_rate_deviation_upper_rad_s": 5.830136479535972
+      }
+    },
+    {
+      "coefficients": [
+        0.5,
+        0.7905694150420949,
+        0.3535533905932738
+      ],
+      "score": 0.7965845092432743,
+      "model_variance_ratios": [
+        0.7960195492961242,
+        0.7965845092432743
+      ],
+      "budgets": {
+        "phase_advance_rad": 12.566370614359172,
+        "deviation_energy_rad2s": 0.002500000000000001,
+        "derivative_energy_rad2_per_s": 3.5530575843921697,
+        "peak_deviation_upper_rad": 0.16441228056353688,
+        "peak_rate_deviation_upper_rad_s": 5.830136479535972
+      }
+    },
+    {
+      "coefficients": [
+        -0.5773502691896257,
+        -0.7071067811865476,
+        -0.408248290463863
+      ],
+      "score": 0.7926990500939499,
+      "model_variance_ratios": [
+        0.7921183823538087,
+        0.7926990500939499
+      ],
+      "budgets": {
+        "phase_advance_rad": 12.566370614359172,
+        "deviation_energy_rad2s": 0.002500000000000001,
+        "derivative_energy_rad2_per_s": 3.5530575843921697,
+        "peak_deviation_upper_rad": 0.16927053408400364,
+        "peak_rate_deviation_upper_rad_s": 5.9563491689124355
+      }
+    },
+    {
+      "coefficients": [
+        -0.5773502691896257,
+        -0.7071067811865476,
+        0.408248290463863
+      ],
+      "score": 1.3453681758231215,
+      "model_variance_ratios": [
+        1.3453681758231215,
+        1.3434214741216268
+      ],
+      "budgets": {
+        "phase_advance_rad": 12.566370614359172,
+        "deviation_energy_rad2s": 0.002500000000000001,
+        "derivative_energy_rad2_per_s": 3.5530575843921697,
+        "peak_deviation_upper_rad": 0.16927053408400364,
+        "peak_rate_deviation_upper_rad_s": 5.9563491689124355
+      }
+    },
+    {
+      "coefficients": [
+        -0.5773502691896257,
+        0.7071067811865476,
+        -0.408248290463863
+      ],
+      "score": 1.415507371854986,
+      "model_variance_ratios": [
+        1.415507371854986,
+        1.4135118454799325
+      ],
+      "budgets": {
+        "phase_advance_rad": 12.566370614359172,
+        "deviation_energy_rad2s": 0.002500000000000001,
+        "derivative_energy_rad2_per_s": 3.5530575843921697,
+        "peak_deviation_upper_rad": 0.16927053408400364,
+        "peak_rate_deviation_upper_rad_s": 5.9563491689124355
+      }
+    },
+    {
+      "coefficients": [
+        -0.5773502691896257,
+        0.7071067811865476,
+        0.408248290463863
+      ],
+      "score": 0.7955936184277413,
+      "model_variance_ratios": [
+        0.7949942666576796,
+        0.7955936184277413
+      ],
+      "budgets": {
+        "phase_advance_rad": 12.566370614359172,
+        "deviation_energy_rad2s": 0.002500000000000001,
+        "derivative_energy_rad2_per_s": 3.5530575843921697,
+        "peak_deviation_upper_rad": 0.16927053408400364,
+        "peak_rate_deviation_upper_rad_s": 5.9563491689124355
+      }
+    },
+    {
+      "coefficients": [
+        0.5773502691896257,
+        -0.7071067811865476,
+        -0.408248290463863
+      ],
+      "score": 0.7955941388192058,
+      "model_variance_ratios": [
+        0.794994266657677,
+        0.7955941388192058
+      ],
+      "budgets": {
+        "phase_advance_rad": 12.566370614359172,
+        "deviation_energy_rad2s": 0.002500000000000001,
+        "derivative_energy_rad2_per_s": 3.5530575843921697,
+        "peak_deviation_upper_rad": 0.16927053408400364,
+        "peak_rate_deviation_upper_rad_s": 5.9563491689124355
+      }
+    },
+    {
+      "coefficients": [
+        0.5773502691896257,
+        -0.7071067811865476,
+        0.408248290463863
+      ],
+      "score": 1.415507371854988,
+      "model_variance_ratios": [
+        1.415507371854988,
+        1.4135119644696772
+      ],
+      "budgets": {
+        "phase_advance_rad": 12.566370614359172,
+        "deviation_energy_rad2s": 0.002500000000000001,
+        "derivative_energy_rad2_per_s": 3.5530575843921697,
+        "peak_deviation_upper_rad": 0.16927053408400364,
+        "peak_rate_deviation_upper_rad_s": 5.9563491689124355
+      }
+    },
+    {
+      "coefficients": [
+        0.5773502691896257,
+        0.7071067811865476,
+        -0.408248290463863
+      ],
+      "score": 1.345368175823123,
+      "model_variance_ratios": [
+        1.345368175823123,
+        1.3434214807880558
+      ],
+      "budgets": {
+        "phase_advance_rad": 12.566370614359172,
+        "deviation_energy_rad2s": 0.002500000000000001,
+        "derivative_energy_rad2_per_s": 3.5530575843921697,
+        "peak_deviation_upper_rad": 0.16927053408400364,
+        "peak_rate_deviation_upper_rad_s": 5.9563491689124355
+      }
+    },
+    {
+      "coefficients": [
+        0.5773502691896257,
+        0.7071067811865476,
+        0.408248290463863
+      ],
+      "score": 0.7926982775434744,
+      "model_variance_ratios": [
+        0.7921183823538062,
+        0.7926982775434744
+      ],
+      "budgets": {
+        "phase_advance_rad": 12.566370614359172,
+        "deviation_energy_rad2s": 0.002500000000000001,
+        "derivative_energy_rad2_per_s": 3.5530575843921697,
+        "peak_deviation_upper_rad": 0.16927053408400364,
+        "peak_rate_deviation_upper_rad_s": 5.9563491689124355
+      }
+    },
+    {
+      "coefficients": [
+        -0.6454972243679028,
+        -0.6123724356957945,
+        -0.4564354645876384
+      ],
+      "score": 0.7993216365571666,
+      "model_variance_ratios": [
+        0.7987456093757387,
+        0.7993216365571666
+      ],
+      "budgets": {
+        "phase_advance_rad": 12.566370614359172,
+        "deviation_energy_rad2s": 0.0025,
+        "derivative_energy_rad2_per_s": 3.5530575843921697,
+        "peak_deviation_upper_rad": 0.1714305124651336,
+        "peak_rate_deviation_upper_rad_s": 5.987614034258816
+      }
+    },
+    {
+      "coefficients": [
+        -0.6454972243679028,
+        -0.6123724356957945,
+        0.4564354645876384
+      ],
+      "score": 1.3260914244601951,
+      "model_variance_ratios": [
+        1.3260914244601951,
+        1.3242465447113947
+      ],
+      "budgets": {
+        "phase_advance_rad": 12.566370614359172,
+        "deviation_energy_rad2s": 0.0025,
+        "derivative_energy_rad2_per_s": 3.5530575843921697,
+        "peak_deviation_upper_rad": 0.1714305124651336,
+        "peak_rate_deviation_upper_rad_s": 5.987614034258816
+      }
+    },
+    {
+      "coefficients": [
+        -0.6454972243679028,
+        0.6123724356957945,
+        -0.4564354645876384
+      ],
+      "score": 1.4002064897193494,
+      "model_variance_ratios": [
+        1.4002064897193494,
+        1.3983210520523464
+      ],
+      "budgets": {
+        "phase_advance_rad": 12.566370614359172,
+        "deviation_energy_rad2s": 0.0025,
+        "derivative_energy_rad2_per_s": 3.5530575843921697,
+        "peak_deviation_upper_rad": 0.1714305124651336,
+        "peak_rate_deviation_upper_rad_s": 5.987614034258816
+      }
+    },
+    {
+      "coefficients": [
+        -0.6454972243679028,
+        0.6123724356957945,
+        0.4564354645876384
+      ],
+      "score": 0.7989888192827168,
+      "model_variance_ratios": [
+        0.7984067272068874,
+        0.7989888192827168
+      ],
+      "budgets": {
+        "phase_advance_rad": 12.566370614359172,
+        "deviation_energy_rad2s": 0.0025,
+        "derivative_energy_rad2_per_s": 3.5530575843921697,
+        "peak_deviation_upper_rad": 0.1714305124651336,
+        "peak_rate_deviation_upper_rad_s": 5.987614034258816
+      }
+    },
+    {
+      "coefficients": [
+        0.6454972243679028,
+        -0.6123724356957945,
+        -0.4564354645876384
+      ],
+      "score": 0.7989893318986275,
+      "model_variance_ratios": [
+        0.798406727206887,
+        0.7989893318986275
+      ],
+      "budgets": {
+        "phase_advance_rad": 12.566370614359172,
+        "deviation_energy_rad2s": 0.0025,
+        "derivative_energy_rad2_per_s": 3.5530575843921697,
+        "peak_deviation_upper_rad": 0.1714305124651336,
+        "peak_rate_deviation_upper_rad_s": 5.987614034258816
+      }
+    },
+    {
+      "coefficients": [
+        0.6454972243679028,
+        -0.6123724356957945,
+        0.4564354645876384
+      ],
+      "score": 1.4002064897193502,
+      "model_variance_ratios": [
+        1.4002064897193502,
+        1.3983213044468947
+      ],
+      "budgets": {
+        "phase_advance_rad": 12.566370614359172,
+        "deviation_energy_rad2s": 0.0025,
+        "derivative_energy_rad2_per_s": 3.5530575843921697,
+        "peak_deviation_upper_rad": 0.1714305124651336,
+        "peak_rate_deviation_upper_rad_s": 5.987614034258816
+      }
+    },
+    {
+      "coefficients": [
+        0.6454972243679028,
+        0.6123724356957945,
+        -0.4564354645876384
+      ],
+      "score": 1.3260914244601896,
+      "model_variance_ratios": [
+        1.3260914244601896,
+        1.3242465432616484
+      ],
+      "budgets": {
+        "phase_advance_rad": 12.566370614359172,
+        "deviation_energy_rad2s": 0.0025,
+        "derivative_energy_rad2_per_s": 3.5530575843921697,
+        "peak_deviation_upper_rad": 0.1714305124651336,
+        "peak_rate_deviation_upper_rad_s": 5.987614034258816
+      }
+    },
+    {
+      "coefficients": [
+        0.6454972243679028,
+        0.6123724356957945,
+        0.4564354645876384
+      ],
+      "score": 0.7993208820737896,
+      "model_variance_ratios": [
+        0.7987456093757398,
+        0.7993208820737896
+      ],
+      "budgets": {
+        "phase_advance_rad": 12.566370614359172,
+        "deviation_energy_rad2s": 0.0025,
+        "derivative_energy_rad2_per_s": 3.5530575843921697,
+        "peak_deviation_upper_rad": 0.1714305124651336,
+        "peak_rate_deviation_upper_rad_s": 5.987614034258816
+      }
+    },
+    {
+      "coefficients": [
+        -0.7071067811865476,
+        -0.5,
+        -0.5
+      ],
+      "score": 0.8182428509398941,
+      "model_variance_ratios": [
+        0.8176959505798304,
+        0.8182428509398941
+      ],
+      "budgets": {
+        "phase_advance_rad": 12.566370614359172,
+        "deviation_energy_rad2s": 0.0025000000000000005,
+        "derivative_energy_rad2_per_s": 3.5530575843921697,
+        "peak_deviation_upper_rad": 0.17071067811865476,
+        "peak_rate_deviation_upper_rad_s": 5.915124833375343
+      }
+    },
+    {
+      "coefficients": [
+        -0.7071067811865476,
+        -0.5,
+        0.5
+      ],
+      "score": 1.275365917054126,
+      "model_variance_ratios": [
+        1.275365917054126,
+        1.2738263427439918
+      ],
+      "budgets": {
+        "phase_advance_rad": 12.566370614359172,
+        "deviation_energy_rad2s": 0.0025000000000000005,
+        "derivative_energy_rad2_per_s": 3.5530575843921697,
+        "peak_deviation_upper_rad": 0.17071067811865476,
+        "peak_rate_deviation_upper_rad_s": 5.915124833375343
+      }
+    },
+    {
+      "coefficients": [
+        -0.7071067811865476,
+        0.5,
+        -0.5
+      ],
+      "score": 1.346910902618121,
+      "model_variance_ratios": [
+        1.346910902618121,
+        1.3453626469843942
+      ],
+      "budgets": {
+        "phase_advance_rad": 12.566370614359172,
+        "deviation_energy_rad2s": 0.0025000000000000005,
+        "derivative_energy_rad2_per_s": 3.5530575843921697,
+        "peak_deviation_upper_rad": 0.17071067811865476,
+        "peak_rate_deviation_upper_rad_s": 5.915124833375343
+      }
+    },
+    {
+      "coefficients": [
+        -0.7071067811865476,
+        0.5,
+        0.5
+      ],
+      "score": 0.8135506812817289,
+      "model_variance_ratios": [
+        0.8130146531243676,
+        0.8135506812817289
+      ],
+      "budgets": {
+        "phase_advance_rad": 12.566370614359172,
+        "deviation_energy_rad2s": 0.0025000000000000005,
+        "derivative_energy_rad2_per_s": 3.5530575843921697,
+        "peak_deviation_upper_rad": 0.17071067811865476,
+        "peak_rate_deviation_upper_rad_s": 5.915124833375343
+      }
+    },
+    {
+      "coefficients": [
+        0.7071067811865476,
+        -0.5,
+        -0.5
+      ],
+      "score": 0.8135511719729696,
+      "model_variance_ratios": [
+        0.8130146531243673,
+        0.8135511719729696
+      ],
+      "budgets": {
+        "phase_advance_rad": 12.566370614359172,
+        "deviation_energy_rad2s": 0.0025000000000000005,
+        "derivative_energy_rad2_per_s": 3.5530575843921697,
+        "peak_deviation_upper_rad": 0.17071067811865476,
+        "peak_rate_deviation_upper_rad_s": 5.915124833375343
+      }
+    },
+    {
+      "coefficients": [
+        0.7071067811865476,
+        -0.5,
+        0.5
+      ],
+      "score": 1.3469109026181227,
+      "model_variance_ratios": [
+        1.3469109026181227,
+        1.345362966567551
+      ],
+      "budgets": {
+        "phase_advance_rad": 12.566370614359172,
+        "deviation_energy_rad2s": 0.0025000000000000005,
+        "derivative_energy_rad2_per_s": 3.5530575843921697,
+        "peak_deviation_upper_rad": 0.17071067811865476,
+        "peak_rate_deviation_upper_rad_s": 5.915124833375343
+      }
+    },
+    {
+      "coefficients": [
+        0.7071067811865476,
+        0.5,
+        -0.5
+      ],
+      "score": 1.275365917054127,
+      "model_variance_ratios": [
+        1.275365917054127,
+        1.2738263534162473
+      ],
+      "budgets": {
+        "phase_advance_rad": 12.566370614359172,
+        "deviation_energy_rad2s": 0.0025000000000000005,
+        "derivative_energy_rad2_per_s": 3.5530575843921697,
+        "peak_deviation_upper_rad": 0.17071067811865476,
+        "peak_rate_deviation_upper_rad_s": 5.915124833375343
+      }
+    },
+    {
+      "coefficients": [
+        0.7071067811865476,
+        0.5,
+        0.5
+      ],
+      "score": 0.8182421472948549,
+      "model_variance_ratios": [
+        0.8176959505798297,
+        0.8182421472948549
+      ],
+      "budgets": {
+        "phase_advance_rad": 12.566370614359172,
+        "deviation_energy_rad2s": 0.0025000000000000005,
+        "derivative_energy_rad2_per_s": 3.5530575843921697,
+        "peak_deviation_upper_rad": 0.17071067811865476,
+        "peak_rate_deviation_upper_rad_s": 5.915124833375343
+      }
+    },
+    {
+      "coefficients": [
+        -0.7637626158259733,
+        -0.3535533905932739,
+        -0.5400617248673216
+      ],
+      "score": 0.85765100056401,
+      "model_variance_ratios": [
+        0.8571812340240279,
+        0.85765100056401
+      ],
+      "budgets": {
+        "phase_advance_rad": 12.566370614359172,
+        "deviation_energy_rad2s": 0.0025000000000000005,
+        "derivative_energy_rad2_per_s": 3.5530575843921683,
+        "peak_deviation_upper_rad": 0.1657377731286569,
+        "peak_rate_deviation_upper_rad_s": 5.68594518529009
+      }
+    },
+    {
+      "coefficients": [
+        -0.7637626158259733,
+        -0.3535533905932739,
+        0.5400617248673216
+      ],
+      "score": 1.1883601772192303,
+      "model_variance_ratios": [
+        1.1883601772192303,
+        1.1873221222688857
+      ],
+      "budgets": {
+        "phase_advance_rad": 12.566370614359172,
+        "deviation_energy_rad2s": 0.0025000000000000005,
+        "derivative_energy_rad2_per_s": 3.5530575843921683,
+        "peak_deviation_upper_rad": 0.1657377731286569,
+        "peak_rate_deviation_upper_rad_s": 5.68594518529009
+      }
+    },
+    {
+      "coefficients": [
+        -0.7637626158259733,
+        0.3535533905932739,
+        -0.5400617248673216
+      ],
+      "score": 1.249980472636843,
+      "model_variance_ratios": [
+        1.249980472636843,
+        1.2489806204798923
+      ],
+      "budgets": {
+        "phase_advance_rad": 12.566370614359172,
+        "deviation_energy_rad2s": 0.0025000000000000005,
+        "derivative_energy_rad2_per_s": 3.5530575843921683,
+        "peak_deviation_upper_rad": 0.1657377731286569,
+        "peak_rate_deviation_upper_rad_s": 5.68594518529009
+      }
+    },
+    {
+      "coefficients": [
+        -0.7637626158259733,
+        0.3535533905932739,
+        0.5400617248673216
+      ],
+      "score": 0.8463639507298943,
+      "model_variance_ratios": [
+        0.8459281580211658,
+        0.8463639507298943
+      ],
+      "budgets": {
+        "phase_advance_rad": 12.566370614359172,
+        "deviation_energy_rad2s": 0.0025000000000000005,
+        "derivative_energy_rad2_per_s": 3.5530575843921683,
+        "peak_deviation_upper_rad": 0.1657377731286569,
+        "peak_rate_deviation_upper_rad_s": 5.68594518529009
+      }
+    },
+    {
+      "coefficients": [
+        0.7637626158259733,
+        -0.3535533905932739,
+        -0.5400617248673216
+      ],
+      "score": 0.846364396451007,
+      "model_variance_ratios": [
+        0.8459281580211664,
+        0.846364396451007
+      ],
+      "budgets": {
+        "phase_advance_rad": 12.566370614359172,
+        "deviation_energy_rad2s": 0.0025000000000000005,
+        "derivative_energy_rad2_per_s": 3.5530575843921683,
+        "peak_deviation_upper_rad": 0.1657377731286569,
+        "peak_rate_deviation_upper_rad_s": 5.68594518529009
+      }
+    },
+    {
+      "coefficients": [
+        0.7637626158259733,
+        -0.3535533905932739,
+        0.5400617248673216
+      ],
+      "score": 1.249980472636847,
+      "model_variance_ratios": [
+        1.249980472636847,
+        1.2489808794566886
+      ],
+      "budgets": {
+        "phase_advance_rad": 12.566370614359172,
+        "deviation_energy_rad2s": 0.0025000000000000005,
+        "derivative_energy_rad2_per_s": 3.5530575843921683,
+        "peak_deviation_upper_rad": 0.1657377731286569,
+        "peak_rate_deviation_upper_rad_s": 5.68594518529009
+      }
+    },
+    {
+      "coefficients": [
+        0.7637626158259733,
+        0.3535533905932739,
+        -0.5400617248673216
+      ],
+      "score": 1.1883601772192305,
+      "model_variance_ratios": [
+        1.1883601772192305,
+        1.1873221878535547
+      ],
+      "budgets": {
+        "phase_advance_rad": 12.566370614359172,
+        "deviation_energy_rad2s": 0.0025000000000000005,
+        "derivative_energy_rad2_per_s": 3.5530575843921683,
+        "peak_deviation_upper_rad": 0.1657377731286569,
+        "peak_rate_deviation_upper_rad_s": 5.68594518529009
+      }
+    },
+    {
+      "coefficients": [
+        0.7637626158259733,
+        0.3535533905932739,
+        0.5400617248673216
+      ],
+      "score": 0.8576504021581141,
+      "model_variance_ratios": [
+        0.857181234024027,
+        0.8576504021581141
+      ],
+      "budgets": {
+        "phase_advance_rad": 12.566370614359172,
+        "deviation_energy_rad2s": 0.0025000000000000005,
+        "derivative_energy_rad2_per_s": 3.5530575843921683,
+        "peak_deviation_upper_rad": 0.1657377731286569,
+        "peak_rate_deviation_upper_rad_s": 5.68594518529009
+      }
+    },
+    {
+      "coefficients": [
+        -0.816496580927726,
+        -0.0,
+        -0.5773502691896257
+      ],
+      "score": 1.0153268615077269,
+      "model_variance_ratios": [
+        1.0153032228320713,
+        1.0153268615077269
+      ],
+      "budgets": {
+        "phase_advance_rad": 12.566370614359172,
+        "deviation_energy_rad2s": 0.0025000000000000005,
+        "derivative_energy_rad2_per_s": 3.553057584392169,
+        "peak_deviation_upper_rad": 0.13938468501173518,
+        "peak_rate_deviation_upper_rad_s": 4.653638592597926
+      }
+    },
+    {
+      "coefficients": [
+        -0.816496580927726,
+        -0.0,
+        0.5773502691896257
+      ],
+      "score": 0.9826836320510561,
+      "model_variance_ratios": [
+        0.9826836320510561,
+        0.9826317671120259
+      ],
+      "budgets": {
+        "phase_advance_rad": 12.566370614359172,
+        "deviation_energy_rad2s": 0.0025000000000000005,
+        "derivative_energy_rad2_per_s": 3.553057584392169,
+        "peak_deviation_upper_rad": 0.13938468501173518,
+        "peak_rate_deviation_upper_rad_s": 4.653638592597926
+      }
+    },
+    {
+      "coefficients": [
+        -0.816496580927726,
+        0.0,
+        -0.5773502691896257
+      ],
+      "score": 1.0153268615077269,
+      "model_variance_ratios": [
+        1.0153032228320713,
+        1.0153268615077269
+      ],
+      "budgets": {
+        "phase_advance_rad": 12.566370614359172,
+        "deviation_energy_rad2s": 0.0025000000000000005,
+        "derivative_energy_rad2_per_s": 3.553057584392169,
+        "peak_deviation_upper_rad": 0.13938468501173518,
+        "peak_rate_deviation_upper_rad_s": 4.653638592597926
+      }
+    },
+    {
+      "coefficients": [
+        -0.816496580927726,
+        0.0,
+        0.5773502691896257
+      ],
+      "score": 0.9826836320510561,
+      "model_variance_ratios": [
+        0.9826836320510561,
+        0.9826317671120259
+      ],
+      "budgets": {
+        "phase_advance_rad": 12.566370614359172,
+        "deviation_energy_rad2s": 0.0025000000000000005,
+        "derivative_energy_rad2_per_s": 3.553057584392169,
+        "peak_deviation_upper_rad": 0.13938468501173518,
+        "peak_rate_deviation_upper_rad_s": 4.653638592597926
+      }
+    },
+    {
+      "coefficients": [
+        0.816496580927726,
+        -0.0,
+        -0.5773502691896257
+      ],
+      "score": 0.9826836320510559,
+      "model_variance_ratios": [
+        0.9826836320510559,
+        0.9826320415601009
+      ],
+      "budgets": {
+        "phase_advance_rad": 12.566370614359172,
+        "deviation_energy_rad2s": 0.0025000000000000005,
+        "derivative_energy_rad2_per_s": 3.553057584392169,
+        "peak_deviation_upper_rad": 0.13938468501173518,
+        "peak_rate_deviation_upper_rad_s": 4.653638592597926
+      }
+    },
+    {
+      "coefficients": [
+        0.816496580927726,
+        -0.0,
+        0.5773502691896257
+      ],
+      "score": 1.0153266666102723,
+      "model_variance_ratios": [
+        1.0153032228320715,
+        1.0153266666102723
+      ],
+      "budgets": {
+        "phase_advance_rad": 12.566370614359172,
+        "deviation_energy_rad2s": 0.0025000000000000005,
+        "derivative_energy_rad2_per_s": 3.553057584392169,
+        "peak_deviation_upper_rad": 0.13938468501173518,
+        "peak_rate_deviation_upper_rad_s": 4.653638592597926
+      }
+    },
+    {
+      "coefficients": [
+        0.816496580927726,
+        0.0,
+        -0.5773502691896257
+      ],
+      "score": 0.9826836320510559,
+      "model_variance_ratios": [
+        0.9826836320510559,
+        0.9826320415601009
+      ],
+      "budgets": {
+        "phase_advance_rad": 12.566370614359172,
+        "deviation_energy_rad2s": 0.0025000000000000005,
+        "derivative_energy_rad2_per_s": 3.553057584392169,
+        "peak_deviation_upper_rad": 0.13938468501173518,
+        "peak_rate_deviation_upper_rad_s": 4.653638592597926
+      }
+    },
+    {
+      "coefficients": [
+        0.816496580927726,
+        0.0,
+        0.5773502691896257
+      ],
+      "score": 1.0153266666102723,
+      "model_variance_ratios": [
+        1.0153032228320715,
+        1.0153266666102723
+      ],
+      "budgets": {
+        "phase_advance_rad": 12.566370614359172,
+        "deviation_energy_rad2s": 0.0025000000000000005,
+        "derivative_energy_rad2_per_s": 3.553057584392169,
+        "peak_deviation_upper_rad": 0.13938468501173518,
+        "peak_rate_deviation_upper_rad_s": 4.653638592597926
+      }
+    }
+  ],
+  "observation_inputs_used": false,
+  "hardware_legal_command_claim": false
+}

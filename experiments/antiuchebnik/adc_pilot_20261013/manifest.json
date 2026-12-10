@@ -1,0 +1,77 @@
+{
+  "study": "adc",
+  "seeds": [
+    130200,
+    130201,
+    130202,
+    130203,
+    130204,
+    130205
+  ],
+  "cases": [
+    "nominal",
+    "voltage_limited",
+    "drift_limited"
+  ],
+  "arms": [
+    "adaptive_foc",
+    "voltage_only",
+    "timing_only",
+    "joint"
+  ],
+  "source_sha256": {
+    "C:\\mic_theory\\tools\\study_antiuchebnik_adc_flux.py": "61b016bd54c0adf192a4867014eedb17607a9ebe9d20a736419cb5da10a7c4bc",
+    "C:\\mic_theory\\control\\antiuchebnik_pilot.py": "511b9eac278a2f977466f23e9f470a7ea9a74b0a1c5d452877d8df21c9d195e0",
+    "C:\\mic_theory\\control\\current_only_induction_ekf.py": "ba16e37da2dc061068fd684a1e3c094f6577321a019849c2b1fbae7f9b2d5afc",
+    "C:\\mic_theory\\control\\current_only_speed_foc.py": "5d49f6966ed35f73f4a1ccb652c76020f45ef37ca43de68ec5552ced94f9b698",
+    "C:\\mic_theory\\control\\leakage_adaptive_induction_ekf.py": "bd4ca2e94b5ef620a1db491c94e311696f9fc277506f864c12fe7a6802604390",
+    "C:\\mic_theory\\control\\parameter_adaptive_induction_ekf.py": "36081be5d61df67ebf5a3abf60cb1bcc915945c11ac30973edaae7e5f1b99e21",
+    "C:\\mic_theory\\control\\predictive_current_voltage_projection.py": "11325a0a4efad89a90d4b1b9360ba610bb459a4bb49b5ccbcdb799add7d89797",
+    "C:\\mic_theory\\models\\energy_saturated_induction.py": "3d7a2cb8e10903c236cf7b2e05ac953ee93033983be88dc28768d4e50b3e30e4",
+    "C:\\mic_theory\\tools\\study_current_observer_stress.py": "c37f645984fdc2f4ba4912470ef3581a025a00ae43b7c3ee89be9fd4a87dfd31",
+    "C:\\mic_theory\\tools\\study_current_only_speed_loop.py": "f2635275d788919120a46d2afff186686e3384094506b72d547f45226c115ee3",
+    "C:\\mic_theory\\tools\\study_voltage_bias_full_loop.py": "8a9fca63a78e00d1577b6d6e2317a405009e4ea8cfc15cb811a25a1ce3baa3ca",
+    "C:\\mic_theory\\docs\\antiuchebnik_simulation_protocol_20261013.md": "ee4b2cd623980c9314ce8c0ba6a00011b3e7201701462b67aabba6cbb9309f0b",
+    "C:\\mic_theory\\docs\\antiuchebnik_adc_flux_protocol_20261013.md": "c26b689c98c44c51bc4a46ce126858f9945d44b570b73635715a8863eb9384c5",
+    "C:\\mic_theory\\tests\\test_antiuchebnik_pilot.py": "254aa1daed35b57fd393ed781596f316625951eec5c19009ee68b86011167cd7",
+    "C:\\mic_theory\\tools\\antiuchebnik_prerequisites.py": "3c475e13773e834d0065a7913664dd033e0a9663b9704933fd6867c4c1957883",
+    "C:\\mic_practice\\artifacts\\air56b2_fidelity_bundle.json": "5a95aab1a02643f17e4a41f7a2e957cc1de43d5f13d7487a7fbed7ec7748b115",
+    "C:\\mic_practice\\research\\mic_ai_theory\\snh_pwm\\source\\models\\induction_motor_current_flux_rk4.py": "943956c0d62f2f382ac25e4728b97a1a7411cf7972e1fa309778b518a47e1dfa",
+    "C:\\mic_theory\\experiments\\antiuchebnik\\prerequisites_20261013.json": "1d7a71f4f0474759726fdaedc923b2f9f260447b55fa86a658a8f8086281e60d"
+  },
+  "dt_s": 0.0001,
+  "duration_s": 2.5,
+  "exploratory": true,
+  "holdout_opened": false,
+  "hardware_operated": false,
+  "nominal_prior": {
+    "rs": 7.8680919534358695,
+    "rr": 20.831969806024176,
+    "ls": 0.4848975835206992,
+    "lr": 0.48434230603642564,
+    "lm": 0.48240691185340717,
+    "inertia": 7.646282455209753e-05,
+    "friction": 0.00011804380989131773,
+    "pole_pairs": 1
+  },
+  "expected_trials": 72,
+  "pwm_period_s": 0.0001,
+  "adc_times_s": [
+    9.999999999999999e-06,
+    1.2499999999999999e-05,
+    1.4999999999999999e-05,
+    1.75e-05,
+    1.9999999999999998e-05,
+    2.2499999999999998e-05,
+    2.4999999999999998e-05
+  ],
+  "adc_guard_s": 9.2e-06,
+  "voltage_scales": [
+    1.0,
+    0.97,
+    0.94,
+    0.9
+  ],
+  "adc_joint_uncertainty_weight": 1.0,
+  "voltage_copper_core_model": false
+}

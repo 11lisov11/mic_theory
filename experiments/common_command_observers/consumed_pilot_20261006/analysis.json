@@ -1,0 +1,95 @@
+{
+  "raw_sha256": "6ace9f3d8f3c0dda9e3f31b1852545dbb9061d56bdf10755ab8e275501fd77b4",
+  "acquisition_gate_passed": true,
+  "total_known_command_steps": 300000,
+  "total_received_current_samples": 299202,
+  "differences": [
+    {
+      "scenario": "nominal",
+      "distortion": "none",
+      "eligible": true,
+      "prediction_rms_ratio": 1.0000018665744608,
+      "gaussian_nll_difference": 4.50053593192834e-05
+    },
+    {
+      "scenario": "nominal",
+      "distortion": "constant",
+      "eligible": true,
+      "prediction_rms_ratio": 0.041266800446731554,
+      "gaussian_nll_difference": -811.6129807447908
+    },
+    {
+      "scenario": "nominal",
+      "distortion": "current_sign",
+      "eligible": true,
+      "prediction_rms_ratio": 1.0029625887126825,
+      "gaussian_nll_difference": 0.008115657002032428
+    },
+    {
+      "scenario": "parameter_drift",
+      "distortion": "none",
+      "eligible": true,
+      "prediction_rms_ratio": 0.9999776395702213,
+      "gaussian_nll_difference": 4.8645560127624776e-05
+    },
+    {
+      "scenario": "parameter_drift",
+      "distortion": "constant",
+      "eligible": true,
+      "prediction_rms_ratio": 0.03153894189623379,
+      "gaussian_nll_difference": -1226.2050664879655
+    },
+    {
+      "scenario": "parameter_drift",
+      "distortion": "current_sign",
+      "eligible": true,
+      "prediction_rms_ratio": 1.0002983300122326,
+      "gaussian_nll_difference": 0.0010692389925255341
+    },
+    {
+      "scenario": "composite",
+      "distortion": "none",
+      "eligible": true,
+      "prediction_rms_ratio": 0.9998984262876219,
+      "gaussian_nll_difference": -0.0002933580056723173
+    },
+    {
+      "scenario": "composite",
+      "distortion": "constant",
+      "eligible": true,
+      "prediction_rms_ratio": 0.13341969200483608,
+      "gaussian_nll_difference": -110.6059067402966
+    },
+    {
+      "scenario": "composite",
+      "distortion": "current_sign",
+      "eligible": true,
+      "prediction_rms_ratio": 1.0000704442381567,
+      "gaussian_nll_difference": 0.0017073448045858974
+    },
+    {
+      "scenario": "slow_composite",
+      "distortion": "none",
+      "eligible": true,
+      "prediction_rms_ratio": 0.9986772475708159,
+      "gaussian_nll_difference": -0.00027611769841051625
+    },
+    {
+      "scenario": "slow_composite",
+      "distortion": "constant",
+      "eligible": true,
+      "prediction_rms_ratio": 0.28165954609248406,
+      "gaussian_nll_difference": -10.455969058287288
+    },
+    {
+      "scenario": "slow_composite",
+      "distortion": "current_sign",
+      "eligible": true,
+      "prediction_rms_ratio": 1.034661870192028,
+      "gaussian_nll_difference": 0.10451847371396727
+    }
+  ],
+  "statistical_superiority_claim": false,
+  "repeat_audit_sha256": "f5721022b7480b3aec59a0661a7a1ddfc97c72a557fbc47252f88e3740ab7a37",
+  "regression_xml_sha256": "e587d233d1624c663e1f76f668ac8e132849d20cac79211e8abcd6f9db9cc26f"
+}

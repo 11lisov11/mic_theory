@@ -1,0 +1,121 @@
+{
+  "status": "synthetic_current_loop_only",
+  "seed_range": [
+    40200,
+    40202
+  ],
+  "steps": 800,
+  "arms": [
+    "regret_only",
+    "consensus_regret"
+  ],
+  "scenarios": [
+    "load_step",
+    "rs_error",
+    "noise_x3"
+  ],
+  "analysis": {
+    "mean_current_tracking_error_a": {
+      "method": "seed-group bootstrap max-|t| simultaneous 95% intervals",
+      "bootstrap_repeats": 10000,
+      "policies": [
+        "regret_only",
+        "consensus_regret"
+      ],
+      "seed_range": [
+        40200,
+        40202
+      ],
+      "seed_count": 3,
+      "cell_count": 3,
+      "critical_max_t": 1.0000000000000002,
+      "positive_effect_means_policy_a_lower_speed_error": true,
+      "cells": [
+        {
+          "scenario": "load_step",
+          "controller": "consensus_ablation",
+          "mean_policy_b_minus_a_rad_s": 0.0,
+          "simultaneous95_low": 0.0,
+          "simultaneous95_high": 0.0,
+          "nominal_bootstrap95_low": 0.0,
+          "nominal_bootstrap95_high": 0.0
+        },
+        {
+          "scenario": "noise_x3",
+          "controller": "consensus_ablation",
+          "mean_policy_b_minus_a_rad_s": 0.0,
+          "simultaneous95_low": 0.0,
+          "simultaneous95_high": 0.0,
+          "nominal_bootstrap95_low": 0.0,
+          "nominal_bootstrap95_high": 0.0
+        },
+        {
+          "scenario": "rs_error",
+          "controller": "consensus_ablation",
+          "mean_policy_b_minus_a_rad_s": 1.1893552561708284e-05,
+          "simultaneous95_low": -1.6940658945086007e-21,
+          "simultaneous95_high": 2.378710512341657e-05,
+          "nominal_bootstrap95_low": 0.0,
+          "nominal_bootstrap95_high": 3.568065768512485e-05
+        }
+      ]
+    },
+    "switch_events": {
+      "method": "seed-group bootstrap max-|t| simultaneous 95% intervals",
+      "bootstrap_repeats": 10000,
+      "policies": [
+        "regret_only",
+        "consensus_regret"
+      ],
+      "seed_range": [
+        40200,
+        40202
+      ],
+      "seed_count": 3,
+      "cell_count": 3,
+      "critical_max_t": 0.0,
+      "positive_effect_means_policy_a_lower_speed_error": true,
+      "cells": [
+        {
+          "scenario": "load_step",
+          "controller": "consensus_ablation",
+          "mean_policy_b_minus_a_rad_s": 0.0,
+          "simultaneous95_low": 0.0,
+          "simultaneous95_high": 0.0,
+          "nominal_bootstrap95_low": 0.0,
+          "nominal_bootstrap95_high": 0.0
+        },
+        {
+          "scenario": "noise_x3",
+          "controller": "consensus_ablation",
+          "mean_policy_b_minus_a_rad_s": 0.0,
+          "simultaneous95_low": 0.0,
+          "simultaneous95_high": 0.0,
+          "nominal_bootstrap95_low": 0.0,
+          "nominal_bootstrap95_high": 0.0
+        },
+        {
+          "scenario": "rs_error",
+          "controller": "consensus_ablation",
+          "mean_policy_b_minus_a_rad_s": 0.0,
+          "simultaneous95_low": 0.0,
+          "simultaneous95_high": 0.0,
+          "nominal_bootstrap95_low": 0.0,
+          "nominal_bootstrap95_high": 0.0
+        }
+      ]
+    }
+  },
+  "source_sha256": {
+    "tools/study_consensus_regret_pwm.py": "43d3e140590afc2f6eb43abea0181a7931b0fc467f9a61d98d8ac5b981da014b",
+    "tools/run_safe_neural_horizon_pwm_study.py": "52460999dde524d00fe9a240c26ea09e64a4562d3f9ff8aa8f12c9b859299407",
+    "models/induction_motor_alpha_beta.py": "c008ef84727815c3844bd09c9f61470bc7a4b7de6047fd5bd7a3d059b7750c57",
+    "models/two_level_inverter.py": "99db8b14ba1368303b751a8a263c3873bcf737e2c6fa4b0f832d6fa6583b050d",
+    "config/env.py": "d1a6e106e0838f75bebc99783c9ffce76ff97acef60687dbb94b5bdc03c4d400",
+    "tools/study_consensus_regret_ablation.py": "c991628a1e3a04cbe31d4a798492f3a24a9fd4d332604f0b2920a834a4a407a1",
+    "tools/analyze_control_feedback_oracle.py": "088eca4e2afe0a3efc7f49eef4aa330fc23271633feeb888a2dc72443c3b23a1"
+  },
+  "total_overcurrent_steps": 0,
+  "true_state_or_angle_delivered_to_policy": false,
+  "hardware_claim": false
+}

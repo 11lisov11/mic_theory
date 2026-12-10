@@ -1,0 +1,76 @@
+{
+  "status": "host_current_only_speed_loop",
+  "hardware_claim": false,
+  "measurement_contract": "sampled_stator_current_and_reconstructed_command_voltage",
+  "plant_state_passed_to_policy": false,
+  "plant": "independent_current_flux_rk4",
+  "inverter": "averaged_limited_voltage_with_drop_no_gate_waveforms",
+  "motor_parameters_identified": false,
+  "bundle": {
+    "path": "C:\\mic_practice\\artifacts\\air56b2_fidelity_bundle.json",
+    "sha256": "5a95aab1a02643f17e4a41f7a2e957cc1de43d5f13d7487a7fbed7ec7748b115"
+  },
+  "nominal_parameters": {
+    "rs": 7.8680919534358695,
+    "rr": 20.831969806024176,
+    "ls": 0.4848975835206992,
+    "lr": 0.48434230603642564,
+    "lm": 0.48240691185340717,
+    "inertia": 7.646282455209753e-05,
+    "friction": 0.00011804380989131773,
+    "pole_pairs": 1
+  },
+  "controller": {
+    "flux_reference": 0.35,
+    "current_bandwidth": 400.0,
+    "speed_bandwidth": 20.0,
+    "torque_limit": 1.1,
+    "current_limit": 2.8,
+    "preflux_s": 0.25
+  },
+  "dt_s": 0.0001,
+  "rows": [
+    {
+      "seed": 73000,
+      "method": "full_covariance_ekf",
+      "scenario": "startup_load",
+      "duration_s": 2.0,
+      "parameter_span": 0.0,
+      "completed_steps": 20000,
+      "failure": null,
+      "tracking_mae_rad_s": 10.29675845183581,
+      "estimation_mae_rad_s": 0.4234385702050445,
+      "peak_current_a": 1.0672186848463956,
+      "final_speed_rad_s": 150.0174582057556,
+      "final_estimated_speed_rad_s": 150.03050829044102,
+      "mean_nis": 4.424308035614657,
+      "actual_parameters": {
+        "rs": 7.8680919534358695,
+        "rr": 20.831969806024176,
+        "ls": 0.4848975835206992,
+        "lr": 0.48434230603642564,
+        "lm": 0.48240691185340717,
+        "inertia": 7.646282455209753e-05,
+        "friction": 0.00011804380989131773,
+        "pole_pairs": 1
+      },
+      "measurement_covariance": [
+        [
+          9.695663569267623e-05,
+          -2.2963360022406402e-06
+        ],
+        [
+          -2.2963360022406402e-06,
+          0.00010036446752812216
+        ]
+      ]
+    }
+  ],
+  "source_sha256": {
+    "C:\\mic_theory\\control\\current_only_induction_ekf.py": "bf7b71109c9040c7a0ffa0257a959d9768a0f43e836bfb5bb8a9e0832501225d",
+    "C:\\mic_theory\\control\\current_only_speed_foc.py": "bd724fdc54b1894f8c4f34c0cdb4fd7afd172389c1898bd11b0b645ba3fd0ff6",
+    "C:\\mic_theory\\tools\\study_current_only_speed_loop.py": "38f6277278907a718d34ae589c0de0e1c7ba751c579edb4dca9ed82f256dedbb",
+    "C:\\mic_theory\\config\\env.py": "d1a6e106e0838f75bebc99783c9ffce76ff97acef60687dbb94b5bdc03c4d400",
+    "C:\\mic_practice\\research\\mic_ai_theory\\snh_pwm\\source\\models\\induction_motor_current_flux_rk4.py": "943956c0d62f2f382ac25e4728b97a1a7411cf7972e1fa309778b518a47e1dfa"
+  }
+}

@@ -1,0 +1,187 @@
+{
+  "passed": true,
+  "audit_kind": "deterministic steady ideal PWM geometry",
+  "tested_operating_points": 7200,
+  "motor_trials": 0,
+  "new_seed_opened": false,
+  "original_source_sha256": "511b9eac278a2f977466f23e9f470a7ea9a74b0a1c5d452877d8df21c9d195e0",
+  "source_sha256": "bb66f84843b6457a7ea8b810c976bab16f3a9ded2eb9d1b74549706ba838bd9c",
+  "example": {
+    "voltage_v": [
+      0.0,
+      0.0
+    ],
+    "previous_switch_us": [
+      -25.0,
+      -25.0,
+      -25.0
+    ],
+    "next_switch_us": [
+      25.0,
+      25.0,
+      25.0
+    ],
+    "boundary_is_gate_transition": false,
+    "sampling_at_zero_feasible": true,
+    "old_fixed_time_us": 10.0,
+    "old_sigma_a": [
+      0.03552236562108309,
+      0.03552236562108309
+    ],
+    "age_since_actual_switch_us": [
+      35.00000000000001,
+      35.00000000000001
+    ],
+    "assumed_sigma_from_past_actual_switch_a": [
+      0.010001631827129905,
+      0.010001631827129905
+    ],
+    "sigma_correction_is_a_model_assumption_not_hardware_measurement": true
+  },
+  "grid": [
+    {
+      "modulation": 0.0,
+      "angle_count": 360,
+      "old_fixed10_available_fraction": 1.0,
+      "true_edge_boundary0_available_fraction": 1.0,
+      "boundary_recovers_old_missing_angles": 0
+    },
+    {
+      "modulation": 0.049999999999999996,
+      "angle_count": 360,
+      "old_fixed10_available_fraction": 1.0,
+      "true_edge_boundary0_available_fraction": 1.0,
+      "boundary_recovers_old_missing_angles": 0
+    },
+    {
+      "modulation": 0.09999999999999999,
+      "angle_count": 360,
+      "old_fixed10_available_fraction": 1.0,
+      "true_edge_boundary0_available_fraction": 1.0,
+      "boundary_recovers_old_missing_angles": 0
+    },
+    {
+      "modulation": 0.15,
+      "angle_count": 360,
+      "old_fixed10_available_fraction": 1.0,
+      "true_edge_boundary0_available_fraction": 1.0,
+      "boundary_recovers_old_missing_angles": 0
+    },
+    {
+      "modulation": 0.19999999999999998,
+      "angle_count": 360,
+      "old_fixed10_available_fraction": 1.0,
+      "true_edge_boundary0_available_fraction": 1.0,
+      "boundary_recovers_old_missing_angles": 0
+    },
+    {
+      "modulation": 0.24999999999999997,
+      "angle_count": 360,
+      "old_fixed10_available_fraction": 1.0,
+      "true_edge_boundary0_available_fraction": 1.0,
+      "boundary_recovers_old_missing_angles": 0
+    },
+    {
+      "modulation": 0.3,
+      "angle_count": 360,
+      "old_fixed10_available_fraction": 0.9416666666666667,
+      "true_edge_boundary0_available_fraction": 1.0,
+      "boundary_recovers_old_missing_angles": 21
+    },
+    {
+      "modulation": 0.35,
+      "angle_count": 360,
+      "old_fixed10_available_fraction": 0.875,
+      "true_edge_boundary0_available_fraction": 1.0,
+      "boundary_recovers_old_missing_angles": 45
+    },
+    {
+      "modulation": 0.39999999999999997,
+      "angle_count": 360,
+      "old_fixed10_available_fraction": 0.825,
+      "true_edge_boundary0_available_fraction": 1.0,
+      "boundary_recovers_old_missing_angles": 63
+    },
+    {
+      "modulation": 0.44999999999999996,
+      "angle_count": 360,
+      "old_fixed10_available_fraction": 0.7916666666666666,
+      "true_edge_boundary0_available_fraction": 1.0,
+      "boundary_recovers_old_missing_angles": 75
+    },
+    {
+      "modulation": 0.49999999999999994,
+      "angle_count": 360,
+      "old_fixed10_available_fraction": 0.7583333333333333,
+      "true_edge_boundary0_available_fraction": 1.0,
+      "boundary_recovers_old_missing_angles": 87
+    },
+    {
+      "modulation": 0.5499999999999999,
+      "angle_count": 360,
+      "old_fixed10_available_fraction": 0.7416666666666667,
+      "true_edge_boundary0_available_fraction": 1.0,
+      "boundary_recovers_old_missing_angles": 93
+    },
+    {
+      "modulation": 0.6,
+      "angle_count": 360,
+      "old_fixed10_available_fraction": 0.7083333333333334,
+      "true_edge_boundary0_available_fraction": 1.0,
+      "boundary_recovers_old_missing_angles": 105
+    },
+    {
+      "modulation": 0.6499999999999999,
+      "angle_count": 360,
+      "old_fixed10_available_fraction": 0.6916666666666667,
+      "true_edge_boundary0_available_fraction": 1.0,
+      "boundary_recovers_old_missing_angles": 111
+    },
+    {
+      "modulation": 0.7,
+      "angle_count": 360,
+      "old_fixed10_available_fraction": 0.6916666666666667,
+      "true_edge_boundary0_available_fraction": 1.0,
+      "boundary_recovers_old_missing_angles": 111
+    },
+    {
+      "modulation": 0.7499999999999999,
+      "angle_count": 360,
+      "old_fixed10_available_fraction": 0.675,
+      "true_edge_boundary0_available_fraction": 0.9916666666666667,
+      "boundary_recovers_old_missing_angles": 114
+    },
+    {
+      "modulation": 0.7999999999999999,
+      "angle_count": 360,
+      "old_fixed10_available_fraction": 0.6583333333333333,
+      "true_edge_boundary0_available_fraction": 0.9583333333333334,
+      "boundary_recovers_old_missing_angles": 108
+    },
+    {
+      "modulation": 0.85,
+      "angle_count": 360,
+      "old_fixed10_available_fraction": 0.6583333333333333,
+      "true_edge_boundary0_available_fraction": 0.925,
+      "boundary_recovers_old_missing_angles": 96
+    },
+    {
+      "modulation": 0.8999999999999999,
+      "angle_count": 360,
+      "old_fixed10_available_fraction": 0.6416666666666667,
+      "true_edge_boundary0_available_fraction": 0.8916666666666667,
+      "boundary_recovers_old_missing_angles": 90
+    },
+    {
+      "modulation": 0.95,
+      "angle_count": 360,
+      "old_fixed10_available_fraction": 0.6416666666666667,
+      "true_edge_boundary0_available_fraction": 0.875,
+      "boundary_recovers_old_missing_angles": 84
+    }
+  ],
+  "old_source_modified": false,
+  "hardware_operated": false,
+  "verdict": "original ADC pilot has a fictitious period-boundary switch in its blanking/noise geometry; 35.74% is not a dissertation control-gain claim",
+  "limits": "steady repeated duties only; dynamic duty history, actual gate ripple, cross-phase transients and ADC aperture remain to be modeled"
+}

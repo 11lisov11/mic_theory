@@ -1,0 +1,34 @@
+{
+  "status": "synthetic_current_loop_only",
+  "seed_range": [
+    40100,
+    40119
+  ],
+  "steps": 2000,
+  "methods": [
+    "nominal_fcs",
+    "minimax_fcs",
+    "consensus_regret"
+  ],
+  "scenarios": [
+    "load_step",
+    "rs_error",
+    "noise_x3"
+  ],
+  "current_limit_a": 2.5,
+  "current_reference_a": 0.7,
+  "current_reference_hz": 10.0,
+  "sensor_noise_std_a": 0.01,
+  "switch_penalty_a2": 0.0025,
+  "source_sha256": {
+    "tools/study_consensus_regret_pwm.py": "43d3e140590afc2f6eb43abea0181a7931b0fc467f9a61d98d8ac5b981da014b",
+    "tools/run_safe_neural_horizon_pwm_study.py": "52460999dde524d00fe9a240c26ea09e64a4562d3f9ff8aa8f12c9b859299407",
+    "models/induction_motor_alpha_beta.py": "c008ef84727815c3844bd09c9f61470bc7a4b7de6047fd5bd7a3d059b7750c57",
+    "models/two_level_inverter.py": "99db8b14ba1368303b751a8a263c3873bcf737e2c6fa4b0f832d6fa6583b050d",
+    "config/env.py": "d1a6e106e0838f75bebc99783c9ffce76ff97acef60687dbb94b5bdc03c4d400"
+  },
+  "total_overcurrent_steps": 0,
+  "total_no_feasible_steps": 0,
+  "true_state_or_angle_delivered_to_policy": false,
+  "hardware_claim": false
+}

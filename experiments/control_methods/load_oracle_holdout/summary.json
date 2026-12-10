@@ -1,0 +1,242 @@
+{
+  "status": "synthetic_host_only",
+  "seed_range": [
+    39100,
+    39119
+  ],
+  "steps_per_trial": 2500,
+  "simulated_duration_s": 0.25,
+  "trial_pairs": 320,
+  "controllers": [
+    "protected_ai_pwm_h1_baseline",
+    "fcs_mpc_one_step_baseline",
+    "foc_svm_key_baseline",
+    "dtc_hysteresis_baseline",
+    "dtc_svm_baseline",
+    "deadbeat_current_baseline",
+    "sensorless_adaptive_foc_baseline",
+    "safe_neural_horizon_pwm_h2"
+  ],
+  "scenarios": [
+    "load_step",
+    "rs_error"
+  ],
+  "policies": [
+    "load_known",
+    "load_hidden"
+  ],
+  "both_arms_suppress_full_plant_state": true,
+  "both_arms_still_have_exact_current_magnitude_and_vdc": true,
+  "hidden_arm_passes_zero_load_estimate_not_a_load_observer": true,
+  "base_motor_parameters": {
+    "Rs": 17.006802721088434,
+    "Rr": 42.17957024079473,
+    "Lls": 0.05,
+    "Llr": 0.05,
+    "Lm": 2.850407894697701,
+    "J": 0.01,
+    "B": 0.001084293285114197,
+    "p": 2,
+    "i_limit": 1.75,
+    "psi_sat": 0.0,
+    "sat_exp": 2.0,
+    "lm_min_scale": 0.2,
+    "rs_temp_coeff": 0.0039,
+    "rr_temp_coeff": 0.0039,
+    "temp_ref_c": 20.0
+  },
+  "inverter_parameters": {
+    "Vdc": 540.0,
+    "f_pwm": 10000.0,
+    "dead_time_s": 1e-06,
+    "min_pulse_s": 2e-06,
+    "r_on_ohm": 0.08,
+    "v_drop_v": 0.8,
+    "e_sw_j_per_a": 2e-06,
+    "thermal_rth_k_per_w": 1.5,
+    "thermal_cth_j_per_k": 10.0,
+    "ambient_c": 25.0
+  },
+  "source_sha256": {
+    "tools/study_control_feedback_oracle.py": "59d22d4f4f32f7c4fed813d6e7a1dfe68b6e407f150c6dd127be1c259e3c5378",
+    "tools/run_safe_neural_horizon_pwm_study.py": "52460999dde524d00fe9a240c26ea09e64a4562d3f9ff8aa8f12c9b859299407",
+    "config/env.py": "d1a6e106e0838f75bebc99783c9ffce76ff97acef60687dbb94b5bdc03c4d400",
+    "models/induction_motor_alpha_beta.py": "c008ef84727815c3844bd09c9f61470bc7a4b7de6047fd5bd7a3d059b7750c57",
+    "models/two_level_inverter.py": "99db8b14ba1368303b751a8a263c3873bcf737e2c6fa4b0f832d6fa6583b050d",
+    "safety/ai_pwm_gateway.py": "1755e255ffb5bbc37db90d71c52b1787ca32df12daf97eefae5a19ad39a21911",
+    "control/protected_ai_pwm_h1_baseline.py": "957a710f5a319d5ea02eb09fe7d4f984f7df8d12a61fd81f989bb067a73089f2",
+    "control/fcs_mpc_baseline.py": "4aa0f1372c9f20d7186942df0280c38290fe4980414ae1b56686b13a48011be4",
+    "control/foc_svm_key_baseline.py": "39668fd1468749015dea92f8172d79526cfbbf98964866f96a991cc86112027a",
+    "control/dtc_baseline.py": "165db23bf9142f901df9759ba833755b9e3e9d79abeb6e2ed22f9f3f2037bd88",
+    "control/dtc_svm_baseline.py": "176d30875d04352dbf64a0309a727c11f9dfea1eb82e8fbe3b6cdebd707ea9d1",
+    "control/deadbeat_current_baseline.py": "739c6f4e37b3db94ac2a56749d98fb815fb72eff9afb00981139df9a6cb0419f",
+    "control/sensorless_adaptive_foc_baseline.py": "3737dcb74bd9de25574b9dd81e2442d47bede1d62dcbc24decabf7b5d2024c39",
+    "control/safe_neural_horizon_pwm.py": "9d23d4c2ce049da6a8ce4453945c29bd41720ae953c5d1acef00a58dc9d673c6",
+    "tools/analyze_control_feedback_oracle.py": "088eca4e2afe0a3efc7f49eef4aa330fc23271633feeb888a2dc72443c3b23a1",
+    "tools/study_control_load_oracle.py": "6a6ca65807d0ebcb3646e9c337551293dc900203638e04e35f1f7bcd18aca9d3"
+  },
+  "safety_violations": 0,
+  "analysis": {
+    "method": "seed-group bootstrap max-|t| simultaneous 95% intervals",
+    "bootstrap_repeats": 10000,
+    "policies": [
+      "load_known",
+      "load_hidden"
+    ],
+    "seed_range": [
+      39100,
+      39119
+    ],
+    "seed_count": 20,
+    "cell_count": 16,
+    "critical_max_t": 2.473969050879927,
+    "positive_effect_means_policy_a_lower_speed_error": true,
+    "cells": [
+      {
+        "scenario": "load_step",
+        "controller": "deadbeat_current_baseline",
+        "mean_policy_b_minus_a_rad_s": 0.0007226809309351268,
+        "simultaneous95_low": 0.00042419795312018783,
+        "simultaneous95_high": 0.0010211639087500657,
+        "nominal_bootstrap95_low": 0.0005352982435553777,
+        "nominal_bootstrap95_high": 0.0009808343117157924
+      },
+      {
+        "scenario": "load_step",
+        "controller": "dtc_hysteresis_baseline",
+        "mean_policy_b_minus_a_rad_s": 0.0,
+        "simultaneous95_low": 0.0,
+        "simultaneous95_high": 0.0,
+        "nominal_bootstrap95_low": 0.0,
+        "nominal_bootstrap95_high": 0.0
+      },
+      {
+        "scenario": "load_step",
+        "controller": "dtc_svm_baseline",
+        "mean_policy_b_minus_a_rad_s": -0.0892674919614624,
+        "simultaneous95_low": -0.1279033312343824,
+        "simultaneous95_high": -0.05063165268854238,
+        "nominal_bootstrap95_low": -0.12177948798564367,
+        "nominal_bootstrap95_high": -0.06323674240831893
+      },
+      {
+        "scenario": "load_step",
+        "controller": "fcs_mpc_one_step_baseline",
+        "mean_policy_b_minus_a_rad_s": -0.002844174012098577,
+        "simultaneous95_low": -0.03271474438570029,
+        "simultaneous95_high": 0.027026396361503134,
+        "nominal_bootstrap95_low": -0.02369877776104828,
+        "nominal_bootstrap95_high": 0.022313606606377302
+      },
+      {
+        "scenario": "load_step",
+        "controller": "foc_svm_key_baseline",
+        "mean_policy_b_minus_a_rad_s": -0.06934838510191313,
+        "simultaneous95_low": -0.09910528686611467,
+        "simultaneous95_high": -0.0395914833377116,
+        "nominal_bootstrap95_low": -0.09504096352402208,
+        "nominal_bootstrap95_high": -0.05063596074479055
+      },
+      {
+        "scenario": "load_step",
+        "controller": "protected_ai_pwm_h1_baseline",
+        "mean_policy_b_minus_a_rad_s": 0.0005019470413834881,
+        "simultaneous95_low": -0.039112649336060124,
+        "simultaneous95_high": 0.0401165434188271,
+        "nominal_bootstrap95_low": -0.025222937408627726,
+        "nominal_bootstrap95_high": 0.034869046853134585
+      },
+      {
+        "scenario": "load_step",
+        "controller": "safe_neural_horizon_pwm_h2",
+        "mean_policy_b_minus_a_rad_s": -0.050371386888395264,
+        "simultaneous95_low": -0.11235403523724609,
+        "simultaneous95_high": 0.01161126146045556,
+        "nominal_bootstrap95_low": -0.09235657650169342,
+        "nominal_bootstrap95_high": 0.003130714855645726
+      },
+      {
+        "scenario": "load_step",
+        "controller": "sensorless_adaptive_foc_baseline",
+        "mean_policy_b_minus_a_rad_s": 0.0,
+        "simultaneous95_low": 0.0,
+        "simultaneous95_high": 0.0,
+        "nominal_bootstrap95_low": 0.0,
+        "nominal_bootstrap95_high": 0.0
+      },
+      {
+        "scenario": "rs_error",
+        "controller": "deadbeat_current_baseline",
+        "mean_policy_b_minus_a_rad_s": 0.14774292015644477,
+        "simultaneous95_low": 0.09678162935256523,
+        "simultaneous95_high": 0.1987042109603243,
+        "nominal_bootstrap95_low": 0.11406888948080113,
+        "nominal_bootstrap95_high": 0.1899198230322321
+      },
+      {
+        "scenario": "rs_error",
+        "controller": "dtc_hysteresis_baseline",
+        "mean_policy_b_minus_a_rad_s": 0.0,
+        "simultaneous95_low": 0.0,
+        "simultaneous95_high": 0.0,
+        "nominal_bootstrap95_low": 0.0,
+        "nominal_bootstrap95_high": 0.0
+      },
+      {
+        "scenario": "rs_error",
+        "controller": "dtc_svm_baseline",
+        "mean_policy_b_minus_a_rad_s": -0.22246051574105757,
+        "simultaneous95_low": -0.29789572586030366,
+        "simultaneous95_high": -0.14702530562181151,
+        "nominal_bootstrap95_low": -0.2850640869701174,
+        "nominal_bootstrap95_high": -0.17074943340047308
+      },
+      {
+        "scenario": "rs_error",
+        "controller": "fcs_mpc_one_step_baseline",
+        "mean_policy_b_minus_a_rad_s": -0.020381222338667192,
+        "simultaneous95_low": -0.2278396819410632,
+        "simultaneous95_high": 0.18707723726372882,
+        "nominal_bootstrap95_low": -0.2034195559451217,
+        "nominal_bootstrap95_high": 0.09315589685366005
+      },
+      {
+        "scenario": "rs_error",
+        "controller": "foc_svm_key_baseline",
+        "mean_policy_b_minus_a_rad_s": 0.011824474790697792,
+        "simultaneous95_low": 0.0030621920848718214,
+        "simultaneous95_high": 0.020586757496523764,
+        "nominal_bootstrap95_low": 0.006169592187123634,
+        "nominal_bootstrap95_high": 0.019247073200615607
+      },
+      {
+        "scenario": "rs_error",
+        "controller": "protected_ai_pwm_h1_baseline",
+        "mean_policy_b_minus_a_rad_s": -0.8160347193325486,
+        "simultaneous95_low": -1.220961530846019,
+        "simultaneous95_high": -0.41110790781907813,
+        "nominal_bootstrap95_low": -1.0776624881077919,
+        "nominal_bootstrap95_high": -0.4561818133271557
+      },
+      {
+        "scenario": "rs_error",
+        "controller": "safe_neural_horizon_pwm_h2",
+        "mean_policy_b_minus_a_rad_s": 0.3428740423370922,
+        "simultaneous95_low": 0.24649479102200603,
+        "simultaneous95_high": 0.43925329365217836,
+        "nominal_bootstrap95_low": 0.2722547855132956,
+        "nominal_bootstrap95_high": 0.41864458202613714
+      },
+      {
+        "scenario": "rs_error",
+        "controller": "sensorless_adaptive_foc_baseline",
+        "mean_policy_b_minus_a_rad_s": 0.0,
+        "simultaneous95_low": 0.0,
+        "simultaneous95_high": 0.0,
+        "nominal_bootstrap95_low": 0.0,
+        "nominal_bootstrap95_high": 0.0
+      }
+    ]
+  },
+  "hardware_claim": false
+}

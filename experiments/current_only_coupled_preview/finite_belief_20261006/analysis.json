@@ -1,0 +1,242 @@
+{
+  "by_case_frequency": [
+    {
+      "scenario": "nominal",
+      "frequency_hz": 10,
+      "complete_risk_cells": 4,
+      "mean_finite_risk": 120.2706581864676,
+      "maximum_current_a": 1.7191763346774473,
+      "changed_branch_points": 15,
+      "failed_points": 0
+    },
+    {
+      "scenario": "nominal",
+      "frequency_hz": 40,
+      "complete_risk_cells": 4,
+      "mean_finite_risk": 118.50146535380884,
+      "maximum_current_a": 1.7253470383598228,
+      "changed_branch_points": 16,
+      "failed_points": 0
+    },
+    {
+      "scenario": "nominal",
+      "frequency_hz": 80,
+      "complete_risk_cells": 4,
+      "mean_finite_risk": 117.52239823856904,
+      "maximum_current_a": 1.7549993280720235,
+      "changed_branch_points": 16,
+      "failed_points": 0
+    },
+    {
+      "scenario": "parameter_drift",
+      "frequency_hz": 10,
+      "complete_risk_cells": 4,
+      "mean_finite_risk": 121.96012512656412,
+      "maximum_current_a": 1.8041234566114195,
+      "changed_branch_points": 16,
+      "failed_points": 0
+    },
+    {
+      "scenario": "parameter_drift",
+      "frequency_hz": 40,
+      "complete_risk_cells": 4,
+      "mean_finite_risk": 125.4277768218616,
+      "maximum_current_a": 1.8267394617497448,
+      "changed_branch_points": 16,
+      "failed_points": 0
+    },
+    {
+      "scenario": "parameter_drift",
+      "frequency_hz": 80,
+      "complete_risk_cells": 4,
+      "mean_finite_risk": 125.3467037069145,
+      "maximum_current_a": 1.8534036873497075,
+      "changed_branch_points": 16,
+      "failed_points": 0
+    },
+    {
+      "scenario": "composite",
+      "frequency_hz": 10,
+      "complete_risk_cells": 4,
+      "mean_finite_risk": 117.41117348318286,
+      "maximum_current_a": 1.810383476091661,
+      "changed_branch_points": 16,
+      "failed_points": 0
+    },
+    {
+      "scenario": "composite",
+      "frequency_hz": 40,
+      "complete_risk_cells": 4,
+      "mean_finite_risk": 124.67236242830523,
+      "maximum_current_a": 1.8161351717817247,
+      "changed_branch_points": 16,
+      "failed_points": 0
+    },
+    {
+      "scenario": "composite",
+      "frequency_hz": 80,
+      "complete_risk_cells": 4,
+      "mean_finite_risk": 125.59493081410048,
+      "maximum_current_a": 1.8261784178482077,
+      "changed_branch_points": 16,
+      "failed_points": 0
+    },
+    {
+      "scenario": "slow_composite",
+      "frequency_hz": 10,
+      "complete_risk_cells": 4,
+      "mean_finite_risk": 39.735637928689485,
+      "maximum_current_a": 1.372263098917919,
+      "changed_branch_points": 16,
+      "failed_points": 0
+    },
+    {
+      "scenario": "slow_composite",
+      "frequency_hz": 40,
+      "complete_risk_cells": 4,
+      "mean_finite_risk": 38.87312287453795,
+      "maximum_current_a": 1.3733960345305978,
+      "changed_branch_points": 16,
+      "failed_points": 0
+    },
+    {
+      "scenario": "slow_composite",
+      "frequency_hz": 80,
+      "complete_risk_cells": 4,
+      "mean_finite_risk": 38.840290800559615,
+      "maximum_current_a": 1.4089701892588367,
+      "changed_branch_points": 16,
+      "failed_points": 0
+    }
+  ],
+  "diagnostics": [
+    {
+      "scenario": "nominal",
+      "seed": 108200,
+      "start_step": 3500,
+      "diagnostic_min_frequency": null,
+      "local_ratio_to_80": null
+    },
+    {
+      "scenario": "nominal",
+      "seed": 108200,
+      "start_step": 8000,
+      "diagnostic_min_frequency": null,
+      "local_ratio_to_80": null
+    },
+    {
+      "scenario": "nominal",
+      "seed": 108201,
+      "start_step": 3500,
+      "diagnostic_min_frequency": null,
+      "local_ratio_to_80": null
+    },
+    {
+      "scenario": "nominal",
+      "seed": 108201,
+      "start_step": 8000,
+      "diagnostic_min_frequency": null,
+      "local_ratio_to_80": null
+    },
+    {
+      "scenario": "parameter_drift",
+      "seed": 108200,
+      "start_step": 3500,
+      "diagnostic_min_frequency": null,
+      "local_ratio_to_80": null
+    },
+    {
+      "scenario": "parameter_drift",
+      "seed": 108200,
+      "start_step": 8000,
+      "diagnostic_min_frequency": null,
+      "local_ratio_to_80": null
+    },
+    {
+      "scenario": "parameter_drift",
+      "seed": 108201,
+      "start_step": 3500,
+      "diagnostic_min_frequency": null,
+      "local_ratio_to_80": null
+    },
+    {
+      "scenario": "parameter_drift",
+      "seed": 108201,
+      "start_step": 8000,
+      "diagnostic_min_frequency": null,
+      "local_ratio_to_80": null
+    },
+    {
+      "scenario": "composite",
+      "seed": 108200,
+      "start_step": 3500,
+      "diagnostic_min_frequency": null,
+      "local_ratio_to_80": null
+    },
+    {
+      "scenario": "composite",
+      "seed": 108200,
+      "start_step": 8000,
+      "diagnostic_min_frequency": null,
+      "local_ratio_to_80": null
+    },
+    {
+      "scenario": "composite",
+      "seed": 108201,
+      "start_step": 3500,
+      "diagnostic_min_frequency": null,
+      "local_ratio_to_80": null
+    },
+    {
+      "scenario": "composite",
+      "seed": 108201,
+      "start_step": 8000,
+      "diagnostic_min_frequency": null,
+      "local_ratio_to_80": null
+    },
+    {
+      "scenario": "slow_composite",
+      "seed": 108200,
+      "start_step": 3500,
+      "diagnostic_min_frequency": 40,
+      "local_ratio_to_80": 0.9962696196947941
+    },
+    {
+      "scenario": "slow_composite",
+      "seed": 108200,
+      "start_step": 8000,
+      "diagnostic_min_frequency": 80,
+      "local_ratio_to_80": 1.0
+    },
+    {
+      "scenario": "slow_composite",
+      "seed": 108201,
+      "start_step": 3500,
+      "diagnostic_min_frequency": 10,
+      "local_ratio_to_80": 0.9771402678595733
+    },
+    {
+      "scenario": "slow_composite",
+      "seed": 108201,
+      "start_step": 8000,
+      "diagnostic_min_frequency": null,
+      "local_ratio_to_80": null
+    }
+  ],
+  "choices": {
+    "None": 13,
+    "40": 1,
+    "80": 1,
+    "10": 1
+  },
+  "raw_sha256": "766f6489e879f9e5b33db9ac3674ae57d25c2206d47ca7eddf041adcb0a3537e",
+  "parent_raw_sha256": "2dc4d7b5c6e29ab3604c67b779a6063e1cb820e409bd033c61446bd1fbe24d64",
+  "violations_by_cholesky_column": {
+    "10": 65,
+    "11": 62
+  },
+  "changed_branches_by_cholesky_column": {
+    "10": 96,
+    "11": 95
+  }
+}

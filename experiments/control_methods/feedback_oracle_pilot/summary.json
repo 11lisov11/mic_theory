@@ -1,0 +1,304 @@
+{
+  "status": "synthetic_host_only",
+  "seed_range": [
+    37000,
+    37002
+  ],
+  "steps_per_trial": 400,
+  "simulated_duration_s": 0.04,
+  "dynamic_duration_gate_pass": false,
+  "trial_pairs": 48,
+  "controllers": [
+    "protected_ai_pwm_h1_baseline",
+    "fcs_mpc_one_step_baseline",
+    "foc_svm_key_baseline",
+    "dtc_hysteresis_baseline",
+    "dtc_svm_baseline",
+    "deadbeat_current_baseline",
+    "sensorless_adaptive_foc_baseline",
+    "safe_neural_horizon_pwm_h2"
+  ],
+  "scenarios": [
+    "load_step",
+    "rs_error"
+  ],
+  "policies": [
+    "simulator_state",
+    "no_state_correction"
+  ],
+  "no_state_policy_still_has_current_magnitude": true,
+  "no_state_policy_is_not_validated_sensorless_control": true,
+  "base_motor_parameters": {
+    "Rs": 17.006802721088434,
+    "Rr": 42.17957024079473,
+    "Lls": 0.05,
+    "Llr": 0.05,
+    "Lm": 2.850407894697701,
+    "J": 0.01,
+    "B": 0.001084293285114197,
+    "p": 2,
+    "i_limit": 1.75,
+    "psi_sat": 0.0,
+    "sat_exp": 2.0,
+    "lm_min_scale": 0.2,
+    "rs_temp_coeff": 0.0039,
+    "rr_temp_coeff": 0.0039,
+    "temp_ref_c": 20.0
+  },
+  "inverter_parameters": {
+    "Vdc": 540.0,
+    "f_pwm": 10000.0,
+    "dead_time_s": 1e-06,
+    "min_pulse_s": 2e-06,
+    "r_on_ohm": 0.08,
+    "v_drop_v": 0.8,
+    "e_sw_j_per_a": 2e-06,
+    "thermal_rth_k_per_w": 1.5,
+    "thermal_cth_j_per_k": 10.0,
+    "ambient_c": 25.0
+  },
+  "source_sha256": {
+    "tools/study_control_feedback_oracle.py": "59d22d4f4f32f7c4fed813d6e7a1dfe68b6e407f150c6dd127be1c259e3c5378",
+    "tools/run_safe_neural_horizon_pwm_study.py": "52460999dde524d00fe9a240c26ea09e64a4562d3f9ff8aa8f12c9b859299407",
+    "config/env.py": "d1a6e106e0838f75bebc99783c9ffce76ff97acef60687dbb94b5bdc03c4d400",
+    "models/induction_motor_alpha_beta.py": "c008ef84727815c3844bd09c9f61470bc7a4b7de6047fd5bd7a3d059b7750c57",
+    "models/two_level_inverter.py": "99db8b14ba1368303b751a8a263c3873bcf737e2c6fa4b0f832d6fa6583b050d",
+    "safety/ai_pwm_gateway.py": "1755e255ffb5bbc37db90d71c52b1787ca32df12daf97eefae5a19ad39a21911",
+    "control/protected_ai_pwm_h1_baseline.py": "957a710f5a319d5ea02eb09fe7d4f984f7df8d12a61fd81f989bb067a73089f2",
+    "control/fcs_mpc_baseline.py": "4aa0f1372c9f20d7186942df0280c38290fe4980414ae1b56686b13a48011be4",
+    "control/foc_svm_key_baseline.py": "39668fd1468749015dea92f8172d79526cfbbf98964866f96a991cc86112027a",
+    "control/dtc_baseline.py": "165db23bf9142f901df9759ba833755b9e3e9d79abeb6e2ed22f9f3f2037bd88",
+    "control/dtc_svm_baseline.py": "176d30875d04352dbf64a0309a727c11f9dfea1eb82e8fbe3b6cdebd707ea9d1",
+    "control/deadbeat_current_baseline.py": "739c6f4e37b3db94ac2a56749d98fb815fb72eff9afb00981139df9a6cb0419f",
+    "control/sensorless_adaptive_foc_baseline.py": "3737dcb74bd9de25574b9dd81e2442d47bede1d62dcbc24decabf7b5d2024c39",
+    "control/safe_neural_horizon_pwm.py": "9d23d4c2ce049da6a8ce4453945c29bd41720ae953c5d1acef00a58dc9d673c6"
+  },
+  "safety_violations": 0,
+  "cells": [
+    {
+      "scenario": "load_step",
+      "controller": "protected_ai_pwm_h1_baseline",
+      "paired_speed_error_effect": {
+        "mean_no_state_minus_oracle": 1.8104743656325961,
+        "bootstrap95_low": -0.18608684930188701,
+        "bootstrap95_high": 5.471145919289157,
+        "seed_count": 3
+      },
+      "mean_oracle_error": 82.64744617721156,
+      "mean_no_state_error": 84.45792054284415,
+      "mean_oracle_state_deliveries": 395.0,
+      "mean_no_state_suppressed_requests": 395.0
+    },
+    {
+      "scenario": "load_step",
+      "controller": "fcs_mpc_one_step_baseline",
+      "paired_speed_error_effect": {
+        "mean_no_state_minus_oracle": -1.5273183807253286,
+        "bootstrap95_low": -4.192252834711937,
+        "bootstrap95_high": 0.01469193664124191,
+        "seed_count": 3
+      },
+      "mean_oracle_error": 79.96855958538605,
+      "mean_no_state_error": 78.44124120466071,
+      "mean_oracle_state_deliveries": 400.0,
+      "mean_no_state_suppressed_requests": 400.0
+    },
+    {
+      "scenario": "load_step",
+      "controller": "foc_svm_key_baseline",
+      "paired_speed_error_effect": {
+        "mean_no_state_minus_oracle": -0.070281647814042,
+        "bootstrap95_low": -0.25724534391582665,
+        "bootstrap95_high": 0.046531860526371815,
+        "seed_count": 3
+      },
+      "mean_oracle_error": 84.0433664314833,
+      "mean_no_state_error": 83.97308478366925,
+      "mean_oracle_state_deliveries": 400.0,
+      "mean_no_state_suppressed_requests": 400.0
+    },
+    {
+      "scenario": "load_step",
+      "controller": "dtc_hysteresis_baseline",
+      "paired_speed_error_effect": {
+        "mean_no_state_minus_oracle": -0.01542677397873149,
+        "bootstrap95_low": -0.020197155626590302,
+        "bootstrap95_high": -0.007219849575591297,
+        "seed_count": 3
+      },
+      "mean_oracle_error": 84.92528381037937,
+      "mean_no_state_error": 84.90985703640064,
+      "mean_oracle_state_deliveries": 400.0,
+      "mean_no_state_suppressed_requests": 400.0
+    },
+    {
+      "scenario": "load_step",
+      "controller": "dtc_svm_baseline",
+      "paired_speed_error_effect": {
+        "mean_no_state_minus_oracle": -0.05115442919614566,
+        "bootstrap95_low": -0.18270028344882405,
+        "bootstrap95_high": 0.03307856237154283,
+        "seed_count": 3
+      },
+      "mean_oracle_error": 84.6827114623838,
+      "mean_no_state_error": 84.63155703318766,
+      "mean_oracle_state_deliveries": 400.0,
+      "mean_no_state_suppressed_requests": 400.0
+    },
+    {
+      "scenario": "load_step",
+      "controller": "deadbeat_current_baseline",
+      "paired_speed_error_effect": {
+        "mean_no_state_minus_oracle": -0.0013160773911333006,
+        "bootstrap95_low": -0.0022394670200185374,
+        "bootstrap95_high": -5.122262211898487e-05,
+        "seed_count": 3
+      },
+      "mean_oracle_error": 84.82723342090345,
+      "mean_no_state_error": 84.8259173435123,
+      "mean_oracle_state_deliveries": 400.0,
+      "mean_no_state_suppressed_requests": 400.0
+    },
+    {
+      "scenario": "load_step",
+      "controller": "sensorless_adaptive_foc_baseline",
+      "paired_speed_error_effect": {
+        "mean_no_state_minus_oracle": -0.0005908151612980342,
+        "bootstrap95_low": -0.0020166219085666626,
+        "bootstrap95_high": 0.00028328834441992967,
+        "seed_count": 3
+      },
+      "mean_oracle_error": 84.93813268280341,
+      "mean_no_state_error": 84.93754186764211,
+      "mean_oracle_state_deliveries": 373.0,
+      "mean_no_state_suppressed_requests": 373.0
+    },
+    {
+      "scenario": "load_step",
+      "controller": "safe_neural_horizon_pwm_h2",
+      "paired_speed_error_effect": {
+        "mean_no_state_minus_oracle": 1.7902928512267948,
+        "bootstrap95_low": -0.7862851761557437,
+        "bootstrap95_high": 5.959510631991094,
+        "seed_count": 3
+      },
+      "mean_oracle_error": 81.98567087438813,
+      "mean_no_state_error": 83.77596372561493,
+      "mean_oracle_state_deliveries": 394.0,
+      "mean_no_state_suppressed_requests": 394.0
+    },
+    {
+      "scenario": "rs_error",
+      "controller": "protected_ai_pwm_h1_baseline",
+      "paired_speed_error_effect": {
+        "mean_no_state_minus_oracle": 1.7663208926772807,
+        "bootstrap95_low": 0.16256290780611948,
+        "bootstrap95_high": 4.350581187493447,
+        "seed_count": 3
+      },
+      "mean_oracle_error": 76.23129275121342,
+      "mean_no_state_error": 77.99761364389072,
+      "mean_oracle_state_deliveries": 394.0,
+      "mean_no_state_suppressed_requests": 394.0
+    },
+    {
+      "scenario": "rs_error",
+      "controller": "fcs_mpc_one_step_baseline",
+      "paired_speed_error_effect": {
+        "mean_no_state_minus_oracle": -0.7009262414534021,
+        "bootstrap95_low": -3.207551657337703,
+        "bootstrap95_high": 0.5961855266591556,
+        "seed_count": 3
+      },
+      "mean_oracle_error": 73.4174788591299,
+      "mean_no_state_error": 72.7165526176765,
+      "mean_oracle_state_deliveries": 400.0,
+      "mean_no_state_suppressed_requests": 400.0
+    },
+    {
+      "scenario": "rs_error",
+      "controller": "foc_svm_key_baseline",
+      "paired_speed_error_effect": {
+        "mean_no_state_minus_oracle": 0.06866414682240911,
+        "bootstrap95_low": -0.09416584053902,
+        "bootstrap95_high": 0.2221713051487626,
+        "seed_count": 3
+      },
+      "mean_oracle_error": 77.58780151212501,
+      "mean_no_state_error": 77.65646565894743,
+      "mean_oracle_state_deliveries": 400.0,
+      "mean_no_state_suppressed_requests": 400.0
+    },
+    {
+      "scenario": "rs_error",
+      "controller": "dtc_hysteresis_baseline",
+      "paired_speed_error_effect": {
+        "mean_no_state_minus_oracle": -0.007795302169114393,
+        "bootstrap95_low": -0.017967147894054847,
+        "bootstrap95_high": -0.0018521197299463665,
+        "seed_count": 3
+      },
+      "mean_oracle_error": 78.42519695705379,
+      "mean_no_state_error": 78.41740165488466,
+      "mean_oracle_state_deliveries": 400.0,
+      "mean_no_state_suppressed_requests": 400.0
+    },
+    {
+      "scenario": "rs_error",
+      "controller": "dtc_svm_baseline",
+      "paired_speed_error_effect": {
+        "mean_no_state_minus_oracle": 0.05584683376557109,
+        "bootstrap95_low": -0.028335806316547973,
+        "bootstrap95_high": 0.1544457931960892,
+        "seed_count": 3
+      },
+      "mean_oracle_error": 78.14599005181935,
+      "mean_no_state_error": 78.20183688558491,
+      "mean_oracle_state_deliveries": 400.0,
+      "mean_no_state_suppressed_requests": 400.0
+    },
+    {
+      "scenario": "rs_error",
+      "controller": "deadbeat_current_baseline",
+      "paired_speed_error_effect": {
+        "mean_no_state_minus_oracle": -0.0010371002810056023,
+        "bootstrap95_low": -0.02548588506078886,
+        "bootstrap95_high": 0.022842204655972864,
+        "seed_count": 3
+      },
+      "mean_oracle_error": 78.3545731234836,
+      "mean_no_state_error": 78.3535360232026,
+      "mean_oracle_state_deliveries": 400.0,
+      "mean_no_state_suppressed_requests": 400.0
+    },
+    {
+      "scenario": "rs_error",
+      "controller": "sensorless_adaptive_foc_baseline",
+      "paired_speed_error_effect": {
+        "mean_no_state_minus_oracle": 4.016076365095008e-05,
+        "bootstrap95_low": -0.0033487560302489783,
+        "bootstrap95_high": 0.003200114085785799,
+        "seed_count": 3
+      },
+      "mean_oracle_error": 78.43754927193369,
+      "mean_no_state_error": 78.43758943269735,
+      "mean_oracle_state_deliveries": 371.0,
+      "mean_no_state_suppressed_requests": 371.0
+    },
+    {
+      "scenario": "rs_error",
+      "controller": "safe_neural_horizon_pwm_h2",
+      "paired_speed_error_effect": {
+        "mean_no_state_minus_oracle": -0.005145272266181185,
+        "bootstrap95_low": -0.7059677043977359,
+        "bootstrap95_high": 0.49395297079948364,
+        "seed_count": 3
+      },
+      "mean_oracle_error": 77.37585698652498,
+      "mean_no_state_error": 77.37071171425879,
+      "mean_oracle_state_deliveries": 393.0,
+      "mean_no_state_suppressed_requests": 393.0
+    }
+  ],
+  "hardware_claim": false
+}

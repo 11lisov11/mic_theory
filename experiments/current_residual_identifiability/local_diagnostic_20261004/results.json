@@ -1,0 +1,919 @@
+{
+  "scope": "local model-linearized information only; no control or novelty advantage demonstrated",
+  "motor_parameters_identified": false,
+  "hardware_claim": false,
+  "rows": [
+    {
+      "initial_estimated_speed_rad_s": 0.0,
+      "horizon_steps": 16,
+      "plan": "none",
+      "rms_probe_voltage": 0.0,
+      "nuisance_rank": 5,
+      "conditional_fisher": [
+        [
+          0.06809973860333352,
+          0.2378902780276437
+        ],
+        [
+          0.2378902780276437,
+          1.2650382200677555
+        ]
+      ],
+      "conditional_singular_values": [
+        1.1448080413542283,
+        0.15017492174721772
+      ],
+      "residual_cosine": 0.8104983741593665,
+      "smallest_singular_value": 0.15017492174721772,
+      "local_rank_two": true
+    },
+    {
+      "initial_estimated_speed_rad_s": 0.0,
+      "horizon_steps": 16,
+      "plan": "constant",
+      "rms_probe_voltage": 3.0,
+      "nuisance_rank": 5,
+      "conditional_fisher": [
+        [
+          0.08574402151953463,
+          0.273792971889107
+        ],
+        [
+          0.273792971889107,
+          1.374713875122754
+        ]
+      ],
+      "conditional_singular_values": [
+        1.1960183606547188,
+        0.17319924254767097
+      ],
+      "residual_cosine": 0.7974697413466596,
+      "smallest_singular_value": 0.17319924254767097,
+      "local_rank_two": true
+    },
+    {
+      "initial_estimated_speed_rad_s": 0.0,
+      "horizon_steps": 16,
+      "plan": "rotating_1250_hz",
+      "rms_probe_voltage": 3.0,
+      "nuisance_rank": 5,
+      "conditional_fisher": [
+        [
+          0.0656107714002394,
+          0.21341484141592731
+        ],
+        [
+          0.21341484141592731,
+          1.220173959430321
+        ]
+      ],
+      "conditional_singular_values": [
+        1.1217662917855884,
+        0.1656053062077728
+      ],
+      "residual_cosine": 0.7542688458079326,
+      "smallest_singular_value": 0.1656053062077728,
+      "local_rank_two": true
+    },
+    {
+      "initial_estimated_speed_rad_s": 0.0,
+      "horizon_steps": 16,
+      "plan": "four_axis",
+      "rms_probe_voltage": 3.0,
+      "nuisance_rank": 5,
+      "conditional_fisher": [
+        [
+          0.06844168116325322,
+          0.23168748795197083
+        ],
+        [
+          0.23168748795197083,
+          1.242004579349486
+        ]
+      ],
+      "conditional_singular_values": [
+        1.1340585759762942,
+        0.15606859635224338
+      ],
+      "residual_cosine": 0.7946587098754511,
+      "smallest_singular_value": 0.15606859635224338,
+      "local_rank_two": true
+    },
+    {
+      "initial_estimated_speed_rad_s": 0.0,
+      "horizon_steps": 64,
+      "plan": "none",
+      "rms_probe_voltage": 0.0,
+      "nuisance_rank": 5,
+      "conditional_fisher": [
+        [
+          1.4240592415752076,
+          0.0006394583282905737
+        ],
+        [
+          0.0006394583282905737,
+          8.189927268492035
+        ]
+      ],
+      "conditional_singular_values": [
+        2.8618049075589975,
+        1.1933395079098306
+      ],
+      "residual_cosine": 0.0001872441237597052,
+      "smallest_singular_value": 1.1933395079098306,
+      "local_rank_two": true
+    },
+    {
+      "initial_estimated_speed_rad_s": 0.0,
+      "horizon_steps": 64,
+      "plan": "constant",
+      "rms_probe_voltage": 3.0,
+      "nuisance_rank": 5,
+      "conditional_fisher": [
+        [
+          1.3906159929283637,
+          -0.4638400373160807
+        ],
+        [
+          -0.4638400373160807,
+          8.982857873615954
+        ]
+      ],
+      "conditional_singular_values": [
+        3.00184788177892,
+        1.1672117036783543
+      ],
+      "residual_cosine": -0.1312373217660165,
+      "smallest_singular_value": 1.1672117036783543,
+      "local_rank_two": true
+    },
+    {
+      "initial_estimated_speed_rad_s": 0.0,
+      "horizon_steps": 64,
+      "plan": "rotating_1250_hz",
+      "rms_probe_voltage": 3.0,
+      "nuisance_rank": 5,
+      "conditional_fisher": [
+        [
+          1.4177245219519243,
+          0.03258001581722712
+        ],
+        [
+          0.03258001581722712,
+          8.935669610766
+        ]
+      ],
+      "conditional_singular_values": [
+        2.9892826560815626,
+        1.1906230867776284
+      ],
+      "residual_cosine": 0.009153597542359912,
+      "smallest_singular_value": 1.1906230867776284,
+      "local_rank_two": true
+    },
+    {
+      "initial_estimated_speed_rad_s": 0.0,
+      "horizon_steps": 64,
+      "plan": "four_axis",
+      "rms_probe_voltage": 3.0,
+      "nuisance_rank": 5,
+      "conditional_fisher": [
+        [
+          1.4187253661711308,
+          0.002658543672935413
+        ],
+        [
+          0.002658543672935413,
+          8.224280986433177
+        ]
+      ],
+      "conditional_singular_values": [
+        2.867800903998547,
+        1.191102148276721
+      ],
+      "residual_cosine": 0.000778297548046043,
+      "smallest_singular_value": 1.191102148276721,
+      "local_rank_two": true
+    },
+    {
+      "initial_estimated_speed_rad_s": 0.0,
+      "horizon_steps": 256,
+      "plan": "none",
+      "rms_probe_voltage": 0.0,
+      "nuisance_rank": 5,
+      "conditional_fisher": [
+        [
+          29.567897253222387,
+          2.6627309338813183
+        ],
+        [
+          2.6627309338813183,
+          692.3415693496341
+        ]
+      ],
+      "conditional_singular_values": [
+        26.312587612205395,
+        5.436653359638779
+      ],
+      "residual_cosine": 0.01861044935297761,
+      "smallest_singular_value": 5.436653359638779,
+      "local_rank_two": true
+    },
+    {
+      "initial_estimated_speed_rad_s": 0.0,
+      "horizon_steps": 256,
+      "plan": "constant",
+      "rms_probe_voltage": 3.0,
+      "nuisance_rank": 5,
+      "conditional_fisher": [
+        [
+          26.420332386289996,
+          -4.318116947339291
+        ],
+        [
+          -4.318116947339291,
+          862.1089824714495
+        ]
+      ],
+      "conditional_singular_values": [
+        29.362072375319308,
+        5.137900415953003
+      ],
+      "residual_cosine": -0.028611733851851128,
+      "smallest_singular_value": 5.137900415953003,
+      "local_rank_two": true
+    },
+    {
+      "initial_estimated_speed_rad_s": 0.0,
+      "horizon_steps": 256,
+      "plan": "rotating_1250_hz",
+      "rms_probe_voltage": 3.0,
+      "nuisance_rank": 5,
+      "conditional_fisher": [
+        [
+          29.464483289363457,
+          2.3329917733250003
+        ],
+        [
+          2.3329917733250003,
+          693.7657644181255
+        ]
+      ],
+      "conditional_singular_values": [
+        26.339589170365397,
+        5.427364926357829
+      ],
+      "residual_cosine": 0.016317640482280665,
+      "smallest_singular_value": 5.427364926357829,
+      "local_rank_two": true
+    },
+    {
+      "initial_estimated_speed_rad_s": 0.0,
+      "horizon_steps": 256,
+      "plan": "four_axis",
+      "rms_probe_voltage": 3.0,
+      "nuisance_rank": 5,
+      "conditional_fisher": [
+        [
+          29.51805034242102,
+          2.4994469714001784
+        ],
+        [
+          2.4994469714001784,
+          692.014592225081
+        ]
+      ],
+      "conditional_singular_values": [
+        26.30634946033009,
+        5.432183781730202
+      ],
+      "residual_cosine": 0.01748809349421598,
+      "smallest_singular_value": 5.432183781730202,
+      "local_rank_two": true
+    },
+    {
+      "initial_estimated_speed_rad_s": 3.0,
+      "horizon_steps": 16,
+      "plan": "none",
+      "rms_probe_voltage": 0.0,
+      "nuisance_rank": 5,
+      "conditional_fisher": [
+        [
+          0.06732613491608591,
+          0.24899271347945545
+        ],
+        [
+          0.24899271347945545,
+          1.3628238139218474
+        ]
+      ],
+      "conditional_singular_values": [
+        1.1870264088430393,
+        0.14532120818081193
+      ],
+      "residual_cosine": 0.8220059093504314,
+      "smallest_singular_value": 0.14532120818081193,
+      "local_rank_two": true
+    },
+    {
+      "initial_estimated_speed_rad_s": 3.0,
+      "horizon_steps": 16,
+      "plan": "constant",
+      "rms_probe_voltage": 3.0,
+      "nuisance_rank": 5,
+      "conditional_fisher": [
+        [
+          0.08527479711357357,
+          0.29513883651481265
+        ],
+        [
+          0.29513883651481265,
+          1.5318107246830068
+        ]
+      ],
+      "conditional_singular_values": [
+        1.2608373344573753,
+        0.16545312881599136
+      ],
+      "residual_cosine": 0.816607680993661,
+      "smallest_singular_value": 0.16545312881599136,
+      "local_rank_two": true
+    },
+    {
+      "initial_estimated_speed_rad_s": 3.0,
+      "horizon_steps": 16,
+      "plan": "rotating_1250_hz",
+      "rms_probe_voltage": 3.0,
+      "nuisance_rank": 5,
+      "conditional_fisher": [
+        [
+          0.06495807479896244,
+          0.22395934596976927
+        ],
+        [
+          0.22395934596976927,
+          1.3062580186053596
+        ]
+      ],
+      "conditional_singular_values": [
+        1.1599264494679684,
+        0.1605824561680226
+      ],
+      "residual_cosine": 0.7688438297562601,
+      "smallest_singular_value": 0.1605824561680226,
+      "local_rank_two": true
+    },
+    {
+      "initial_estimated_speed_rad_s": 3.0,
+      "horizon_steps": 16,
+      "plan": "four_axis",
+      "rms_probe_voltage": 3.0,
+      "nuisance_rank": 5,
+      "conditional_fisher": [
+        [
+          0.06766447057784754,
+          0.24289292016256195
+        ],
+        [
+          0.24289292016256195,
+          1.337115493472592
+        ]
+      ],
+      "conditional_singular_values": [
+        1.1755861088615644,
+        0.15092138583436754
+      ],
+      "residual_cosine": 0.8075139833663708,
+      "smallest_singular_value": 0.15092138583436754,
+      "local_rank_two": true
+    },
+    {
+      "initial_estimated_speed_rad_s": 3.0,
+      "horizon_steps": 64,
+      "plan": "none",
+      "rms_probe_voltage": 0.0,
+      "nuisance_rank": 5,
+      "conditional_fisher": [
+        [
+          1.5435167162892267,
+          0.15293842634658864
+        ],
+        [
+          0.15293842634658864,
+          7.997755709397341
+        ]
+      ],
+      "conditional_singular_values": [
+        2.828670655423898,
+        1.2409249569697243
+      ],
+      "residual_cosine": 0.043528818704925525,
+      "smallest_singular_value": 1.2409249569697243,
+      "local_rank_two": true
+    },
+    {
+      "initial_estimated_speed_rad_s": 3.0,
+      "horizon_steps": 64,
+      "plan": "constant",
+      "rms_probe_voltage": 3.0,
+      "nuisance_rank": 5,
+      "conditional_fisher": [
+        [
+          1.5189400187934619,
+          -0.25845918700726084
+        ],
+        [
+          -0.25845918700726084,
+          8.673007812206807
+        ]
+      ],
+      "conditional_singular_values": [
+        2.946579909426994,
+        1.2286637735204347
+      ],
+      "residual_cosine": -0.07120931251192356,
+      "smallest_singular_value": 1.2286637735204347,
+      "local_rank_two": true
+    },
+    {
+      "initial_estimated_speed_rad_s": 3.0,
+      "horizon_steps": 64,
+      "plan": "rotating_1250_hz",
+      "rms_probe_voltage": 3.0,
+      "nuisance_rank": 5,
+      "conditional_fisher": [
+        [
+          1.5385607774654777,
+          0.18997661384460504
+        ],
+        [
+          0.18997661384460504,
+          8.777815749774813
+        ]
+      ],
+      "conditional_singular_values": [
+        2.9635785453799683,
+        1.2383774596639925
+      ],
+      "residual_cosine": 0.05169512429110765,
+      "smallest_singular_value": 1.2383774596639925,
+      "local_rank_two": true
+    },
+    {
+      "initial_estimated_speed_rad_s": 3.0,
+      "horizon_steps": 64,
+      "plan": "four_axis",
+      "rms_probe_voltage": 3.0,
+      "nuisance_rank": 5,
+      "conditional_fisher": [
+        [
+          1.538616995629271,
+          0.15545327328010836
+        ],
+        [
+          0.15545327328010836,
+          8.03739091472242
+        ]
+      ],
+      "conditional_singular_values": [
+        2.835684625270643,
+        1.2389110607123441
+      ],
+      "residual_cosine": 0.04420557689846949,
+      "smallest_singular_value": 1.2389110607123441,
+      "local_rank_two": true
+    },
+    {
+      "initial_estimated_speed_rad_s": 3.0,
+      "horizon_steps": 256,
+      "plan": "none",
+      "rms_probe_voltage": 0.0,
+      "nuisance_rank": 5,
+      "conditional_fisher": [
+        [
+          29.42012960077869,
+          -7.807221133515212
+        ],
+        [
+          -7.807221133515212,
+          671.0234302546985
+        ]
+      ],
+      "conditional_singular_values": [
+        25.90595330802378,
+        5.415269435399238
+      ],
+      "residual_cosine": -0.05556551545371326,
+      "smallest_singular_value": 5.415269435399238,
+      "local_rank_two": true
+    },
+    {
+      "initial_estimated_speed_rad_s": 3.0,
+      "horizon_steps": 256,
+      "plan": "constant",
+      "rms_probe_voltage": 3.0,
+      "nuisance_rank": 5,
+      "conditional_fisher": [
+        [
+          26.39115407704053,
+          -15.90406078641066
+        ],
+        [
+          -15.90406078641066,
+          833.3638413450292
+        ]
+      ],
+      "conditional_singular_values": [
+        28.873468127567445,
+        5.106646033201865
+      ],
+      "residual_cosine": -0.10724116157170534,
+      "smallest_singular_value": 5.106646033201865,
+      "local_rank_two": true
+    },
+    {
+      "initial_estimated_speed_rad_s": 3.0,
+      "horizon_steps": 256,
+      "plan": "rotating_1250_hz",
+      "rms_probe_voltage": 3.0,
+      "nuisance_rank": 5,
+      "conditional_fisher": [
+        [
+          29.349190312056592,
+          -8.074631122641033
+        ],
+        [
+          -8.074631122641033,
+          672.5560343880527
+        ]
+      ],
+      "conditional_singular_values": [
+        25.935639282312405,
+        5.408127191355874
+      ],
+      "residual_cosine": -0.05747254014844428,
+      "smallest_singular_value": 5.408127191355874,
+      "local_rank_two": true
+    },
+    {
+      "initial_estimated_speed_rad_s": 3.0,
+      "horizon_steps": 256,
+      "plan": "four_axis",
+      "rms_probe_voltage": 3.0,
+      "nuisance_rank": 5,
+      "conditional_fisher": [
+        [
+          29.381904844817903,
+          -7.949852945620645
+        ],
+        [
+          -7.949852945620645,
+          670.6985511857511
+        ]
+      ],
+      "conditional_singular_values": [
+        25.89975064671881,
+        5.411411319457908
+      ],
+      "residual_cosine": -0.056631157346407515,
+      "smallest_singular_value": 5.411411319457908,
+      "local_rank_two": true
+    },
+    {
+      "initial_estimated_speed_rad_s": 150.0,
+      "horizon_steps": 16,
+      "plan": "none",
+      "rms_probe_voltage": 0.0,
+      "nuisance_rank": 5,
+      "conditional_fisher": [
+        [
+          0.002094203745084325,
+          -0.014473253977734689
+        ],
+        [
+          -0.014473253977734689,
+          0.5450718946456525
+        ]
+      ],
+      "conditional_singular_values": [
+        0.7385508854559277,
+        0.04133627925929067
+      ],
+      "residual_cosine": -0.428380627474195,
+      "smallest_singular_value": 0.04133627925929067,
+      "local_rank_two": true
+    },
+    {
+      "initial_estimated_speed_rad_s": 150.0,
+      "horizon_steps": 16,
+      "plan": "constant",
+      "rms_probe_voltage": 3.0,
+      "nuisance_rank": 5,
+      "conditional_fisher": [
+        [
+          0.0015203804876376499,
+          -0.01717212245610222
+        ],
+        [
+          -0.01717212245610222,
+          0.6622705514487031
+        ]
+      ],
+      "conditional_singular_values": [
+        0.8140740345702576,
+        0.03277801358905012
+      ],
+      "residual_cosine": -0.5411655113865501,
+      "smallest_singular_value": 0.03277801358905012,
+      "local_rank_two": true
+    },
+    {
+      "initial_estimated_speed_rad_s": 150.0,
+      "horizon_steps": 16,
+      "plan": "rotating_1250_hz",
+      "rms_probe_voltage": 3.0,
+      "nuisance_rank": 5,
+      "conditional_fisher": [
+        [
+          0.0021712837009894618,
+          -0.011958490428996592
+        ],
+        [
+          -0.011958490428996592,
+          0.6471796897381409
+        ]
+      ],
+      "conditional_singular_values": [
+        0.804612530746719,
+        0.04415482764648072
+      ],
+      "residual_cosine": -0.31901098231440533,
+      "smallest_singular_value": 0.04415482764648072,
+      "local_rank_two": true
+    },
+    {
+      "initial_estimated_speed_rad_s": 150.0,
+      "horizon_steps": 16,
+      "plan": "four_axis",
+      "rms_probe_voltage": 3.0,
+      "nuisance_rank": 5,
+      "conditional_fisher": [
+        [
+          0.0021085671217698073,
+          -0.014130250592666727
+        ],
+        [
+          -0.014130250592666727,
+          0.5666094330451061
+        ]
+      ],
+      "conditional_singular_values": [
+        0.7529693962899987,
+        0.04189377540340049
+      ],
+      "residual_cosine": -0.40880316402102873,
+      "smallest_singular_value": 0.04189377540340049,
+      "local_rank_two": true
+    },
+    {
+      "initial_estimated_speed_rad_s": 150.0,
+      "horizon_steps": 64,
+      "plan": "none",
+      "rms_probe_voltage": 0.0,
+      "nuisance_rank": 5,
+      "conditional_fisher": [
+        [
+          0.5661017947357035,
+          -0.08838454938060776
+        ],
+        [
+          -0.08838454938060776,
+          1.6452745675921647
+        ]
+      ],
+      "conditional_singular_values": [
+        1.2854825446191809,
+        0.7476034977227323
+      ],
+      "residual_cosine": -0.09158195157532445,
+      "smallest_singular_value": 0.7476034977227323,
+      "local_rank_two": true
+    },
+    {
+      "initial_estimated_speed_rad_s": 150.0,
+      "horizon_steps": 64,
+      "plan": "constant",
+      "rms_probe_voltage": 3.0,
+      "nuisance_rank": 5,
+      "conditional_fisher": [
+        [
+          0.5471864084463192,
+          -0.25150999919068967
+        ],
+        [
+          -0.25150999919068967,
+          1.536881669351385
+        ]
+      ],
+      "conditional_singular_values": [
+        1.2637760631822879,
+        0.6978095298325908
+      ],
+      "residual_cosine": -0.27426310581981606,
+      "smallest_singular_value": 0.6978095298325908,
+      "local_rank_two": true
+    },
+    {
+      "initial_estimated_speed_rad_s": 150.0,
+      "horizon_steps": 64,
+      "plan": "rotating_1250_hz",
+      "rms_probe_voltage": 3.0,
+      "nuisance_rank": 5,
+      "conditional_fisher": [
+        [
+          0.5640378632308345,
+          -0.13924020850420782
+        ],
+        [
+          -0.13924020850420782,
+          2.457200914906564
+        ]
+      ],
+      "conditional_singular_values": [
+        1.5707918650472172,
+        0.7442121302685711
+      ],
+      "residual_cosine": -0.11827424963290807,
+      "smallest_singular_value": 0.7442121302685711,
+      "local_rank_two": true
+    },
+    {
+      "initial_estimated_speed_rad_s": 150.0,
+      "horizon_steps": 64,
+      "plan": "four_axis",
+      "rms_probe_voltage": 3.0,
+      "nuisance_rank": 5,
+      "conditional_fisher": [
+        [
+          0.5657755738082089,
+          -0.09365512597297655
+        ],
+        [
+          -0.09365512597297655,
+          1.7388298680539385
+        ]
+      ],
+      "conditional_singular_values": [
+        1.3214613529700185,
+        0.7472250895605652
+      ],
+      "residual_cosine": -0.09442367726533638,
+      "smallest_singular_value": 0.7472250895605652,
+      "local_rank_two": true
+    },
+    {
+      "initial_estimated_speed_rad_s": 150.0,
+      "horizon_steps": 256,
+      "plan": "none",
+      "rms_probe_voltage": 0.0,
+      "nuisance_rank": 5,
+      "conditional_fisher": [
+        [
+          997.556301200264,
+          2172.4078508963203
+        ],
+        [
+          2172.4078508963203,
+          6221.99627538299
+        ]
+      ],
+      "conditional_singular_values": [
+        83.70951319320302,
+        14.569487895606708
+      ],
+      "residual_cosine": 0.87198252616522,
+      "smallest_singular_value": 14.569487895606708,
+      "local_rank_two": true
+    },
+    {
+      "initial_estimated_speed_rad_s": 150.0,
+      "horizon_steps": 256,
+      "plan": "constant",
+      "rms_probe_voltage": 3.0,
+      "nuisance_rank": 5,
+      "conditional_fisher": [
+        [
+          911.588317919864,
+          2278.177394045705
+        ],
+        [
+          2278.177394045705,
+          7647.097937782767
+        ]
+      ],
+      "conditional_singular_values": [
+        91.35251891208658,
+        14.608338171041003
+      ],
+      "residual_cosine": 0.8628590061640884,
+      "smallest_singular_value": 14.608338171041003,
+      "local_rank_two": true
+    },
+    {
+      "initial_estimated_speed_rad_s": 150.0,
+      "horizon_steps": 256,
+      "plan": "rotating_1250_hz",
+      "rms_probe_voltage": 3.0,
+      "nuisance_rank": 5,
+      "conditional_fisher": [
+        [
+          996.9328768540638,
+          2170.813007543483
+        ],
+        [
+          2170.813007543483,
+          6221.946535758103
+        ]
+      ],
+      "conditional_singular_values": [
+        83.70273047869884,
+        14.58534617424173
+      ],
+      "residual_cosine": 0.8716182571809827,
+      "smallest_singular_value": 14.58534617424173,
+      "local_rank_two": true
+    },
+    {
+      "initial_estimated_speed_rad_s": 150.0,
+      "horizon_steps": 256,
+      "plan": "four_axis",
+      "rms_probe_voltage": 3.0,
+      "nuisance_rank": 5,
+      "conditional_fisher": [
+        [
+          997.3601458730725,
+          2172.372454577635
+        ],
+        [
+          2172.372454577635,
+          6223.641519537637
+        ]
+      ],
+      "conditional_singular_values": [
+        83.71793391639902,
+        14.57083409349513
+      ],
+      "residual_cosine": 0.8719387881183192,
+      "smallest_singular_value": 14.57083409349513,
+      "local_rank_two": true
+    }
+  ],
+  "unexcited_zero_state": {
+    "nuisance_rank": 4,
+    "conditional_fisher": [
+      [
+        0.0,
+        0.0
+      ],
+      [
+        0.0,
+        0.0
+      ]
+    ],
+    "conditional_singular_values": [
+      0.0,
+      0.0
+    ],
+    "residual_cosine": null,
+    "smallest_singular_value": 0.0,
+    "local_rank_two": false
+  },
+  "parameter_scales": [
+    0.05,
+    0.05,
+    0.02,
+    0.02,
+    5.0,
+    0.05,
+    1.0
+  ],
+  "initial_estimate_except_speed": [
+    0.4,
+    0.2,
+    0.14,
+    0.05,
+    null,
+    0.03
+  ],
+  "dt_s": 0.0001,
+  "base_voltage": [
+    30.0,
+    10.0
+  ],
+  "source_sha256": {
+    "C:\\mic_theory\\tools\\study_residual_identifiability.py": "4c9a83104afa2ea75305aa63b37effede8785566530b2d1968c205f87565e9d4",
+    "C:\\mic_theory\\control\\current_residual_sensitivity.py": "380050fba1b22ed0af729ad4b7f9ba9d3203a37dbe6128a8e5790102398baf0b",
+    "C:\\mic_theory\\control\\current_only_induction_ekf.py": "ba16e37da2dc061068fd684a1e3c094f6577321a019849c2b1fbae7f9b2d5afc",
+    "C:\\mic_practice\\artifacts\\air56b2_fidelity_bundle.json": "5a95aab1a02643f17e4a41f7a2e957cc1de43d5f13d7487a7fbed7ec7748b115"
+  }
+}

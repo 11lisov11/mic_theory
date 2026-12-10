@@ -1,0 +1,110 @@
+{
+  "passed": true,
+  "old_seed": 108200,
+  "new_cohort_opened": false,
+  "checks": [
+    {
+      "case": "linear",
+      "relative_differences": {
+        "tracking_mae_rad_s": 0.00018314419817504234,
+        "peak_current_a": 0.0002617645518766677,
+        "total_copper_energy_j": 0.0003093798211148908
+      },
+      "passed": true,
+      "rows": [
+        {
+          "study": "flux",
+          "seed": 108200,
+          "scenario": "linear",
+          "mode": "adaptive_slew",
+          "duration_s": 3.0,
+          "completed_steps": 30000,
+          "failure": null,
+          "tracking_mae_rad_s": 3.181878717489931,
+          "peak_current_a": 1.4043490336920275,
+          "copper_energy_j": 15.78943427179562,
+          "rotor_copper_energy_j": 19.89906793040818,
+          "total_copper_energy_j": 35.6885022022038,
+          "criterion_breach_steps": 25,
+          "criterion_violated": true,
+          "steady_torque_std_nm": 0.006310109974714044,
+          "runtime_s": 16.595263799998065,
+          "actual_saturation": 0.0,
+          "assumed_saturation": 0.0
+        },
+        {
+          "study": "flux",
+          "seed": 108200,
+          "scenario": "linear",
+          "mode": "adaptive_slew",
+          "duration_s": 3.0,
+          "completed_steps": 30000,
+          "failure": null,
+          "tracking_mae_rad_s": 3.1824615668618166,
+          "peak_current_a": 1.4047167387396573,
+          "copper_energy_j": 15.786382440771813,
+          "rotor_copper_energy_j": 19.89108187390448,
+          "total_copper_energy_j": 35.67746431467629,
+          "criterion_breach_steps": 25,
+          "criterion_violated": true,
+          "steady_torque_std_nm": 0.006309294288492074,
+          "runtime_s": 20.046784399997705,
+          "actual_saturation": 0.0,
+          "assumed_saturation": 0.0
+        }
+      ]
+    },
+    {
+      "case": "saturation_mismatch",
+      "relative_differences": {
+        "tracking_mae_rad_s": 0.0009410054509034244,
+        "peak_current_a": 0.00030016338198887824,
+        "total_copper_energy_j": 9.007325724169038e-05
+      },
+      "passed": true,
+      "rows": [
+        {
+          "study": "flux",
+          "seed": 108200,
+          "scenario": "saturation_mismatch",
+          "mode": "adaptive_slew",
+          "duration_s": 3.0,
+          "completed_steps": 30000,
+          "failure": null,
+          "tracking_mae_rad_s": 3.9218776116142635,
+          "peak_current_a": 1.4963605820929855,
+          "copper_energy_j": 21.96949688703688,
+          "rotor_copper_energy_j": 20.758783430567,
+          "total_copper_energy_j": 42.728280317603875,
+          "criterion_breach_steps": 2483,
+          "criterion_violated": true,
+          "steady_torque_std_nm": 0.00981616322260333,
+          "runtime_s": 16.795927300001495,
+          "actual_saturation": 0.35,
+          "assumed_saturation": 0.15
+        },
+        {
+          "study": "flux",
+          "seed": 108200,
+          "scenario": "saturation_mismatch",
+          "mode": "adaptive_slew",
+          "duration_s": 3.0,
+          "completed_steps": 30000,
+          "failure": null,
+          "tracking_mae_rad_s": 3.925571595883902,
+          "peak_current_a": 1.4968098696056407,
+          "copper_energy_j": 21.970101510260108,
+          "rotor_copper_energy_j": 20.75433047859073,
+          "total_copper_energy_j": 42.72443198885084,
+          "criterion_breach_steps": 2485,
+          "criterion_violated": true,
+          "steady_torque_std_nm": 0.009788734611440726,
+          "runtime_s": 20.113431699999637,
+          "actual_saturation": 0.35,
+          "assumed_saturation": 0.15
+        }
+      ]
+    }
+  ],
+  "contract": "controller/observer/noise unchanged; physical integrator half step only; 1% numerical criterion"
+}

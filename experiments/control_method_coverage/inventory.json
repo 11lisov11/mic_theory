@@ -1,0 +1,292 @@
+{
+  "scope": "finite repository-backed family inventory, not all possible controls worldwide",
+  "warning": "interfaces can accept estimated quantities; flags are not proof of oracle leakage",
+  "families": [
+    {
+      "family": "scalar_vf",
+      "status": "repository_implementation_requires_common_benchmark",
+      "files": [
+        {
+          "path": "C:\\mic_theory\\control\\scalar_vf.py",
+          "sha256": "cdddfaad8e3a883775c4ab02e6f93e837d6958f83ee3d1f3a0a65b0d47870027",
+          "interfaces": [
+            {
+              "function": "step",
+              "line": 42,
+              "requires_contract_audit": [
+                "omega_m",
+                "theta_mech",
+                "torque_e"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "family": "foc_current_pi",
+      "status": "partial_current_only_averaged_voltage_validation",
+      "files": [
+        {
+          "path": "C:\\mic_theory\\control\\vector_foc.py",
+          "sha256": "769e0e2f6be8658e2aa979bbd256e8498f385f7b24af3eec5d7de5e7d4c2b60a",
+          "interfaces": [
+            {
+              "function": "step",
+              "line": 100,
+              "requires_contract_audit": [
+                "omega_m",
+                "theta_mech",
+                "torque_e"
+              ]
+            }
+          ]
+        },
+        {
+          "path": "C:\\mic_theory\\control\\foc_svm_key_baseline.py",
+          "sha256": "39668fd1468749015dea92f8172d79526cfbbf98964866f96a991cc86112027a",
+          "interfaces": [
+            {
+              "function": "step",
+              "line": 189,
+              "requires_contract_audit": [
+                "load_torque_nm",
+                "measured_state"
+              ]
+            }
+          ]
+        },
+        {
+          "path": "C:\\mic_theory\\control\\current_only_speed_foc.py",
+          "sha256": "5d49f6966ed35f73f4a1ccb652c76020f45ef37ca43de68ec5552ced94f9b698",
+          "interfaces": []
+        }
+      ]
+    },
+    {
+      "family": "deadbeat_current",
+      "status": "repository_implementation_requires_common_benchmark",
+      "files": [
+        {
+          "path": "C:\\mic_theory\\control\\deadbeat_current_baseline.py",
+          "sha256": "739c6f4e37b3db94ac2a56749d98fb815fb72eff9afb00981139df9a6cb0419f",
+          "interfaces": [
+            {
+              "function": "step",
+              "line": 255,
+              "requires_contract_audit": [
+                "load_torque_nm",
+                "measured_state"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "family": "dtc_hysteresis",
+      "status": "repository_implementation_requires_common_benchmark",
+      "files": [
+        {
+          "path": "C:\\mic_theory\\control\\dtc_baseline.py",
+          "sha256": "165db23bf9142f901df9759ba833755b9e3e9d79abeb6e2ed22f9f3f2037bd88",
+          "interfaces": [
+            {
+              "function": "step",
+              "line": 215,
+              "requires_contract_audit": [
+                "load_torque_nm",
+                "measured_state"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "family": "dtc_voltage_reference",
+      "status": "repository_implementation_requires_common_benchmark",
+      "files": [
+        {
+          "path": "C:\\mic_theory\\control\\dtc_svm_baseline.py",
+          "sha256": "176d30875d04352dbf64a0309a727c11f9dfea1eb82e8fbe3b6cdebd707ea9d1",
+          "interfaces": [
+            {
+              "function": "step",
+              "line": 229,
+              "requires_contract_audit": [
+                "load_torque_nm",
+                "measured_state"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "family": "fcs_mpc",
+      "status": "repository_implementation_requires_common_benchmark",
+      "files": [
+        {
+          "path": "C:\\mic_theory\\control\\fcs_mpc_baseline.py",
+          "sha256": "4aa0f1372c9f20d7186942df0280c38290fe4980414ae1b56686b13a48011be4",
+          "interfaces": [
+            {
+              "function": "step",
+              "line": 171,
+              "requires_contract_audit": [
+                "load_torque_nm",
+                "measured_state"
+              ]
+            }
+          ]
+        },
+        {
+          "path": "C:\\mic_theory\\control\\safe_neural_horizon_pwm.py",
+          "sha256": "9d23d4c2ce049da6a8ce4453945c29bd41720ae953c5d1acef00a58dc9d673c6",
+          "interfaces": [
+            {
+              "function": "step",
+              "line": 387,
+              "requires_contract_audit": [
+                "load_torque_nm",
+                "measured_state"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "family": "continuous_mpc",
+      "status": "not_implemented_in_current_only_track",
+      "files": []
+    },
+    {
+      "family": "sliding_mode_super_twisting",
+      "status": "not_implemented_in_current_only_track",
+      "files": []
+    },
+    {
+      "family": "adrc_disturbance_observer",
+      "status": "not_implemented_in_current_only_track",
+      "files": []
+    },
+    {
+      "family": "backstepping_passivity",
+      "status": "not_implemented_in_current_only_track",
+      "files": []
+    },
+    {
+      "family": "h_infinity_robust",
+      "status": "not_implemented_in_current_only_track",
+      "files": []
+    },
+    {
+      "family": "model_free_ultralocal",
+      "status": "not_implemented_in_current_only_track",
+      "files": []
+    },
+    {
+      "family": "neural_policy",
+      "status": "repository_implementation_requires_common_benchmark",
+      "files": [
+        {
+          "path": "C:\\mic_theory\\control\\safe_neural_horizon_pwm.py",
+          "sha256": "9d23d4c2ce049da6a8ce4453945c29bd41720ae953c5d1acef00a58dc9d673c6",
+          "interfaces": [
+            {
+              "function": "step",
+              "line": 387,
+              "requires_contract_audit": [
+                "load_torque_nm",
+                "measured_state"
+              ]
+            }
+          ]
+        },
+        {
+          "path": "C:\\mic_theory\\control\\protected_ai_pwm_h1_baseline.py",
+          "sha256": "957a710f5a319d5ea02eb09fe7d4f984f7df8d12a61fd81f989bb067a73089f2",
+          "interfaces": [
+            {
+              "function": "step",
+              "line": 57,
+              "requires_contract_audit": [
+                "load_torque_nm",
+                "measured_state"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "family": "adaptive_flux_loss_control",
+      "status": "repository_implementation_requires_common_benchmark",
+      "files": [
+        {
+          "path": "C:\\mic_theory\\control\\lmc_foc.py",
+          "sha256": "539ce327aed66ef1a385c64a39dd5b014d754d28fcd37886b83439a3122b8c02",
+          "interfaces": [
+            {
+              "function": "step",
+              "line": 95,
+              "requires_contract_audit": [
+                "omega_m",
+                "theta_mech",
+                "torque_e"
+              ]
+            }
+          ]
+        },
+        {
+          "path": "C:\\mic_theory\\control\\esc_foc.py",
+          "sha256": "5f0fb00ddc76102defc22e27cef0d4a7d4d362ded784e80d1223fd3fa6b9ca26",
+          "interfaces": [
+            {
+              "function": "step",
+              "line": 137,
+              "requires_contract_audit": [
+                "omega_m",
+                "theta_mech",
+                "torque_e"
+              ]
+            }
+          ]
+        },
+        {
+          "path": "C:\\mic_theory\\control\\aff_foc.py",
+          "sha256": "ec9430d4c61917412a0c141b0ce3c74dbe1daaa4c813cb4db40d7d34a124908e",
+          "interfaces": [
+            {
+              "function": "step",
+              "line": 79,
+              "requires_contract_audit": [
+                "omega_m",
+                "theta_mech",
+                "torque_e"
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "family": "information_seeking_probing",
+      "status": "repository_implementation_requires_common_benchmark",
+      "files": [
+        {
+          "path": "C:\\mic_theory\\control\\info_optimal_coded_pwm.py",
+          "sha256": "fbb327b4b94c773881ab6a7ee91ae8a8b5b377d9e5f8efb88dcca43381b3d334",
+          "interfaces": []
+        },
+        {
+          "path": "C:\\mic_theory\\control\\active_belief_rotor_observer.py",
+          "sha256": "cd96de3e269a002e53c8124721c270cbc658e813a888e59183641872777e6c6a",
+          "interfaces": []
+        }
+      ]
+    }
+  ]
+}

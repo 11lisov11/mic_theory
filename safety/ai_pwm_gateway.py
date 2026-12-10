@@ -187,6 +187,13 @@ def _fault_names(flags: FaultFlag) -> str:
     return ",".join(flag.name for flag in FaultFlag if flag is not FaultFlag.NONE and flag in flags)
 
 
+def nearest_zero_vector(vector_id: int) -> int:
+    """Return the zero-voltage vector requiring the fewest leg commutations."""
+
+    current = validate_vector_id(int(vector_id))
+    return min((0, 7), key=lambda candidate: (switch_events(current, candidate), candidate))
+
+
 class AIPwmSafetyGateway:
     """Host-level protected AI-PWM gatekeeper with no raw low-switch access."""
 
@@ -318,8 +325,15 @@ class AIPwmSafetyGateway:
                 fault_latched=False,
             )
 
-        safe_vector = self.current_vector_id
-        self._switch_window.append(0)
+        zero_fallback_faults = FaultFlag.CURRENT_SOFT_FAULT | FaultFlag.AI_CONFIDENCE_FAULT | FaultFlag.OOD_FAULT
+        if flags & zero_fallback_faults:
+            safe_vector = nearest_zero_vector(self.current_vector_id)
+            events = switch_events(self.current_vector_id, safe_vector)
+            self._switch_window.append(events)
+            self.current_vector_id = safe_vector
+        else:
+            safe_vector = self.current_vector_id
+            self._switch_window.append(0)
         return GateDecision(
             accepted=False,
             pwm_enabled=True,
@@ -363,5 +377,6 @@ __all__ = [
     "gates_from_vector",
     "has_direct_leg_transition",
     "has_shoot_through",
+    "nearest_zero_vector",
     "transition_waveform",
 ]

@@ -1,0 +1,69 @@
+{
+  "status": "holdout_analysis_not_hardware_evidence",
+  "root_seed": 20261005,
+  "bootstrap_seed": 20261005,
+  "bootstrap_resamples": 20000,
+  "unit_of_resampling": "independent split",
+  "methods": {
+    "raw_global": {
+      "mean_area_a2": 0.009033798960151157,
+      "covered": 5730,
+      "trials": 6000,
+      "mean_ood_coverage": 0.9416666666666664
+    },
+    "sectorwise": {
+      "mean_area_a2": 0.009151747279896313,
+      "covered": 5754,
+      "trials": 6000,
+      "mean_ood_coverage": 0.9441666666666666
+    },
+    "c6_current": {
+      "mean_area_a2": 0.009059438787815382,
+      "covered": 5732,
+      "trials": 6000,
+      "mean_ood_coverage": 0.9416666666666664
+    },
+    "continuous_current": {
+      "mean_area_a2": 0.009015116783811904,
+      "covered": 5735,
+      "trials": 6000,
+      "mean_ood_coverage": 0.9416666666666664
+    },
+    "c6_voltage": {
+      "mean_area_a2": 0.009155207520579522,
+      "covered": 5769,
+      "trials": 6000,
+      "mean_ood_coverage": 0.9475
+    }
+  },
+  "predeclared_candidate_comparisons": {
+    "raw_global": {
+      "mean_paired_area_ratio": 1.0034615891322052,
+      "bootstrap_95_ci": [
+        0.9843117149709967,
+        1.0225997377317433
+      ],
+      "c6_smaller_split_count": 9,
+      "split_count": 20
+    },
+    "continuous_current": {
+      "mean_paired_area_ratio": 1.0056945535753314,
+      "bootstrap_95_ci": [
+        0.9890310746150917,
+        1.0218936008771995
+      ],
+      "c6_smaller_split_count": 8,
+      "split_count": 20
+    }
+  },
+  "source_sha256": {
+    "tools/study_current_residual_c6.py": "9480689aa5607ea207da810aee872d53ff9920a7c8845009e7db5387579bf806",
+    "tools/study_consensus_regret_pwm.py": "43d3e140590afc2f6eb43abea0181a7931b0fc467f9a61d98d8ac5b981da014b",
+    "control/cyclic_conformal_reachability.py": "ea02aa3e702e70460ba58c95e107445b26381a4bda72b8b0e016d5fe2217de36",
+    "control/cyclic_robust_viability_pwm.py": "4dd5ce55b1d3bf7a9571c0b5b1cac3df585441e93d31123f29539e9cce71412d",
+    "models/induction_motor_alpha_beta.py": "c008ef84727815c3844bd09c9f61470bc7a4b7de6047fd5bd7a3d059b7750c57",
+    "models/two_level_inverter.py": "99db8b14ba1368303b751a8a263c3873bcf737e2c6fa4b0f832d6fa6583b050d",
+    "tools/run_safe_neural_horizon_pwm_study.py": "52460999dde524d00fe9a240c26ea09e64a4562d3f9ff8aa8f12c9b859299407",
+    "config/env.py": "d1a6e106e0838f75bebc99783c9ffce76ff97acef60687dbb94b5bdc03c4d400"
+  }
+}

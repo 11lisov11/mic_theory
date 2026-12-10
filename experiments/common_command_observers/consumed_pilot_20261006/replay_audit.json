@@ -1,0 +1,177 @@
+{
+  "raw_sha256": "6ace9f3d8f3c0dda9e3f31b1852545dbb9061d56bdf10755ab8e275501fd77b4",
+  "rows": [
+    {
+      "file": "nominal_none.json",
+      "mode": "joint10",
+      "exact_repeat_matched": true,
+      "completed_steps": 25000,
+      "failure": null
+    },
+    {
+      "file": "nominal_none.json",
+      "mode": "joint12_constant",
+      "exact_repeat_matched": true,
+      "completed_steps": 25000,
+      "failure": null
+    },
+    {
+      "file": "nominal_constant.json",
+      "mode": "joint10",
+      "exact_repeat_matched": true,
+      "completed_steps": 25000,
+      "failure": null
+    },
+    {
+      "file": "nominal_constant.json",
+      "mode": "joint12_constant",
+      "exact_repeat_matched": true,
+      "completed_steps": 25000,
+      "failure": null
+    },
+    {
+      "file": "nominal_current_sign.json",
+      "mode": "joint10",
+      "exact_repeat_matched": true,
+      "completed_steps": 25000,
+      "failure": null
+    },
+    {
+      "file": "nominal_current_sign.json",
+      "mode": "joint12_constant",
+      "exact_repeat_matched": true,
+      "completed_steps": 25000,
+      "failure": null
+    },
+    {
+      "file": "parameter_drift_none.json",
+      "mode": "joint10",
+      "exact_repeat_matched": true,
+      "completed_steps": 25000,
+      "failure": null
+    },
+    {
+      "file": "parameter_drift_none.json",
+      "mode": "joint12_constant",
+      "exact_repeat_matched": true,
+      "completed_steps": 25000,
+      "failure": null
+    },
+    {
+      "file": "parameter_drift_constant.json",
+      "mode": "joint10",
+      "exact_repeat_matched": true,
+      "completed_steps": 25000,
+      "failure": null
+    },
+    {
+      "file": "parameter_drift_constant.json",
+      "mode": "joint12_constant",
+      "exact_repeat_matched": true,
+      "completed_steps": 25000,
+      "failure": null
+    },
+    {
+      "file": "parameter_drift_current_sign.json",
+      "mode": "joint10",
+      "exact_repeat_matched": true,
+      "completed_steps": 25000,
+      "failure": null
+    },
+    {
+      "file": "parameter_drift_current_sign.json",
+      "mode": "joint12_constant",
+      "exact_repeat_matched": true,
+      "completed_steps": 25000,
+      "failure": null
+    },
+    {
+      "file": "composite_none.json",
+      "mode": "joint10",
+      "exact_repeat_matched": true,
+      "completed_steps": 25000,
+      "failure": null
+    },
+    {
+      "file": "composite_none.json",
+      "mode": "joint12_constant",
+      "exact_repeat_matched": true,
+      "completed_steps": 25000,
+      "failure": null
+    },
+    {
+      "file": "composite_constant.json",
+      "mode": "joint10",
+      "exact_repeat_matched": true,
+      "completed_steps": 25000,
+      "failure": null
+    },
+    {
+      "file": "composite_constant.json",
+      "mode": "joint12_constant",
+      "exact_repeat_matched": true,
+      "completed_steps": 25000,
+      "failure": null
+    },
+    {
+      "file": "composite_current_sign.json",
+      "mode": "joint10",
+      "exact_repeat_matched": true,
+      "completed_steps": 25000,
+      "failure": null
+    },
+    {
+      "file": "composite_current_sign.json",
+      "mode": "joint12_constant",
+      "exact_repeat_matched": true,
+      "completed_steps": 25000,
+      "failure": null
+    },
+    {
+      "file": "slow_composite_none.json",
+      "mode": "joint10",
+      "exact_repeat_matched": true,
+      "completed_steps": 25000,
+      "failure": null
+    },
+    {
+      "file": "slow_composite_none.json",
+      "mode": "joint12_constant",
+      "exact_repeat_matched": true,
+      "completed_steps": 25000,
+      "failure": null
+    },
+    {
+      "file": "slow_composite_constant.json",
+      "mode": "joint10",
+      "exact_repeat_matched": true,
+      "completed_steps": 25000,
+      "failure": null
+    },
+    {
+      "file": "slow_composite_constant.json",
+      "mode": "joint12_constant",
+      "exact_repeat_matched": true,
+      "completed_steps": 25000,
+      "failure": null
+    },
+    {
+      "file": "slow_composite_current_sign.json",
+      "mode": "joint10",
+      "exact_repeat_matched": true,
+      "completed_steps": 25000,
+      "failure": null
+    },
+    {
+      "file": "slow_composite_current_sign.json",
+      "mode": "joint12_constant",
+      "exact_repeat_matched": true,
+      "completed_steps": 25000,
+      "failure": null
+    }
+  ],
+  "all24_exact_repeats_matched": true,
+  "true_state_inputs_used": false,
+  "new_seed_clusters": 0,
+  "hardware_claim": false
+}

@@ -1,0 +1,3717 @@
+{
+  "status": "host_current_only_speed_loop",
+  "hardware_claim": false,
+  "measurement_contract": "sampled_stator_current_and_reconstructed_command_voltage",
+  "plant_state_passed_to_policy": false,
+  "plant": "independent_current_flux_rk4",
+  "inverter": "averaged_limited_voltage_with_drop_no_gate_waveforms",
+  "motor_parameters_identified": false,
+  "bundle": {
+    "path": "C:\\mic_practice\\artifacts\\air56b2_fidelity_bundle.json",
+    "sha256": "5a95aab1a02643f17e4a41f7a2e957cc1de43d5f13d7487a7fbed7ec7748b115"
+  },
+  "nominal_parameters": {
+    "rs": 7.8680919534358695,
+    "rr": 20.831969806024176,
+    "ls": 0.4848975835206992,
+    "lr": 0.48434230603642564,
+    "lm": 0.48240691185340717,
+    "inertia": 7.646282455209753e-05,
+    "friction": 0.00011804380989131773,
+    "pole_pairs": 1
+  },
+  "controller": {
+    "flux_reference": 0.35,
+    "current_bandwidth": 400.0,
+    "speed_bandwidth": 20.0,
+    "torque_limit": 1.1,
+    "current_limit": 2.8,
+    "preflux_s": 0.25,
+    "load_feedforward": false
+  },
+  "dt_s": 0.0001,
+  "runtime_s": 50.105759599999146,
+  "jobs": 6,
+  "rows": [
+    {
+      "seed": 73200,
+      "method": "full_covariance_ekf",
+      "scenario": "startup_load",
+      "duration_s": 2.5,
+      "parameter_span": 0.05,
+      "completed_steps": 25000,
+      "failure": null,
+      "tracking_mae_rad_s": 6.2344442059272085,
+      "estimation_mae_rad_s": 0.3284030343281185,
+      "peak_current_a": 0.9884155085113792,
+      "final_speed_rad_s": 150.14616405253577,
+      "final_estimated_speed_rad_s": 149.82392222805214,
+      "mean_nis": 3.179273404110469,
+      "steady_tracking_mae_rad_s": 0.12171572754288365,
+      "minimum_speed_after_load_rad_s": 80.70024860256277,
+      "steady_torque_std_nm": 0.0006568082702554942,
+      "steady_current_std_a": 0.001836702604391059,
+      "gate_active_fraction": 0.0,
+      "load_start_s": 1.1911845702115087,
+      "load_level_nm": 0.29652219083117426,
+      "controller": {
+        "flux_reference": 0.35,
+        "current_bandwidth": 400.0,
+        "speed_bandwidth": 20.0,
+        "torque_limit": 1.1,
+        "current_limit": 2.8,
+        "preflux_s": 0.25,
+        "load_feedforward": false
+      },
+      "actual_parameters": {
+        "rs": 7.902174491784522,
+        "rr": 20.746753740927797,
+        "ls": 0.4848975835206992,
+        "lr": 0.48434230603642564,
+        "lm": 0.48240691185340717,
+        "inertia": 7.897805395790808e-05,
+        "friction": 0.00012091247611575291,
+        "pole_pairs": 1
+      },
+      "measurement_covariance": [
+        [
+          9.695663569267623e-05,
+          -2.2963360022406402e-06
+        ],
+        [
+          -2.2963360022406402e-06,
+          0.00010036446752812216
+        ]
+      ]
+    },
+    {
+      "seed": 73200,
+      "method": "full_covariance_load_ff",
+      "scenario": "startup_load",
+      "duration_s": 2.5,
+      "parameter_span": 0.05,
+      "completed_steps": 25000,
+      "failure": null,
+      "tracking_mae_rad_s": 1.765282134002813,
+      "estimation_mae_rad_s": 0.3290450255741718,
+      "peak_current_a": 1.029617359153053,
+      "final_speed_rad_s": 150.05002479598173,
+      "final_estimated_speed_rad_s": 150.04596984464564,
+      "mean_nis": 3.2032388451934644,
+      "steady_tracking_mae_rad_s": 0.14187038533271534,
+      "minimum_speed_after_load_rad_s": 117.65082261983085,
+      "steady_torque_std_nm": 0.0003844244370746079,
+      "steady_current_std_a": 0.0018661486765524098,
+      "gate_active_fraction": 0.0,
+      "load_start_s": 1.1911845702115087,
+      "load_level_nm": 0.29652219083117426,
+      "controller": {
+        "flux_reference": 0.35,
+        "current_bandwidth": 400.0,
+        "speed_bandwidth": 20.0,
+        "torque_limit": 1.1,
+        "current_limit": 2.8,
+        "preflux_s": 0.25,
+        "load_feedforward": true
+      },
+      "actual_parameters": {
+        "rs": 7.902174491784522,
+        "rr": 20.746753740927797,
+        "ls": 0.4848975835206992,
+        "lr": 0.48434230603642564,
+        "lm": 0.48240691185340717,
+        "inertia": 7.897805395790808e-05,
+        "friction": 0.00012091247611575291,
+        "pole_pairs": 1
+      },
+      "measurement_covariance": [
+        [
+          9.695663569267623e-05,
+          -2.2963360022406402e-06
+        ],
+        [
+          -2.2963360022406402e-06,
+          0.00010036446752812216
+        ]
+      ]
+    },
+    {
+      "seed": 73200,
+      "method": "fixed_load_q_001",
+      "scenario": "startup_load",
+      "duration_s": 2.5,
+      "parameter_span": 0.05,
+      "completed_steps": 25000,
+      "failure": null,
+      "tracking_mae_rad_s": 0.7358654213696065,
+      "estimation_mae_rad_s": 0.19068585164730992,
+      "peak_current_a": 1.0287057998995057,
+      "final_speed_rad_s": 149.8806134786552,
+      "final_estimated_speed_rad_s": 150.0516315200881,
+      "mean_nis": 2.013090995928604,
+      "steady_tracking_mae_rad_s": 0.15543217044644447,
+      "minimum_speed_after_load_rad_s": 135.56830202264524,
+      "steady_torque_std_nm": 0.0029364659103449852,
+      "steady_current_std_a": 0.005402143088413886,
+      "gate_active_fraction": 0.0,
+      "load_start_s": 1.1911845702115087,
+      "load_level_nm": 0.29652219083117426,
+      "controller": {
+        "flux_reference": 0.35,
+        "current_bandwidth": 400.0,
+        "speed_bandwidth": 20.0,
+        "torque_limit": 1.1,
+        "current_limit": 2.8,
+        "preflux_s": 0.25,
+        "load_feedforward": true
+      },
+      "actual_parameters": {
+        "rs": 7.902174491784522,
+        "rr": 20.746753740927797,
+        "ls": 0.4848975835206992,
+        "lr": 0.48434230603642564,
+        "lm": 0.48240691185340717,
+        "inertia": 7.897805395790808e-05,
+        "friction": 0.00012091247611575291,
+        "pole_pairs": 1
+      },
+      "measurement_covariance": [
+        [
+          9.695663569267623e-05,
+          -2.2963360022406402e-06
+        ],
+        [
+          -2.2963360022406402e-06,
+          0.00010036446752812216
+        ]
+      ]
+    },
+    {
+      "seed": 73200,
+      "method": "fixed_load_q_01",
+      "scenario": "startup_load",
+      "duration_s": 2.5,
+      "parameter_span": 0.05,
+      "completed_steps": 25000,
+      "failure": null,
+      "tracking_mae_rad_s": 0.6160931355533362,
+      "estimation_mae_rad_s": 0.22240127642677737,
+      "peak_current_a": 1.138552786774331,
+      "final_speed_rad_s": 149.74719340167698,
+      "final_estimated_speed_rad_s": 150.07986690621834,
+      "mean_nis": 1.9532504700884439,
+      "steady_tracking_mae_rad_s": 0.19129723275688543,
+      "minimum_speed_after_load_rad_s": 139.27218278470045,
+      "steady_torque_std_nm": 0.006879888975435167,
+      "steady_current_std_a": 0.012289530724306278,
+      "gate_active_fraction": 0.0,
+      "load_start_s": 1.1911845702115087,
+      "load_level_nm": 0.29652219083117426,
+      "controller": {
+        "flux_reference": 0.35,
+        "current_bandwidth": 400.0,
+        "speed_bandwidth": 20.0,
+        "torque_limit": 1.1,
+        "current_limit": 2.8,
+        "preflux_s": 0.25,
+        "load_feedforward": true
+      },
+      "actual_parameters": {
+        "rs": 7.902174491784522,
+        "rr": 20.746753740927797,
+        "ls": 0.4848975835206992,
+        "lr": 0.48434230603642564,
+        "lm": 0.48240691185340717,
+        "inertia": 7.897805395790808e-05,
+        "friction": 0.00012091247611575291,
+        "pole_pairs": 1
+      },
+      "measurement_covariance": [
+        [
+          9.695663569267623e-05,
+          -2.2963360022406402e-06
+        ],
+        [
+          -2.2963360022406402e-06,
+          0.00010036446752812216
+        ]
+      ]
+    },
+    {
+      "seed": 73200,
+      "method": "coherence_load_gate",
+      "scenario": "startup_load",
+      "duration_s": 2.5,
+      "parameter_span": 0.05,
+      "completed_steps": 25000,
+      "failure": null,
+      "tracking_mae_rad_s": 0.6126961561959949,
+      "estimation_mae_rad_s": 0.14137176292440815,
+      "peak_current_a": 1.3073295072523252,
+      "final_speed_rad_s": 150.0671866521851,
+      "final_estimated_speed_rad_s": 150.0339043642431,
+      "mean_nis": 2.034562557343201,
+      "steady_tracking_mae_rad_s": 0.13739176287724553,
+      "minimum_speed_after_load_rad_s": 135.517474198917,
+      "steady_torque_std_nm": 0.00038485148161747324,
+      "steady_current_std_a": 0.0018448735251034934,
+      "gate_active_fraction": 0.00804,
+      "load_start_s": 1.1911845702115087,
+      "load_level_nm": 0.29652219083117426,
+      "controller": {
+        "flux_reference": 0.35,
+        "current_bandwidth": 400.0,
+        "speed_bandwidth": 20.0,
+        "torque_limit": 1.1,
+        "current_limit": 2.8,
+        "preflux_s": 0.25,
+        "load_feedforward": true
+      },
+      "actual_parameters": {
+        "rs": 7.902174491784522,
+        "rr": 20.746753740927797,
+        "ls": 0.4848975835206992,
+        "lr": 0.48434230603642564,
+        "lm": 0.48240691185340717,
+        "inertia": 7.897805395790808e-05,
+        "friction": 0.00012091247611575291,
+        "pole_pairs": 1
+      },
+      "measurement_covariance": [
+        [
+          9.695663569267623e-05,
+          -2.2963360022406402e-06
+        ],
+        [
+          -2.2963360022406402e-06,
+          0.00010036446752812216
+        ]
+      ]
+    },
+    {
+      "seed": 73200,
+      "method": "energy_load_gate",
+      "scenario": "startup_load",
+      "duration_s": 2.5,
+      "parameter_span": 0.05,
+      "completed_steps": 25000,
+      "failure": null,
+      "tracking_mae_rad_s": 0.6366139886500992,
+      "estimation_mae_rad_s": 0.1442517365051313,
+      "peak_current_a": 1.3442367969361204,
+      "final_speed_rad_s": 150.0666538579175,
+      "final_estimated_speed_rad_s": 150.03427106035087,
+      "mean_nis": 2.0676136124915603,
+      "steady_tracking_mae_rad_s": 0.13748531535046007,
+      "minimum_speed_after_load_rad_s": 134.087645262614,
+      "steady_torque_std_nm": 0.0003848167989380134,
+      "steady_current_std_a": 0.0018454253355322749,
+      "gate_active_fraction": 0.00624,
+      "load_start_s": 1.1911845702115087,
+      "load_level_nm": 0.29652219083117426,
+      "controller": {
+        "flux_reference": 0.35,
+        "current_bandwidth": 400.0,
+        "speed_bandwidth": 20.0,
+        "torque_limit": 1.1,
+        "current_limit": 2.8,
+        "preflux_s": 0.25,
+        "load_feedforward": true
+      },
+      "actual_parameters": {
+        "rs": 7.902174491784522,
+        "rr": 20.746753740927797,
+        "ls": 0.4848975835206992,
+        "lr": 0.48434230603642564,
+        "lm": 0.48240691185340717,
+        "inertia": 7.897805395790808e-05,
+        "friction": 0.00012091247611575291,
+        "pole_pairs": 1
+      },
+      "measurement_covariance": [
+        [
+          9.695663569267623e-05,
+          -2.2963360022406402e-06
+        ],
+        [
+          -2.2963360022406402e-06,
+          0.00010036446752812216
+        ]
+      ]
+    },
+    {
+      "seed": 73201,
+      "method": "full_covariance_ekf",
+      "scenario": "startup_load",
+      "duration_s": 2.5,
+      "parameter_span": 0.05,
+      "completed_steps": 25000,
+      "failure": null,
+      "tracking_mae_rad_s": 7.145847991388899,
+      "estimation_mae_rad_s": 1.2156556358712294,
+      "peak_current_a": 1.0308235898207407,
+      "final_speed_rad_s": 151.11850968040045,
+      "final_estimated_speed_rad_s": 149.9537395086751,
+      "mean_nis": 3.542253567337336,
+      "steady_tracking_mae_rad_s": 1.1507928712835633,
+      "minimum_speed_after_load_rad_s": 74.40589908597802,
+      "steady_torque_std_nm": 0.0006248842234110707,
+      "steady_current_std_a": 0.0018133084966371507,
+      "gate_active_fraction": 0.0,
+      "load_start_s": 0.9689000276592051,
+      "load_level_nm": 0.32531948252692267,
+      "controller": {
+        "flux_reference": 0.35,
+        "current_bandwidth": 400.0,
+        "speed_bandwidth": 20.0,
+        "torque_limit": 1.1,
+        "current_limit": 2.8,
+        "preflux_s": 0.25,
+        "load_feedforward": false
+      },
+      "actual_parameters": {
+        "rs": 8.036115101862766,
+        "rr": 20.184054013000484,
+        "ls": 0.4848975835206992,
+        "lr": 0.48434230603642564,
+        "lm": 0.48240691185340717,
+        "inertia": 7.413565115978607e-05,
+        "friction": 0.00012234942382924376,
+        "pole_pairs": 1
+      },
+      "measurement_covariance": [
+        [
+          9.695663569267623e-05,
+          -2.2963360022406402e-06
+        ],
+        [
+          -2.2963360022406402e-06,
+          0.00010036446752812216
+        ]
+      ]
+    },
+    {
+      "seed": 73201,
+      "method": "full_covariance_load_ff",
+      "scenario": "startup_load",
+      "duration_s": 2.5,
+      "parameter_span": 0.05,
+      "completed_steps": 25000,
+      "failure": null,
+      "tracking_mae_rad_s": 2.6952252311356997,
+      "estimation_mae_rad_s": 1.191339497217804,
+      "peak_current_a": 1.0783668001441997,
+      "final_speed_rad_s": 151.0873506103142,
+      "final_estimated_speed_rad_s": 150.08173543507868,
+      "mean_nis": 3.5249218788871963,
+      "steady_tracking_mae_rad_s": 1.1645308756553578,
+      "minimum_speed_after_load_rad_s": 115.41608729142155,
+      "steady_torque_std_nm": 0.0003854381114306634,
+      "steady_current_std_a": 0.0017536603474339557,
+      "gate_active_fraction": 0.0,
+      "load_start_s": 0.9689000276592051,
+      "load_level_nm": 0.32531948252692267,
+      "controller": {
+        "flux_reference": 0.35,
+        "current_bandwidth": 400.0,
+        "speed_bandwidth": 20.0,
+        "torque_limit": 1.1,
+        "current_limit": 2.8,
+        "preflux_s": 0.25,
+        "load_feedforward": true
+      },
+      "actual_parameters": {
+        "rs": 8.036115101862766,
+        "rr": 20.184054013000484,
+        "ls": 0.4848975835206992,
+        "lr": 0.48434230603642564,
+        "lm": 0.48240691185340717,
+        "inertia": 7.413565115978607e-05,
+        "friction": 0.00012234942382924376,
+        "pole_pairs": 1
+      },
+      "measurement_covariance": [
+        [
+          9.695663569267623e-05,
+          -2.2963360022406402e-06
+        ],
+        [
+          -2.2963360022406402e-06,
+          0.00010036446752812216
+        ]
+      ]
+    },
+    {
+      "seed": 73201,
+      "method": "fixed_load_q_001",
+      "scenario": "startup_load",
+      "duration_s": 2.5,
+      "parameter_span": 0.05,
+      "completed_steps": 25000,
+      "failure": null,
+      "tracking_mae_rad_s": 1.5512064654903088,
+      "estimation_mae_rad_s": 1.0002157501805151,
+      "peak_current_a": 1.0991888070388192,
+      "final_speed_rad_s": 150.9865717541881,
+      "final_estimated_speed_rad_s": 150.2059017141581,
+      "mean_nis": 2.0550291252636654,
+      "steady_tracking_mae_rad_s": 1.104594285726188,
+      "minimum_speed_after_load_rad_s": 135.1650239387714,
+      "steady_torque_std_nm": 0.003055256861881996,
+      "steady_current_std_a": 0.005531341522605671,
+      "gate_active_fraction": 0.0,
+      "load_start_s": 0.9689000276592051,
+      "load_level_nm": 0.32531948252692267,
+      "controller": {
+        "flux_reference": 0.35,
+        "current_bandwidth": 400.0,
+        "speed_bandwidth": 20.0,
+        "torque_limit": 1.1,
+        "current_limit": 2.8,
+        "preflux_s": 0.25,
+        "load_feedforward": true
+      },
+      "actual_parameters": {
+        "rs": 8.036115101862766,
+        "rr": 20.184054013000484,
+        "ls": 0.4848975835206992,
+        "lr": 0.48434230603642564,
+        "lm": 0.48240691185340717,
+        "inertia": 7.413565115978607e-05,
+        "friction": 0.00012234942382924376,
+        "pole_pairs": 1
+      },
+      "measurement_covariance": [
+        [
+          9.695663569267623e-05,
+          -2.2963360022406402e-06
+        ],
+        [
+          -2.2963360022406402e-06,
+          0.00010036446752812216
+        ]
+      ]
+    },
+    {
+      "seed": 73201,
+      "method": "fixed_load_q_01",
+      "scenario": "startup_load",
+      "duration_s": 2.5,
+      "parameter_span": 0.05,
+      "completed_steps": 25000,
+      "failure": null,
+      "tracking_mae_rad_s": 1.3899931815945432,
+      "estimation_mae_rad_s": 0.9872176299106742,
+      "peak_current_a": 1.2388491274407971,
+      "final_speed_rad_s": 150.7739838818526,
+      "final_estimated_speed_rad_s": 150.066718602079,
+      "mean_nis": 1.9821117028420994,
+      "steady_tracking_mae_rad_s": 1.0934164765465257,
+      "minimum_speed_after_load_rad_s": 139.29986766506985,
+      "steady_torque_std_nm": 0.007486624703497599,
+      "steady_current_std_a": 0.013392087693853187,
+      "gate_active_fraction": 0.0,
+      "load_start_s": 0.9689000276592051,
+      "load_level_nm": 0.32531948252692267,
+      "controller": {
+        "flux_reference": 0.35,
+        "current_bandwidth": 400.0,
+        "speed_bandwidth": 20.0,
+        "torque_limit": 1.1,
+        "current_limit": 2.8,
+        "preflux_s": 0.25,
+        "load_feedforward": true
+      },
+      "actual_parameters": {
+        "rs": 8.036115101862766,
+        "rr": 20.184054013000484,
+        "ls": 0.4848975835206992,
+        "lr": 0.48434230603642564,
+        "lm": 0.48240691185340717,
+        "inertia": 7.413565115978607e-05,
+        "friction": 0.00012234942382924376,
+        "pole_pairs": 1
+      },
+      "measurement_covariance": [
+        [
+          9.695663569267623e-05,
+          -2.2963360022406402e-06
+        ],
+        [
+          -2.2963360022406402e-06,
+          0.00010036446752812216
+        ]
+      ]
+    },
+    {
+      "seed": 73201,
+      "method": "coherence_load_gate",
+      "scenario": "startup_load",
+      "duration_s": 2.5,
+      "parameter_span": 0.05,
+      "completed_steps": 25000,
+      "failure": null,
+      "tracking_mae_rad_s": 1.5010932370699375,
+      "estimation_mae_rad_s": 1.0599145004530757,
+      "peak_current_a": 1.4408543029350787,
+      "final_speed_rad_s": 151.0772054248313,
+      "final_estimated_speed_rad_s": 150.0684997805909,
+      "mean_nis": 2.0820712521476468,
+      "steady_tracking_mae_rad_s": 1.1645711463311113,
+      "minimum_speed_after_load_rad_s": 134.8997364191606,
+      "steady_torque_std_nm": 0.00038688401010167854,
+      "steady_current_std_a": 0.0017439890216856527,
+      "gate_active_fraction": 0.00916,
+      "load_start_s": 0.9689000276592051,
+      "load_level_nm": 0.32531948252692267,
+      "controller": {
+        "flux_reference": 0.35,
+        "current_bandwidth": 400.0,
+        "speed_bandwidth": 20.0,
+        "torque_limit": 1.1,
+        "current_limit": 2.8,
+        "preflux_s": 0.25,
+        "load_feedforward": true
+      },
+      "actual_parameters": {
+        "rs": 8.036115101862766,
+        "rr": 20.184054013000484,
+        "ls": 0.4848975835206992,
+        "lr": 0.48434230603642564,
+        "lm": 0.48240691185340717,
+        "inertia": 7.413565115978607e-05,
+        "friction": 0.00012234942382924376,
+        "pole_pairs": 1
+      },
+      "measurement_covariance": [
+        [
+          9.695663569267623e-05,
+          -2.2963360022406402e-06
+        ],
+        [
+          -2.2963360022406402e-06,
+          0.00010036446752812216
+        ]
+      ]
+    },
+    {
+      "seed": 73201,
+      "method": "energy_load_gate",
+      "scenario": "startup_load",
+      "duration_s": 2.5,
+      "parameter_span": 0.05,
+      "completed_steps": 25000,
+      "failure": null,
+      "tracking_mae_rad_s": 1.5209047441790273,
+      "estimation_mae_rad_s": 1.061994670082242,
+      "peak_current_a": 1.4782787373343265,
+      "final_speed_rad_s": 151.07749918583627,
+      "final_estimated_speed_rad_s": 150.06894935480747,
+      "mean_nis": 2.118117412889623,
+      "steady_tracking_mae_rad_s": 1.164575489333136,
+      "minimum_speed_after_load_rad_s": 133.50059856017077,
+      "steady_torque_std_nm": 0.00038684401318750833,
+      "steady_current_std_a": 0.001744192610881008,
+      "gate_active_fraction": 0.00632,
+      "load_start_s": 0.9689000276592051,
+      "load_level_nm": 0.32531948252692267,
+      "controller": {
+        "flux_reference": 0.35,
+        "current_bandwidth": 400.0,
+        "speed_bandwidth": 20.0,
+        "torque_limit": 1.1,
+        "current_limit": 2.8,
+        "preflux_s": 0.25,
+        "load_feedforward": true
+      },
+      "actual_parameters": {
+        "rs": 8.036115101862766,
+        "rr": 20.184054013000484,
+        "ls": 0.4848975835206992,
+        "lr": 0.48434230603642564,
+        "lm": 0.48240691185340717,
+        "inertia": 7.413565115978607e-05,
+        "friction": 0.00012234942382924376,
+        "pole_pairs": 1
+      },
+      "measurement_covariance": [
+        [
+          9.695663569267623e-05,
+          -2.2963360022406402e-06
+        ],
+        [
+          -2.2963360022406402e-06,
+          0.00010036446752812216
+        ]
+      ]
+    },
+    {
+      "seed": 73200,
+      "method": "full_covariance_ekf",
+      "scenario": "anisotropic_noise",
+      "duration_s": 2.5,
+      "parameter_span": 0.05,
+      "completed_steps": 25000,
+      "failure": null,
+      "tracking_mae_rad_s": 6.279194187335832,
+      "estimation_mae_rad_s": 0.3789387019174744,
+      "peak_current_a": 0.9880527687395598,
+      "final_speed_rad_s": 150.2140568218707,
+      "final_estimated_speed_rad_s": 150.20574483187352,
+      "mean_nis": 3.092573147021283,
+      "steady_tracking_mae_rad_s": 0.11177750385455681,
+      "minimum_speed_after_load_rad_s": 81.42683636020894,
+      "steady_torque_std_nm": 0.0006548934564903775,
+      "steady_current_std_a": 0.001467780537758464,
+      "gate_active_fraction": 0.0,
+      "load_start_s": 1.1911845702115087,
+      "load_level_nm": 0.29652219083117426,
+      "controller": {
+        "flux_reference": 0.35,
+        "current_bandwidth": 400.0,
+        "speed_bandwidth": 20.0,
+        "torque_limit": 1.1,
+        "current_limit": 2.8,
+        "preflux_s": 0.25,
+        "load_feedforward": false
+      },
+      "actual_parameters": {
+        "rs": 7.902174491784522,
+        "rr": 20.746753740927797,
+        "ls": 0.4848975835206992,
+        "lr": 0.48434230603642564,
+        "lm": 0.48240691185340717,
+        "inertia": 7.897805395790808e-05,
+        "friction": 0.00012091247611575291,
+        "pole_pairs": 1
+      },
+      "measurement_covariance": [
+        [
+          9.789078699552977e-05,
+          0.00010989697840076784
+        ],
+        [
+          0.00010989697840076784,
+          0.0008744832055513104
+        ]
+      ]
+    },
+    {
+      "seed": 73200,
+      "method": "full_covariance_load_ff",
+      "scenario": "anisotropic_noise",
+      "duration_s": 2.5,
+      "parameter_span": 0.05,
+      "completed_steps": 25000,
+      "failure": null,
+      "tracking_mae_rad_s": 1.774914028260783,
+      "estimation_mae_rad_s": 0.387752860243971,
+      "peak_current_a": 1.0483703145818837,
+      "final_speed_rad_s": 150.1466780645929,
+      "final_estimated_speed_rad_s": 149.8748039186702,
+      "mean_nis": 3.1168476882531344,
+      "steady_tracking_mae_rad_s": 0.15867264290392996,
+      "minimum_speed_after_load_rad_s": 117.25515083896234,
+      "steady_torque_std_nm": 0.0005206332633204261,
+      "steady_current_std_a": 0.001593919343640831,
+      "gate_active_fraction": 0.0,
+      "load_start_s": 1.1911845702115087,
+      "load_level_nm": 0.29652219083117426,
+      "controller": {
+        "flux_reference": 0.35,
+        "current_bandwidth": 400.0,
+        "speed_bandwidth": 20.0,
+        "torque_limit": 1.1,
+        "current_limit": 2.8,
+        "preflux_s": 0.25,
+        "load_feedforward": true
+      },
+      "actual_parameters": {
+        "rs": 7.902174491784522,
+        "rr": 20.746753740927797,
+        "ls": 0.4848975835206992,
+        "lr": 0.48434230603642564,
+        "lm": 0.48240691185340717,
+        "inertia": 7.897805395790808e-05,
+        "friction": 0.00012091247611575291,
+        "pole_pairs": 1
+      },
+      "measurement_covariance": [
+        [
+          9.789078699552977e-05,
+          0.00010989697840076784
+        ],
+        [
+          0.00010989697840076784,
+          0.0008744832055513104
+        ]
+      ]
+    },
+    {
+      "seed": 73200,
+      "method": "fixed_load_q_001",
+      "scenario": "anisotropic_noise",
+      "duration_s": 2.5,
+      "parameter_span": 0.05,
+      "completed_steps": 25000,
+      "failure": null,
+      "tracking_mae_rad_s": 0.846311262683117,
+      "estimation_mae_rad_s": 0.2397617400931569,
+      "peak_current_a": 1.047980608644614,
+      "final_speed_rad_s": 150.1517740602547,
+      "final_estimated_speed_rad_s": 149.72507817634647,
+      "mean_nis": 2.0301186877881174,
+      "steady_tracking_mae_rad_s": 0.1836275685531251,
+      "minimum_speed_after_load_rad_s": 131.98511176464683,
+      "steady_torque_std_nm": 0.0032848832362024345,
+      "steady_current_std_a": 0.005858535427533883,
+      "gate_active_fraction": 0.0,
+      "load_start_s": 1.1911845702115087,
+      "load_level_nm": 0.29652219083117426,
+      "controller": {
+        "flux_reference": 0.35,
+        "current_bandwidth": 400.0,
+        "speed_bandwidth": 20.0,
+        "torque_limit": 1.1,
+        "current_limit": 2.8,
+        "preflux_s": 0.25,
+        "load_feedforward": true
+      },
+      "actual_parameters": {
+        "rs": 7.902174491784522,
+        "rr": 20.746753740927797,
+        "ls": 0.4848975835206992,
+        "lr": 0.48434230603642564,
+        "lm": 0.48240691185340717,
+        "inertia": 7.897805395790808e-05,
+        "friction": 0.00012091247611575291,
+        "pole_pairs": 1
+      },
+      "measurement_covariance": [
+        [
+          9.789078699552977e-05,
+          0.00010989697840076784
+        ],
+        [
+          0.00010989697840076784,
+          0.0008744832055513104
+        ]
+      ]
+    },
+    {
+      "seed": 73200,
+      "method": "fixed_load_q_01",
+      "scenario": "anisotropic_noise",
+      "duration_s": 2.5,
+      "parameter_span": 0.05,
+      "completed_steps": 25000,
+      "failure": null,
+      "tracking_mae_rad_s": 0.7207049944192847,
+      "estimation_mae_rad_s": 0.28916145382345304,
+      "peak_current_a": 1.1004517721542795,
+      "final_speed_rad_s": 150.09395776588644,
+      "final_estimated_speed_rad_s": 149.5139968276214,
+      "mean_nis": 1.9819711208618314,
+      "steady_tracking_mae_rad_s": 0.24820662685917103,
+      "minimum_speed_after_load_rad_s": 137.05518423684043,
+      "steady_torque_std_nm": 0.008486871429770051,
+      "steady_current_std_a": 0.015244524083798366,
+      "gate_active_fraction": 0.0,
+      "load_start_s": 1.1911845702115087,
+      "load_level_nm": 0.29652219083117426,
+      "controller": {
+        "flux_reference": 0.35,
+        "current_bandwidth": 400.0,
+        "speed_bandwidth": 20.0,
+        "torque_limit": 1.1,
+        "current_limit": 2.8,
+        "preflux_s": 0.25,
+        "load_feedforward": true
+      },
+      "actual_parameters": {
+        "rs": 7.902174491784522,
+        "rr": 20.746753740927797,
+        "ls": 0.4848975835206992,
+        "lr": 0.48434230603642564,
+        "lm": 0.48240691185340717,
+        "inertia": 7.897805395790808e-05,
+        "friction": 0.00012091247611575291,
+        "pole_pairs": 1
+      },
+      "measurement_covariance": [
+        [
+          9.789078699552977e-05,
+          0.00010989697840076784
+        ],
+        [
+          0.00010989697840076784,
+          0.0008744832055513104
+        ]
+      ]
+    },
+    {
+      "seed": 73200,
+      "method": "coherence_load_gate",
+      "scenario": "anisotropic_noise",
+      "duration_s": 2.5,
+      "parameter_span": 0.05,
+      "completed_steps": 25000,
+      "failure": null,
+      "tracking_mae_rad_s": 0.6905534255907264,
+      "estimation_mae_rad_s": 0.17103572892991145,
+      "peak_current_a": 1.3829018366356638,
+      "final_speed_rad_s": 150.14084881573763,
+      "final_estimated_speed_rad_s": 149.87846842741715,
+      "mean_nis": 2.0517164747019847,
+      "steady_tracking_mae_rad_s": 0.15452038287661854,
+      "minimum_speed_after_load_rad_s": 132.4799368942011,
+      "steady_torque_std_nm": 0.0005181230946133267,
+      "steady_current_std_a": 0.0015997630311422324,
+      "gate_active_fraction": 0.01152,
+      "load_start_s": 1.1911845702115087,
+      "load_level_nm": 0.29652219083117426,
+      "controller": {
+        "flux_reference": 0.35,
+        "current_bandwidth": 400.0,
+        "speed_bandwidth": 20.0,
+        "torque_limit": 1.1,
+        "current_limit": 2.8,
+        "preflux_s": 0.25,
+        "load_feedforward": true
+      },
+      "actual_parameters": {
+        "rs": 7.902174491784522,
+        "rr": 20.746753740927797,
+        "ls": 0.4848975835206992,
+        "lr": 0.48434230603642564,
+        "lm": 0.48240691185340717,
+        "inertia": 7.897805395790808e-05,
+        "friction": 0.00012091247611575291,
+        "pole_pairs": 1
+      },
+      "measurement_covariance": [
+        [
+          9.789078699552977e-05,
+          0.00010989697840076784
+        ],
+        [
+          0.00010989697840076784,
+          0.0008744832055513104
+        ]
+      ]
+    },
+    {
+      "seed": 73200,
+      "method": "energy_load_gate",
+      "scenario": "anisotropic_noise",
+      "duration_s": 2.5,
+      "parameter_span": 0.05,
+      "completed_steps": 25000,
+      "failure": null,
+      "tracking_mae_rad_s": 0.729301219606008,
+      "estimation_mae_rad_s": 0.1841607031640489,
+      "peak_current_a": 1.4412509934151216,
+      "final_speed_rad_s": 150.14126712689333,
+      "final_estimated_speed_rad_s": 149.87810666830347,
+      "mean_nis": 2.1028551794731323,
+      "steady_tracking_mae_rad_s": 0.1546628352849311,
+      "minimum_speed_after_load_rad_s": 130.28512019780493,
+      "steady_torque_std_nm": 0.0005181990374549426,
+      "steady_current_std_a": 0.0015987148386298379,
+      "gate_active_fraction": 0.00644,
+      "load_start_s": 1.1911845702115087,
+      "load_level_nm": 0.29652219083117426,
+      "controller": {
+        "flux_reference": 0.35,
+        "current_bandwidth": 400.0,
+        "speed_bandwidth": 20.0,
+        "torque_limit": 1.1,
+        "current_limit": 2.8,
+        "preflux_s": 0.25,
+        "load_feedforward": true
+      },
+      "actual_parameters": {
+        "rs": 7.902174491784522,
+        "rr": 20.746753740927797,
+        "ls": 0.4848975835206992,
+        "lr": 0.48434230603642564,
+        "lm": 0.48240691185340717,
+        "inertia": 7.897805395790808e-05,
+        "friction": 0.00012091247611575291,
+        "pole_pairs": 1
+      },
+      "measurement_covariance": [
+        [
+          9.789078699552977e-05,
+          0.00010989697840076784
+        ],
+        [
+          0.00010989697840076784,
+          0.0008744832055513104
+        ]
+      ]
+    },
+    {
+      "seed": 73201,
+      "method": "full_covariance_ekf",
+      "scenario": "anisotropic_noise",
+      "duration_s": 2.5,
+      "parameter_span": 0.05,
+      "completed_steps": 25000,
+      "failure": null,
+      "tracking_mae_rad_s": 7.192126963264882,
+      "estimation_mae_rad_s": 1.2833943109407107,
+      "peak_current_a": 1.029995616583383,
+      "final_speed_rad_s": 151.25589467775703,
+      "final_estimated_speed_rad_s": 150.20813008155034,
+      "mean_nis": 3.4373787861148495,
+      "steady_tracking_mae_rad_s": 1.1700388227371568,
+      "minimum_speed_after_load_rad_s": 75.33544173494947,
+      "steady_torque_std_nm": 0.0007471220614499138,
+      "steady_current_std_a": 0.0017652706735189771,
+      "gate_active_fraction": 0.0,
+      "load_start_s": 0.9689000276592051,
+      "load_level_nm": 0.32531948252692267,
+      "controller": {
+        "flux_reference": 0.35,
+        "current_bandwidth": 400.0,
+        "speed_bandwidth": 20.0,
+        "torque_limit": 1.1,
+        "current_limit": 2.8,
+        "preflux_s": 0.25,
+        "load_feedforward": false
+      },
+      "actual_parameters": {
+        "rs": 8.036115101862766,
+        "rr": 20.184054013000484,
+        "ls": 0.4848975835206992,
+        "lr": 0.48434230603642564,
+        "lm": 0.48240691185340717,
+        "inertia": 7.413565115978607e-05,
+        "friction": 0.00012234942382924376,
+        "pole_pairs": 1
+      },
+      "measurement_covariance": [
+        [
+          9.789078699552977e-05,
+          0.00010989697840076784
+        ],
+        [
+          0.00010989697840076784,
+          0.0008744832055513104
+        ]
+      ]
+    },
+    {
+      "seed": 73201,
+      "method": "full_covariance_load_ff",
+      "scenario": "anisotropic_noise",
+      "duration_s": 2.5,
+      "parameter_span": 0.05,
+      "completed_steps": 25000,
+      "failure": null,
+      "tracking_mae_rad_s": 2.6906245089569967,
+      "estimation_mae_rad_s": 1.2465069891877651,
+      "peak_current_a": 1.098979118651748,
+      "final_speed_rad_s": 151.24270281086348,
+      "final_estimated_speed_rad_s": 149.91552502136454,
+      "mean_nis": 3.4309902020099714,
+      "steady_tracking_mae_rad_s": 1.1694334994019067,
+      "minimum_speed_after_load_rad_s": 115.74558596487007,
+      "steady_torque_std_nm": 0.0005247617322397073,
+      "steady_current_std_a": 0.0017478018414142436,
+      "gate_active_fraction": 0.0,
+      "load_start_s": 0.9689000276592051,
+      "load_level_nm": 0.32531948252692267,
+      "controller": {
+        "flux_reference": 0.35,
+        "current_bandwidth": 400.0,
+        "speed_bandwidth": 20.0,
+        "torque_limit": 1.1,
+        "current_limit": 2.8,
+        "preflux_s": 0.25,
+        "load_feedforward": true
+      },
+      "actual_parameters": {
+        "rs": 8.036115101862766,
+        "rr": 20.184054013000484,
+        "ls": 0.4848975835206992,
+        "lr": 0.48434230603642564,
+        "lm": 0.48240691185340717,
+        "inertia": 7.413565115978607e-05,
+        "friction": 0.00012234942382924376,
+        "pole_pairs": 1
+      },
+      "measurement_covariance": [
+        [
+          9.789078699552977e-05,
+          0.00010989697840076784
+        ],
+        [
+          0.00010989697840076784,
+          0.0008744832055513104
+        ]
+      ]
+    },
+    {
+      "seed": 73201,
+      "method": "fixed_load_q_001",
+      "scenario": "anisotropic_noise",
+      "duration_s": 2.5,
+      "parameter_span": 0.05,
+      "completed_steps": 25000,
+      "failure": null,
+      "tracking_mae_rad_s": 1.5858390736644596,
+      "estimation_mae_rad_s": 1.0094520835011853,
+      "peak_current_a": 1.1194108309636888,
+      "final_speed_rad_s": 151.4363909330669,
+      "final_estimated_speed_rad_s": 150.0305685753601,
+      "mean_nis": 2.0674009642742965,
+      "steady_tracking_mae_rad_s": 1.100145938592545,
+      "minimum_speed_after_load_rad_s": 134.098379484652,
+      "steady_torque_std_nm": 0.0035175653408432064,
+      "steady_current_std_a": 0.006478380009053073,
+      "gate_active_fraction": 0.0,
+      "load_start_s": 0.9689000276592051,
+      "load_level_nm": 0.32531948252692267,
+      "controller": {
+        "flux_reference": 0.35,
+        "current_bandwidth": 400.0,
+        "speed_bandwidth": 20.0,
+        "torque_limit": 1.1,
+        "current_limit": 2.8,
+        "preflux_s": 0.25,
+        "load_feedforward": true
+      },
+      "actual_parameters": {
+        "rs": 8.036115101862766,
+        "rr": 20.184054013000484,
+        "ls": 0.4848975835206992,
+        "lr": 0.48434230603642564,
+        "lm": 0.48240691185340717,
+        "inertia": 7.413565115978607e-05,
+        "friction": 0.00012234942382924376,
+        "pole_pairs": 1
+      },
+      "measurement_covariance": [
+        [
+          9.789078699552977e-05,
+          0.00010989697840076784
+        ],
+        [
+          0.00010989697840076784,
+          0.0008744832055513104
+        ]
+      ]
+    },
+    {
+      "seed": 73201,
+      "method": "fixed_load_q_01",
+      "scenario": "anisotropic_noise",
+      "duration_s": 2.5,
+      "parameter_span": 0.05,
+      "completed_steps": 25000,
+      "failure": null,
+      "tracking_mae_rad_s": 1.4154925020185267,
+      "estimation_mae_rad_s": 0.993776154557073,
+      "peak_current_a": 1.2634618267146727,
+      "final_speed_rad_s": 151.75957283452627,
+      "final_estimated_speed_rad_s": 150.43372200031075,
+      "mean_nis": 2.002450018269159,
+      "steady_tracking_mae_rad_s": 1.0816720805021087,
+      "minimum_speed_after_load_rad_s": 138.00047762106493,
+      "steady_torque_std_nm": 0.009418057078140162,
+      "steady_current_std_a": 0.01731534972798801,
+      "gate_active_fraction": 0.0,
+      "load_start_s": 0.9689000276592051,
+      "load_level_nm": 0.32531948252692267,
+      "controller": {
+        "flux_reference": 0.35,
+        "current_bandwidth": 400.0,
+        "speed_bandwidth": 20.0,
+        "torque_limit": 1.1,
+        "current_limit": 2.8,
+        "preflux_s": 0.25,
+        "load_feedforward": true
+      },
+      "actual_parameters": {
+        "rs": 8.036115101862766,
+        "rr": 20.184054013000484,
+        "ls": 0.4848975835206992,
+        "lr": 0.48434230603642564,
+        "lm": 0.48240691185340717,
+        "inertia": 7.413565115978607e-05,
+        "friction": 0.00012234942382924376,
+        "pole_pairs": 1
+      },
+      "measurement_covariance": [
+        [
+          9.789078699552977e-05,
+          0.00010989697840076784
+        ],
+        [
+          0.00010989697840076784,
+          0.0008744832055513104
+        ]
+      ]
+    },
+    {
+      "seed": 73201,
+      "method": "coherence_load_gate",
+      "scenario": "anisotropic_noise",
+      "duration_s": 2.5,
+      "parameter_span": 0.05,
+      "completed_steps": 25000,
+      "failure": null,
+      "tracking_mae_rad_s": 1.555657996273284,
+      "estimation_mae_rad_s": 1.0781271435923503,
+      "peak_current_a": 1.4774484403433785,
+      "final_speed_rad_s": 151.24078167478905,
+      "final_estimated_speed_rad_s": 149.93407766631182,
+      "mean_nis": 2.1073761568671676,
+      "steady_tracking_mae_rad_s": 1.1715813054558166,
+      "minimum_speed_after_load_rad_s": 133.8304014550875,
+      "steady_torque_std_nm": 0.0005270206425006034,
+      "steady_current_std_a": 0.001772714052941616,
+      "gate_active_fraction": 0.01024,
+      "load_start_s": 0.9689000276592051,
+      "load_level_nm": 0.32531948252692267,
+      "controller": {
+        "flux_reference": 0.35,
+        "current_bandwidth": 400.0,
+        "speed_bandwidth": 20.0,
+        "torque_limit": 1.1,
+        "current_limit": 2.8,
+        "preflux_s": 0.25,
+        "load_feedforward": true
+      },
+      "actual_parameters": {
+        "rs": 8.036115101862766,
+        "rr": 20.184054013000484,
+        "ls": 0.4848975835206992,
+        "lr": 0.48434230603642564,
+        "lm": 0.48240691185340717,
+        "inertia": 7.413565115978607e-05,
+        "friction": 0.00012234942382924376,
+        "pole_pairs": 1
+      },
+      "measurement_covariance": [
+        [
+          9.789078699552977e-05,
+          0.00010989697840076784
+        ],
+        [
+          0.00010989697840076784,
+          0.0008744832055513104
+        ]
+      ]
+    },
+    {
+      "seed": 73201,
+      "method": "energy_load_gate",
+      "scenario": "anisotropic_noise",
+      "duration_s": 2.5,
+      "parameter_span": 0.05,
+      "completed_steps": 25000,
+      "failure": null,
+      "tracking_mae_rad_s": 1.5751324740935126,
+      "estimation_mae_rad_s": 1.0845650539542262,
+      "peak_current_a": 1.508984547317984,
+      "final_speed_rad_s": 151.24087195105844,
+      "final_estimated_speed_rad_s": 149.9335365505783,
+      "mean_nis": 2.1579461198352963,
+      "steady_tracking_mae_rad_s": 1.1715218690525375,
+      "minimum_speed_after_load_rad_s": 132.09996511890498,
+      "steady_torque_std_nm": 0.0005269081739774911,
+      "steady_current_std_a": 0.0017718129731012422,
+      "gate_active_fraction": 0.00632,
+      "load_start_s": 0.9689000276592051,
+      "load_level_nm": 0.32531948252692267,
+      "controller": {
+        "flux_reference": 0.35,
+        "current_bandwidth": 400.0,
+        "speed_bandwidth": 20.0,
+        "torque_limit": 1.1,
+        "current_limit": 2.8,
+        "preflux_s": 0.25,
+        "load_feedforward": true
+      },
+      "actual_parameters": {
+        "rs": 8.036115101862766,
+        "rr": 20.184054013000484,
+        "ls": 0.4848975835206992,
+        "lr": 0.48434230603642564,
+        "lm": 0.48240691185340717,
+        "inertia": 7.413565115978607e-05,
+        "friction": 0.00012234942382924376,
+        "pole_pairs": 1
+      },
+      "measurement_covariance": [
+        [
+          9.789078699552977e-05,
+          0.00010989697840076784
+        ],
+        [
+          0.00010989697840076784,
+          0.0008744832055513104
+        ]
+      ]
+    },
+    {
+      "seed": 73200,
+      "method": "full_covariance_ekf",
+      "scenario": "resistance_error",
+      "duration_s": 2.5,
+      "parameter_span": 0.05,
+      "completed_steps": 25000,
+      "failure": null,
+      "tracking_mae_rad_s": 7.250919319696271,
+      "estimation_mae_rad_s": 1.1462006032804308,
+      "peak_current_a": 0.987899229299475,
+      "final_speed_rad_s": 149.2846904882947,
+      "final_estimated_speed_rad_s": 149.86470211447036,
+      "mean_nis": 6.533677432388208,
+      "steady_tracking_mae_rad_s": 0.758218016155095,
+      "minimum_speed_after_load_rad_s": 78.75732236936281,
+      "steady_torque_std_nm": 0.0006298357850870027,
+      "steady_current_std_a": 0.0015978553259408564,
+      "gate_active_fraction": 0.0,
+      "load_start_s": 1.1911845702115087,
+      "load_level_nm": 0.29652219083117426,
+      "controller": {
+        "flux_reference": 0.35,
+        "current_bandwidth": 400.0,
+        "speed_bandwidth": 20.0,
+        "torque_limit": 1.1,
+        "current_limit": 2.8,
+        "preflux_s": 0.25,
+        "load_feedforward": false
+      },
+      "actual_parameters": {
+        "rs": 10.27282683931988,
+        "rr": 20.746753740927797,
+        "ls": 0.4848975835206992,
+        "lr": 0.48434230603642564,
+        "lm": 0.48240691185340717,
+        "inertia": 7.897805395790808e-05,
+        "friction": 0.00012091247611575291,
+        "pole_pairs": 1
+      },
+      "measurement_covariance": [
+        [
+          9.695663569267623e-05,
+          -2.2963360022406402e-06
+        ],
+        [
+          -2.2963360022406402e-06,
+          0.00010036446752812216
+        ]
+      ]
+    },
+    {
+      "seed": 73200,
+      "method": "full_covariance_load_ff",
+      "scenario": "resistance_error",
+      "duration_s": 2.5,
+      "parameter_span": 0.05,
+      "completed_steps": 25000,
+      "failure": null,
+      "tracking_mae_rad_s": 2.289204634777374,
+      "estimation_mae_rad_s": 1.0981149674447606,
+      "peak_current_a": 1.0276411918367847,
+      "final_speed_rad_s": 149.23340935109192,
+      "final_estimated_speed_rad_s": 149.99877517168846,
+      "mean_nis": 6.154040664263662,
+      "steady_tracking_mae_rad_s": 0.749257091184552,
+      "minimum_speed_after_load_rad_s": 116.69903367299203,
+      "steady_torque_std_nm": 0.000359468964120497,
+      "steady_current_std_a": 0.0016096234458683946,
+      "gate_active_fraction": 0.0,
+      "load_start_s": 1.1911845702115087,
+      "load_level_nm": 0.29652219083117426,
+      "controller": {
+        "flux_reference": 0.35,
+        "current_bandwidth": 400.0,
+        "speed_bandwidth": 20.0,
+        "torque_limit": 1.1,
+        "current_limit": 2.8,
+        "preflux_s": 0.25,
+        "load_feedforward": true
+      },
+      "actual_parameters": {
+        "rs": 10.27282683931988,
+        "rr": 20.746753740927797,
+        "ls": 0.4848975835206992,
+        "lr": 0.48434230603642564,
+        "lm": 0.48240691185340717,
+        "inertia": 7.897805395790808e-05,
+        "friction": 0.00012091247611575291,
+        "pole_pairs": 1
+      },
+      "measurement_covariance": [
+        [
+          9.695663569267623e-05,
+          -2.2963360022406402e-06
+        ],
+        [
+          -2.2963360022406402e-06,
+          0.00010036446752812216
+        ]
+      ]
+    },
+    {
+      "seed": 73200,
+      "method": "fixed_load_q_001",
+      "scenario": "resistance_error",
+      "duration_s": 2.5,
+      "parameter_span": 0.05,
+      "completed_steps": 25000,
+      "failure": null,
+      "tracking_mae_rad_s": 2.0508643778522107,
+      "estimation_mae_rad_s": 1.542658920539605,
+      "peak_current_a": 0.9827016399801467,
+      "final_speed_rad_s": 148.1139634758986,
+      "final_estimated_speed_rad_s": 150.08820501562445,
+      "mean_nis": 4.97878211833054,
+      "steady_tracking_mae_rad_s": 1.589939836113105,
+      "minimum_speed_after_load_rad_s": 135.16696813283247,
+      "steady_torque_std_nm": 0.0023458796241432674,
+      "steady_current_std_a": 0.004395809530345827,
+      "gate_active_fraction": 0.0,
+      "load_start_s": 1.1911845702115087,
+      "load_level_nm": 0.29652219083117426,
+      "controller": {
+        "flux_reference": 0.35,
+        "current_bandwidth": 400.0,
+        "speed_bandwidth": 20.0,
+        "torque_limit": 1.1,
+        "current_limit": 2.8,
+        "preflux_s": 0.25,
+        "load_feedforward": true
+      },
+      "actual_parameters": {
+        "rs": 10.27282683931988,
+        "rr": 20.746753740927797,
+        "ls": 0.4848975835206992,
+        "lr": 0.48434230603642564,
+        "lm": 0.48240691185340717,
+        "inertia": 7.897805395790808e-05,
+        "friction": 0.00012091247611575291,
+        "pole_pairs": 1
+      },
+      "measurement_covariance": [
+        [
+          9.695663569267623e-05,
+          -2.2963360022406402e-06
+        ],
+        [
+          -2.2963360022406402e-06,
+          0.00010036446752812216
+        ]
+      ]
+    },
+    {
+      "seed": 73200,
+      "method": "fixed_load_q_01",
+      "scenario": "resistance_error",
+      "duration_s": 2.5,
+      "parameter_span": 0.05,
+      "completed_steps": 25000,
+      "failure": null,
+      "tracking_mae_rad_s": 2.2020010782783053,
+      "estimation_mae_rad_s": 1.642920244506816,
+      "peak_current_a": 0.9948370523556905,
+      "final_speed_rad_s": 147.9599203965149,
+      "final_estimated_speed_rad_s": 150.19282403099456,
+      "mean_nis": 4.9373598014420885,
+      "steady_tracking_mae_rad_s": 1.7332756832478762,
+      "minimum_speed_after_load_rad_s": 139.2934792454824,
+      "steady_torque_std_nm": 0.004663124811888359,
+      "steady_current_std_a": 0.007996265089370557,
+      "gate_active_fraction": 0.0,
+      "load_start_s": 1.1911845702115087,
+      "load_level_nm": 0.29652219083117426,
+      "controller": {
+        "flux_reference": 0.35,
+        "current_bandwidth": 400.0,
+        "speed_bandwidth": 20.0,
+        "torque_limit": 1.1,
+        "current_limit": 2.8,
+        "preflux_s": 0.25,
+        "load_feedforward": true
+      },
+      "actual_parameters": {
+        "rs": 10.27282683931988,
+        "rr": 20.746753740927797,
+        "ls": 0.4848975835206992,
+        "lr": 0.48434230603642564,
+        "lm": 0.48240691185340717,
+        "inertia": 7.897805395790808e-05,
+        "friction": 0.00012091247611575291,
+        "pole_pairs": 1
+      },
+      "measurement_covariance": [
+        [
+          9.695663569267623e-05,
+          -2.2963360022406402e-06
+        ],
+        [
+          -2.2963360022406402e-06,
+          0.00010036446752812216
+        ]
+      ]
+    },
+    {
+      "seed": 73200,
+      "method": "coherence_load_gate",
+      "scenario": "resistance_error",
+      "duration_s": 2.5,
+      "parameter_span": 0.05,
+      "completed_steps": 25000,
+      "failure": null,
+      "tracking_mae_rad_s": 2.2277953164778643,
+      "estimation_mae_rad_s": 1.669042816021477,
+      "peak_current_a": 1.1068862906890862,
+      "final_speed_rad_s": 147.92725051462764,
+      "final_estimated_speed_rad_s": 150.17697271203122,
+      "mean_nis": 5.013037765562515,
+      "steady_tracking_mae_rad_s": 1.7345005895540104,
+      "minimum_speed_after_load_rad_s": 135.89908821416796,
+      "steady_torque_std_nm": 0.004698316074781508,
+      "steady_current_std_a": 0.008092275128871767,
+      "gate_active_fraction": 0.52296,
+      "load_start_s": 1.1911845702115087,
+      "load_level_nm": 0.29652219083117426,
+      "controller": {
+        "flux_reference": 0.35,
+        "current_bandwidth": 400.0,
+        "speed_bandwidth": 20.0,
+        "torque_limit": 1.1,
+        "current_limit": 2.8,
+        "preflux_s": 0.25,
+        "load_feedforward": true
+      },
+      "actual_parameters": {
+        "rs": 10.27282683931988,
+        "rr": 20.746753740927797,
+        "ls": 0.4848975835206992,
+        "lr": 0.48434230603642564,
+        "lm": 0.48240691185340717,
+        "inertia": 7.897805395790808e-05,
+        "friction": 0.00012091247611575291,
+        "pole_pairs": 1
+      },
+      "measurement_covariance": [
+        [
+          9.695663569267623e-05,
+          -2.2963360022406402e-06
+        ],
+        [
+          -2.2963360022406402e-06,
+          0.00010036446752812216
+        ]
+      ]
+    },
+    {
+      "seed": 73200,
+      "method": "energy_load_gate",
+      "scenario": "resistance_error",
+      "duration_s": 2.5,
+      "parameter_span": 0.05,
+      "completed_steps": 25000,
+      "failure": null,
+      "tracking_mae_rad_s": 1.3922389608840764,
+      "estimation_mae_rad_s": 0.9220078387834647,
+      "peak_current_a": 1.139814837519541,
+      "final_speed_rad_s": 149.25063793276846,
+      "final_estimated_speed_rad_s": 149.9901529974801,
+      "mean_nis": 5.032760923213409,
+      "steady_tracking_mae_rad_s": 0.7536023446445836,
+      "minimum_speed_after_load_rad_s": 134.24196793333385,
+      "steady_torque_std_nm": 0.00036339800909332334,
+      "steady_current_std_a": 0.0016221349690844768,
+      "gate_active_fraction": 0.0122,
+      "load_start_s": 1.1911845702115087,
+      "load_level_nm": 0.29652219083117426,
+      "controller": {
+        "flux_reference": 0.35,
+        "current_bandwidth": 400.0,
+        "speed_bandwidth": 20.0,
+        "torque_limit": 1.1,
+        "current_limit": 2.8,
+        "preflux_s": 0.25,
+        "load_feedforward": true
+      },
+      "actual_parameters": {
+        "rs": 10.27282683931988,
+        "rr": 20.746753740927797,
+        "ls": 0.4848975835206992,
+        "lr": 0.48434230603642564,
+        "lm": 0.48240691185340717,
+        "inertia": 7.897805395790808e-05,
+        "friction": 0.00012091247611575291,
+        "pole_pairs": 1
+      },
+      "measurement_covariance": [
+        [
+          9.695663569267623e-05,
+          -2.2963360022406402e-06
+        ],
+        [
+          -2.2963360022406402e-06,
+          0.00010036446752812216
+        ]
+      ]
+    },
+    {
+      "seed": 73201,
+      "method": "full_covariance_ekf",
+      "scenario": "resistance_error",
+      "duration_s": 2.5,
+      "parameter_span": 0.05,
+      "completed_steps": 25000,
+      "failure": null,
+      "tracking_mae_rad_s": 7.067151059397674,
+      "estimation_mae_rad_s": 0.49957194830615653,
+      "peak_current_a": 1.0315908821612714,
+      "final_speed_rad_s": 150.06882970323406,
+      "final_estimated_speed_rad_s": 150.1627073061547,
+      "mean_nis": 8.7610157705145,
+      "steady_tracking_mae_rad_s": 0.05806903640473601,
+      "minimum_speed_after_load_rad_s": 72.01348267032142,
+      "steady_torque_std_nm": 0.0006121316417610673,
+      "steady_current_std_a": 0.0016019037333691948,
+      "gate_active_fraction": 0.0,
+      "load_start_s": 0.9689000276592051,
+      "load_level_nm": 0.32531948252692267,
+      "controller": {
+        "flux_reference": 0.35,
+        "current_bandwidth": 400.0,
+        "speed_bandwidth": 20.0,
+        "torque_limit": 1.1,
+        "current_limit": 2.8,
+        "preflux_s": 0.25,
+        "load_feedforward": false
+      },
+      "actual_parameters": {
+        "rs": 10.446949632421596,
+        "rr": 20.184054013000484,
+        "ls": 0.4848975835206992,
+        "lr": 0.48434230603642564,
+        "lm": 0.48240691185340717,
+        "inertia": 7.413565115978607e-05,
+        "friction": 0.00012234942382924376,
+        "pole_pairs": 1
+      },
+      "measurement_covariance": [
+        [
+          9.695663569267623e-05,
+          -2.2963360022406402e-06
+        ],
+        [
+          -2.2963360022406402e-06,
+          0.00010036446752812216
+        ]
+      ]
+    },
+    {
+      "seed": 73201,
+      "method": "full_covariance_load_ff",
+      "scenario": "resistance_error",
+      "duration_s": 2.5,
+      "parameter_span": 0.05,
+      "completed_steps": 25000,
+      "failure": null,
+      "tracking_mae_rad_s": 1.9492964976737006,
+      "estimation_mae_rad_s": 0.45688798490097327,
+      "peak_current_a": 1.0759676978777324,
+      "final_speed_rad_s": 150.04791785704643,
+      "final_estimated_speed_rad_s": 150.1068496119315,
+      "mean_nis": 8.156576425483806,
+      "steady_tracking_mae_rad_s": 0.054085510717923,
+      "minimum_speed_after_load_rad_s": 114.13607685079175,
+      "steady_torque_std_nm": 0.00034384271666449686,
+      "steady_current_std_a": 0.0016287290921326908,
+      "gate_active_fraction": 0.0,
+      "load_start_s": 0.9689000276592051,
+      "load_level_nm": 0.32531948252692267,
+      "controller": {
+        "flux_reference": 0.35,
+        "current_bandwidth": 400.0,
+        "speed_bandwidth": 20.0,
+        "torque_limit": 1.1,
+        "current_limit": 2.8,
+        "preflux_s": 0.25,
+        "load_feedforward": true
+      },
+      "actual_parameters": {
+        "rs": 10.446949632421596,
+        "rr": 20.184054013000484,
+        "ls": 0.4848975835206992,
+        "lr": 0.48434230603642564,
+        "lm": 0.48240691185340717,
+        "inertia": 7.413565115978607e-05,
+        "friction": 0.00012234942382924376,
+        "pole_pairs": 1
+      },
+      "measurement_covariance": [
+        [
+          9.695663569267623e-05,
+          -2.2963360022406402e-06
+        ],
+        [
+          -2.2963360022406402e-06,
+          0.00010036446752812216
+        ]
+      ]
+    },
+    {
+      "seed": 73201,
+      "method": "fixed_load_q_001",
+      "scenario": "resistance_error",
+      "duration_s": 2.5,
+      "parameter_span": 0.05,
+      "completed_steps": 25000,
+      "failure": null,
+      "tracking_mae_rad_s": 1.527620841956695,
+      "estimation_mae_rad_s": 1.046145530736629,
+      "peak_current_a": 1.0180586122384894,
+      "final_speed_rad_s": 149.26708750348493,
+      "final_estimated_speed_rad_s": 150.02333173088243,
+      "mean_nis": 6.732103174637017,
+      "steady_tracking_mae_rad_s": 0.9602499845204145,
+      "minimum_speed_after_load_rad_s": 134.74349836745347,
+      "steady_torque_std_nm": 0.0023870519661614016,
+      "steady_current_std_a": 0.004517890110213095,
+      "gate_active_fraction": 0.0,
+      "load_start_s": 0.9689000276592051,
+      "load_level_nm": 0.32531948252692267,
+      "controller": {
+        "flux_reference": 0.35,
+        "current_bandwidth": 400.0,
+        "speed_bandwidth": 20.0,
+        "torque_limit": 1.1,
+        "current_limit": 2.8,
+        "preflux_s": 0.25,
+        "load_feedforward": true
+      },
+      "actual_parameters": {
+        "rs": 10.446949632421596,
+        "rr": 20.184054013000484,
+        "ls": 0.4848975835206992,
+        "lr": 0.48434230603642564,
+        "lm": 0.48240691185340717,
+        "inertia": 7.413565115978607e-05,
+        "friction": 0.00012234942382924376,
+        "pole_pairs": 1
+      },
+      "measurement_covariance": [
+        [
+          9.695663569267623e-05,
+          -2.2963360022406402e-06
+        ],
+        [
+          -2.2963360022406402e-06,
+          0.00010036446752812216
+        ]
+      ]
+    },
+    {
+      "seed": 73201,
+      "method": "fixed_load_q_01",
+      "scenario": "resistance_error",
+      "duration_s": 2.5,
+      "parameter_span": 0.05,
+      "completed_steps": 25000,
+      "failure": null,
+      "tracking_mae_rad_s": 1.7364051631262396,
+      "estimation_mae_rad_s": 1.1939235719164794,
+      "peak_current_a": 1.068196177147033,
+      "final_speed_rad_s": 149.13471278062056,
+      "final_estimated_speed_rad_s": 149.95374731586497,
+      "mean_nis": 6.682245473908001,
+      "steady_tracking_mae_rad_s": 1.1412339062198087,
+      "minimum_speed_after_load_rad_s": 139.24196853067104,
+      "steady_torque_std_nm": 0.005206156280311478,
+      "steady_current_std_a": 0.009467417241157064,
+      "gate_active_fraction": 0.0,
+      "load_start_s": 0.9689000276592051,
+      "load_level_nm": 0.32531948252692267,
+      "controller": {
+        "flux_reference": 0.35,
+        "current_bandwidth": 400.0,
+        "speed_bandwidth": 20.0,
+        "torque_limit": 1.1,
+        "current_limit": 2.8,
+        "preflux_s": 0.25,
+        "load_feedforward": true
+      },
+      "actual_parameters": {
+        "rs": 10.446949632421596,
+        "rr": 20.184054013000484,
+        "ls": 0.4848975835206992,
+        "lr": 0.48434230603642564,
+        "lm": 0.48240691185340717,
+        "inertia": 7.413565115978607e-05,
+        "friction": 0.00012234942382924376,
+        "pole_pairs": 1
+      },
+      "measurement_covariance": [
+        [
+          9.695663569267623e-05,
+          -2.2963360022406402e-06
+        ],
+        [
+          -2.2963360022406402e-06,
+          0.00010036446752812216
+        ]
+      ]
+    },
+    {
+      "seed": 73201,
+      "method": "coherence_load_gate",
+      "scenario": "resistance_error",
+      "duration_s": 2.5,
+      "parameter_span": 0.05,
+      "completed_steps": 25000,
+      "failure": null,
+      "tracking_mae_rad_s": 1.7552435135370394,
+      "estimation_mae_rad_s": 1.211098744762486,
+      "peak_current_a": 1.2063841308481176,
+      "final_speed_rad_s": 149.15311637865247,
+      "final_estimated_speed_rad_s": 149.98563252432737,
+      "mean_nis": 6.77786020090382,
+      "steady_tracking_mae_rad_s": 1.1393280373417034,
+      "minimum_speed_after_load_rad_s": 135.37427617598797,
+      "steady_torque_std_nm": 0.005182703115533573,
+      "steady_current_std_a": 0.009438010413758437,
+      "gate_active_fraction": 0.61196,
+      "load_start_s": 0.9689000276592051,
+      "load_level_nm": 0.32531948252692267,
+      "controller": {
+        "flux_reference": 0.35,
+        "current_bandwidth": 400.0,
+        "speed_bandwidth": 20.0,
+        "torque_limit": 1.1,
+        "current_limit": 2.8,
+        "preflux_s": 0.25,
+        "load_feedforward": true
+      },
+      "actual_parameters": {
+        "rs": 10.446949632421596,
+        "rr": 20.184054013000484,
+        "ls": 0.4848975835206992,
+        "lr": 0.48434230603642564,
+        "lm": 0.48240691185340717,
+        "inertia": 7.413565115978607e-05,
+        "friction": 0.00012234942382924376,
+        "pole_pairs": 1
+      },
+      "measurement_covariance": [
+        [
+          9.695663569267623e-05,
+          -2.2963360022406402e-06
+        ],
+        [
+          -2.2963360022406402e-06,
+          0.00010036446752812216
+        ]
+      ]
+    },
+    {
+      "seed": 73201,
+      "method": "energy_load_gate",
+      "scenario": "resistance_error",
+      "duration_s": 2.5,
+      "parameter_span": 0.05,
+      "completed_steps": 25000,
+      "failure": null,
+      "tracking_mae_rad_s": 0.9992276802990401,
+      "estimation_mae_rad_s": 0.2948108651610374,
+      "peak_current_a": 1.2347437260981418,
+      "final_speed_rad_s": 150.03903578290502,
+      "final_estimated_speed_rad_s": 150.10583012251382,
+      "mean_nis": 6.753225404515563,
+      "steady_tracking_mae_rad_s": 0.054508964809779584,
+      "minimum_speed_after_load_rad_s": 134.01256146120085,
+      "steady_torque_std_nm": 0.0003444750933530622,
+      "steady_current_std_a": 0.001615776737266265,
+      "gate_active_fraction": 0.02172,
+      "load_start_s": 0.9689000276592051,
+      "load_level_nm": 0.32531948252692267,
+      "controller": {
+        "flux_reference": 0.35,
+        "current_bandwidth": 400.0,
+        "speed_bandwidth": 20.0,
+        "torque_limit": 1.1,
+        "current_limit": 2.8,
+        "preflux_s": 0.25,
+        "load_feedforward": true
+      },
+      "actual_parameters": {
+        "rs": 10.446949632421596,
+        "rr": 20.184054013000484,
+        "ls": 0.4848975835206992,
+        "lr": 0.48434230603642564,
+        "lm": 0.48240691185340717,
+        "inertia": 7.413565115978607e-05,
+        "friction": 0.00012234942382924376,
+        "pole_pairs": 1
+      },
+      "measurement_covariance": [
+        [
+          9.695663569267623e-05,
+          -2.2963360022406402e-06
+        ],
+        [
+          -2.2963360022406402e-06,
+          0.00010036446752812216
+        ]
+      ]
+    },
+    {
+      "seed": 73200,
+      "method": "full_covariance_ekf",
+      "scenario": "low_speed",
+      "duration_s": 2.5,
+      "parameter_span": 0.05,
+      "completed_steps": 25000,
+      "failure": null,
+      "tracking_mae_rad_s": 6.122750947219697,
+      "estimation_mae_rad_s": 0.45686349806881316,
+      "peak_current_a": 0.9697683005372436,
+      "final_speed_rad_s": 30.171833798682716,
+      "final_estimated_speed_rad_s": 30.096617763742316,
+      "mean_nis": 3.1750819245004416,
+      "steady_tracking_mae_rad_s": 0.09438428846638909,
+      "minimum_speed_after_load_rad_s": -38.157435787391535,
+      "steady_torque_std_nm": 0.0006007132738598234,
+      "steady_current_std_a": 0.0015149921308477848,
+      "gate_active_fraction": 0.0,
+      "load_start_s": 1.1911845702115087,
+      "load_level_nm": 0.29652219083117426,
+      "controller": {
+        "flux_reference": 0.35,
+        "current_bandwidth": 400.0,
+        "speed_bandwidth": 20.0,
+        "torque_limit": 1.1,
+        "current_limit": 2.8,
+        "preflux_s": 0.25,
+        "load_feedforward": false
+      },
+      "actual_parameters": {
+        "rs": 7.902174491784522,
+        "rr": 20.746753740927797,
+        "ls": 0.4848975835206992,
+        "lr": 0.48434230603642564,
+        "lm": 0.48240691185340717,
+        "inertia": 7.897805395790808e-05,
+        "friction": 0.00012091247611575291,
+        "pole_pairs": 1
+      },
+      "measurement_covariance": [
+        [
+          9.695663569267623e-05,
+          -2.2963360022406402e-06
+        ],
+        [
+          -2.2963360022406402e-06,
+          0.00010036446752812216
+        ]
+      ]
+    },
+    {
+      "seed": 73200,
+      "method": "full_covariance_load_ff",
+      "scenario": "low_speed",
+      "duration_s": 2.5,
+      "parameter_span": 0.05,
+      "completed_steps": 25000,
+      "failure": null,
+      "tracking_mae_rad_s": 1.5189888116465162,
+      "estimation_mae_rad_s": 0.33107268563630554,
+      "peak_current_a": 0.9869937450490701,
+      "final_speed_rad_s": 29.99979959770693,
+      "final_estimated_speed_rad_s": 29.831439653011014,
+      "mean_nis": 3.199033563387427,
+      "steady_tracking_mae_rad_s": 0.11378517423575683,
+      "minimum_speed_after_load_rad_s": -0.12691594943382856,
+      "steady_torque_std_nm": 0.000400636972445733,
+      "steady_current_std_a": 0.0015298284004269143,
+      "gate_active_fraction": 0.0,
+      "load_start_s": 1.1911845702115087,
+      "load_level_nm": 0.29652219083117426,
+      "controller": {
+        "flux_reference": 0.35,
+        "current_bandwidth": 400.0,
+        "speed_bandwidth": 20.0,
+        "torque_limit": 1.1,
+        "current_limit": 2.8,
+        "preflux_s": 0.25,
+        "load_feedforward": true
+      },
+      "actual_parameters": {
+        "rs": 7.902174491784522,
+        "rr": 20.746753740927797,
+        "ls": 0.4848975835206992,
+        "lr": 0.48434230603642564,
+        "lm": 0.48240691185340717,
+        "inertia": 7.897805395790808e-05,
+        "friction": 0.00012091247611575291,
+        "pole_pairs": 1
+      },
+      "measurement_covariance": [
+        [
+          9.695663569267623e-05,
+          -2.2963360022406402e-06
+        ],
+        [
+          -2.2963360022406402e-06,
+          0.00010036446752812216
+        ]
+      ]
+    },
+    {
+      "seed": 73200,
+      "method": "fixed_load_q_001",
+      "scenario": "low_speed",
+      "duration_s": 2.5,
+      "parameter_span": 0.05,
+      "completed_steps": 25000,
+      "failure": null,
+      "tracking_mae_rad_s": 0.491258026941138,
+      "estimation_mae_rad_s": 0.17528852555239502,
+      "peak_current_a": 1.0082364242330049,
+      "final_speed_rad_s": 30.15126218814238,
+      "final_estimated_speed_rad_s": 29.97246067155793,
+      "mean_nis": 2.0245399828696127,
+      "steady_tracking_mae_rad_s": 0.11135219711092904,
+      "minimum_speed_after_load_rad_s": 16.012702651136742,
+      "steady_torque_std_nm": 0.002998229052186119,
+      "steady_current_std_a": 0.004574673200253503,
+      "gate_active_fraction": 0.0,
+      "load_start_s": 1.1911845702115087,
+      "load_level_nm": 0.29652219083117426,
+      "controller": {
+        "flux_reference": 0.35,
+        "current_bandwidth": 400.0,
+        "speed_bandwidth": 20.0,
+        "torque_limit": 1.1,
+        "current_limit": 2.8,
+        "preflux_s": 0.25,
+        "load_feedforward": true
+      },
+      "actual_parameters": {
+        "rs": 7.902174491784522,
+        "rr": 20.746753740927797,
+        "ls": 0.4848975835206992,
+        "lr": 0.48434230603642564,
+        "lm": 0.48240691185340717,
+        "inertia": 7.897805395790808e-05,
+        "friction": 0.00012091247611575291,
+        "pole_pairs": 1
+      },
+      "measurement_covariance": [
+        [
+          9.695663569267623e-05,
+          -2.2963360022406402e-06
+        ],
+        [
+          -2.2963360022406402e-06,
+          0.00010036446752812216
+        ]
+      ]
+    },
+    {
+      "seed": 73200,
+      "method": "fixed_load_q_01",
+      "scenario": "low_speed",
+      "duration_s": 2.5,
+      "parameter_span": 0.05,
+      "completed_steps": 25000,
+      "failure": null,
+      "tracking_mae_rad_s": 0.38482825930798714,
+      "estimation_mae_rad_s": 0.21208928387521647,
+      "peak_current_a": 1.10305636028951,
+      "final_speed_rad_s": 30.193125636569373,
+      "final_estimated_speed_rad_s": 30.074534973488564,
+      "mean_nis": 1.9637010827042327,
+      "steady_tracking_mae_rad_s": 0.15301625085974604,
+      "minimum_speed_after_load_rad_s": 19.552427750668052,
+      "steady_torque_std_nm": 0.007222267101289594,
+      "steady_current_std_a": 0.0113399284020918,
+      "gate_active_fraction": 0.0,
+      "load_start_s": 1.1911845702115087,
+      "load_level_nm": 0.29652219083117426,
+      "controller": {
+        "flux_reference": 0.35,
+        "current_bandwidth": 400.0,
+        "speed_bandwidth": 20.0,
+        "torque_limit": 1.1,
+        "current_limit": 2.8,
+        "preflux_s": 0.25,
+        "load_feedforward": true
+      },
+      "actual_parameters": {
+        "rs": 7.902174491784522,
+        "rr": 20.746753740927797,
+        "ls": 0.4848975835206992,
+        "lr": 0.48434230603642564,
+        "lm": 0.48240691185340717,
+        "inertia": 7.897805395790808e-05,
+        "friction": 0.00012091247611575291,
+        "pole_pairs": 1
+      },
+      "measurement_covariance": [
+        [
+          9.695663569267623e-05,
+          -2.2963360022406402e-06
+        ],
+        [
+          -2.2963360022406402e-06,
+          0.00010036446752812216
+        ]
+      ]
+    },
+    {
+      "seed": 73200,
+      "method": "coherence_load_gate",
+      "scenario": "low_speed",
+      "duration_s": 2.5,
+      "parameter_span": 0.05,
+      "completed_steps": 25000,
+      "failure": null,
+      "tracking_mae_rad_s": 0.38192461572200065,
+      "estimation_mae_rad_s": 0.13470618221057365,
+      "peak_current_a": 1.2656836811061616,
+      "final_speed_rad_s": 30.001089617778913,
+      "final_estimated_speed_rad_s": 29.827927520121527,
+      "mean_nis": 2.0475143453348044,
+      "steady_tracking_mae_rad_s": 0.11173010125451675,
+      "minimum_speed_after_load_rad_s": 16.130667650514702,
+      "steady_torque_std_nm": 0.0004045310464149844,
+      "steady_current_std_a": 0.0015439684981094662,
+      "gate_active_fraction": 0.00652,
+      "load_start_s": 1.1911845702115087,
+      "load_level_nm": 0.29652219083117426,
+      "controller": {
+        "flux_reference": 0.35,
+        "current_bandwidth": 400.0,
+        "speed_bandwidth": 20.0,
+        "torque_limit": 1.1,
+        "current_limit": 2.8,
+        "preflux_s": 0.25,
+        "load_feedforward": true
+      },
+      "actual_parameters": {
+        "rs": 7.902174491784522,
+        "rr": 20.746753740927797,
+        "ls": 0.4848975835206992,
+        "lr": 0.48434230603642564,
+        "lm": 0.48240691185340717,
+        "inertia": 7.897805395790808e-05,
+        "friction": 0.00012091247611575291,
+        "pole_pairs": 1
+      },
+      "measurement_covariance": [
+        [
+          9.695663569267623e-05,
+          -2.2963360022406402e-06
+        ],
+        [
+          -2.2963360022406402e-06,
+          0.00010036446752812216
+        ]
+      ]
+    },
+    {
+      "seed": 73200,
+      "method": "energy_load_gate",
+      "scenario": "low_speed",
+      "duration_s": 2.5,
+      "parameter_span": 0.05,
+      "completed_steps": 25000,
+      "failure": null,
+      "tracking_mae_rad_s": 0.40558068430663224,
+      "estimation_mae_rad_s": 0.13933867169753036,
+      "peak_current_a": 1.3091553706740346,
+      "final_speed_rad_s": 30.00102572600122,
+      "final_estimated_speed_rad_s": 29.827998442002514,
+      "mean_nis": 2.0880425268610296,
+      "steady_tracking_mae_rad_s": 0.11172538343564141,
+      "minimum_speed_after_load_rad_s": 14.556675091506259,
+      "steady_torque_std_nm": 0.0004044040399546882,
+      "steady_current_std_a": 0.0015434555787171473,
+      "gate_active_fraction": 0.00624,
+      "load_start_s": 1.1911845702115087,
+      "load_level_nm": 0.29652219083117426,
+      "controller": {
+        "flux_reference": 0.35,
+        "current_bandwidth": 400.0,
+        "speed_bandwidth": 20.0,
+        "torque_limit": 1.1,
+        "current_limit": 2.8,
+        "preflux_s": 0.25,
+        "load_feedforward": true
+      },
+      "actual_parameters": {
+        "rs": 7.902174491784522,
+        "rr": 20.746753740927797,
+        "ls": 0.4848975835206992,
+        "lr": 0.48434230603642564,
+        "lm": 0.48240691185340717,
+        "inertia": 7.897805395790808e-05,
+        "friction": 0.00012091247611575291,
+        "pole_pairs": 1
+      },
+      "measurement_covariance": [
+        [
+          9.695663569267623e-05,
+          -2.2963360022406402e-06
+        ],
+        [
+          -2.2963360022406402e-06,
+          0.00010036446752812216
+        ]
+      ]
+    },
+    {
+      "seed": 73201,
+      "method": "full_covariance_ekf",
+      "scenario": "low_speed",
+      "duration_s": 2.5,
+      "parameter_span": 0.05,
+      "completed_steps": 25000,
+      "failure": null,
+      "tracking_mae_rad_s": 7.036149746883698,
+      "estimation_mae_rad_s": 1.1660968103367597,
+      "peak_current_a": 1.0118093210918253,
+      "final_speed_rad_s": 30.948998201040016,
+      "final_estimated_speed_rad_s": 29.862756090216667,
+      "mean_nis": 3.65215978533954,
+      "steady_tracking_mae_rad_s": 0.9859166733602386,
+      "minimum_speed_after_load_rad_s": -44.42312175033477,
+      "steady_torque_std_nm": 0.0005426489764077332,
+      "steady_current_std_a": 0.001598079090781676,
+      "gate_active_fraction": 0.0,
+      "load_start_s": 0.9689000276592051,
+      "load_level_nm": 0.32531948252692267,
+      "controller": {
+        "flux_reference": 0.35,
+        "current_bandwidth": 400.0,
+        "speed_bandwidth": 20.0,
+        "torque_limit": 1.1,
+        "current_limit": 2.8,
+        "preflux_s": 0.25,
+        "load_feedforward": false
+      },
+      "actual_parameters": {
+        "rs": 8.036115101862766,
+        "rr": 20.184054013000484,
+        "ls": 0.4848975835206992,
+        "lr": 0.48434230603642564,
+        "lm": 0.48240691185340717,
+        "inertia": 7.413565115978607e-05,
+        "friction": 0.00012234942382924376,
+        "pole_pairs": 1
+      },
+      "measurement_covariance": [
+        [
+          9.695663569267623e-05,
+          -2.2963360022406402e-06
+        ],
+        [
+          -2.2963360022406402e-06,
+          0.00010036446752812216
+        ]
+      ]
+    },
+    {
+      "seed": 73201,
+      "method": "full_covariance_load_ff",
+      "scenario": "low_speed",
+      "duration_s": 2.5,
+      "parameter_span": 0.05,
+      "completed_steps": 25000,
+      "failure": null,
+      "tracking_mae_rad_s": 2.3498999287121016,
+      "estimation_mae_rad_s": 1.0722035387680293,
+      "peak_current_a": 1.0268250321651478,
+      "final_speed_rad_s": 30.942803270741635,
+      "final_estimated_speed_rad_s": 29.991972876552868,
+      "mean_nis": 3.6161463761640658,
+      "steady_tracking_mae_rad_s": 0.9573256619190845,
+      "minimum_speed_after_load_rad_s": -2.3513339321903564,
+      "steady_torque_std_nm": 0.0004088014097955201,
+      "steady_current_std_a": 0.001579361043772614,
+      "gate_active_fraction": 0.0,
+      "load_start_s": 0.9689000276592051,
+      "load_level_nm": 0.32531948252692267,
+      "controller": {
+        "flux_reference": 0.35,
+        "current_bandwidth": 400.0,
+        "speed_bandwidth": 20.0,
+        "torque_limit": 1.1,
+        "current_limit": 2.8,
+        "preflux_s": 0.25,
+        "load_feedforward": true
+      },
+      "actual_parameters": {
+        "rs": 8.036115101862766,
+        "rr": 20.184054013000484,
+        "ls": 0.4848975835206992,
+        "lr": 0.48434230603642564,
+        "lm": 0.48240691185340717,
+        "inertia": 7.413565115978607e-05,
+        "friction": 0.00012234942382924376,
+        "pole_pairs": 1
+      },
+      "measurement_covariance": [
+        [
+          9.695663569267623e-05,
+          -2.2963360022406402e-06
+        ],
+        [
+          -2.2963360022406402e-06,
+          0.00010036446752812216
+        ]
+      ]
+    },
+    {
+      "seed": 73201,
+      "method": "fixed_load_q_001",
+      "scenario": "low_speed",
+      "duration_s": 2.5,
+      "parameter_span": 0.05,
+      "completed_steps": 25000,
+      "failure": null,
+      "tracking_mae_rad_s": 1.149993029599391,
+      "estimation_mae_rad_s": 0.8151287310123677,
+      "peak_current_a": 1.0845628179131979,
+      "final_speed_rad_s": 30.783977645302574,
+      "final_estimated_speed_rad_s": 29.975281389316713,
+      "mean_nis": 2.1709635916187353,
+      "steady_tracking_mae_rad_s": 0.8364868333109264,
+      "minimum_speed_after_load_rad_s": 15.13320687148854,
+      "steady_torque_std_nm": 0.0033064891601759477,
+      "steady_current_std_a": 0.00537769399240374,
+      "gate_active_fraction": 0.0,
+      "load_start_s": 0.9689000276592051,
+      "load_level_nm": 0.32531948252692267,
+      "controller": {
+        "flux_reference": 0.35,
+        "current_bandwidth": 400.0,
+        "speed_bandwidth": 20.0,
+        "torque_limit": 1.1,
+        "current_limit": 2.8,
+        "preflux_s": 0.25,
+        "load_feedforward": true
+      },
+      "actual_parameters": {
+        "rs": 8.036115101862766,
+        "rr": 20.184054013000484,
+        "ls": 0.4848975835206992,
+        "lr": 0.48434230603642564,
+        "lm": 0.48240691185340717,
+        "inertia": 7.413565115978607e-05,
+        "friction": 0.00012234942382924376,
+        "pole_pairs": 1
+      },
+      "measurement_covariance": [
+        [
+          9.695663569267623e-05,
+          -2.2963360022406402e-06
+        ],
+        [
+          -2.2963360022406402e-06,
+          0.00010036446752812216
+        ]
+      ]
+    },
+    {
+      "seed": 73201,
+      "method": "fixed_load_q_01",
+      "scenario": "low_speed",
+      "duration_s": 2.5,
+      "parameter_span": 0.05,
+      "completed_steps": 25000,
+      "failure": null,
+      "tracking_mae_rad_s": 1.0012947264587062,
+      "estimation_mae_rad_s": 0.8034809994921227,
+      "peak_current_a": 1.2096126609986322,
+      "final_speed_rad_s": 30.827537385752557,
+      "final_estimated_speed_rad_s": 30.009648155541022,
+      "mean_nis": 2.096270236728996,
+      "steady_tracking_mae_rad_s": 0.8313295675382355,
+      "minimum_speed_after_load_rad_s": 19.104576502676874,
+      "steady_torque_std_nm": 0.008856282274231412,
+      "steady_current_std_a": 0.014738602442349468,
+      "gate_active_fraction": 0.0,
+      "load_start_s": 0.9689000276592051,
+      "load_level_nm": 0.32531948252692267,
+      "controller": {
+        "flux_reference": 0.35,
+        "current_bandwidth": 400.0,
+        "speed_bandwidth": 20.0,
+        "torque_limit": 1.1,
+        "current_limit": 2.8,
+        "preflux_s": 0.25,
+        "load_feedforward": true
+      },
+      "actual_parameters": {
+        "rs": 8.036115101862766,
+        "rr": 20.184054013000484,
+        "ls": 0.4848975835206992,
+        "lr": 0.48434230603642564,
+        "lm": 0.48240691185340717,
+        "inertia": 7.413565115978607e-05,
+        "friction": 0.00012234942382924376,
+        "pole_pairs": 1
+      },
+      "measurement_covariance": [
+        [
+          9.695663569267623e-05,
+          -2.2963360022406402e-06
+        ],
+        [
+          -2.2963360022406402e-06,
+          0.00010036446752812216
+        ]
+      ]
+    },
+    {
+      "seed": 73201,
+      "method": "coherence_load_gate",
+      "scenario": "low_speed",
+      "duration_s": 2.5,
+      "parameter_span": 0.05,
+      "completed_steps": 25000,
+      "failure": null,
+      "tracking_mae_rad_s": 1.0926663484298298,
+      "estimation_mae_rad_s": 0.867488653733637,
+      "peak_current_a": 1.4194520126938615,
+      "final_speed_rad_s": 30.982645161928012,
+      "final_estimated_speed_rad_s": 30.027051880779098,
+      "mean_nis": 2.1996299174298413,
+      "steady_tracking_mae_rad_s": 0.9457297251714497,
+      "minimum_speed_after_load_rad_s": 15.031286517823439,
+      "steady_torque_std_nm": 0.003433735543270479,
+      "steady_current_std_a": 0.005775791128409396,
+      "gate_active_fraction": 0.10768,
+      "load_start_s": 0.9689000276592051,
+      "load_level_nm": 0.32531948252692267,
+      "controller": {
+        "flux_reference": 0.35,
+        "current_bandwidth": 400.0,
+        "speed_bandwidth": 20.0,
+        "torque_limit": 1.1,
+        "current_limit": 2.8,
+        "preflux_s": 0.25,
+        "load_feedforward": true
+      },
+      "actual_parameters": {
+        "rs": 8.036115101862766,
+        "rr": 20.184054013000484,
+        "ls": 0.4848975835206992,
+        "lr": 0.48434230603642564,
+        "lm": 0.48240691185340717,
+        "inertia": 7.413565115978607e-05,
+        "friction": 0.00012234942382924376,
+        "pole_pairs": 1
+      },
+      "measurement_covariance": [
+        [
+          9.695663569267623e-05,
+          -2.2963360022406402e-06
+        ],
+        [
+          -2.2963360022406402e-06,
+          0.00010036446752812216
+        ]
+      ]
+    },
+    {
+      "seed": 73201,
+      "method": "energy_load_gate",
+      "scenario": "low_speed",
+      "duration_s": 2.5,
+      "parameter_span": 0.05,
+      "completed_steps": 25000,
+      "failure": null,
+      "tracking_mae_rad_s": 1.165516158257794,
+      "estimation_mae_rad_s": 0.9274692265731077,
+      "peak_current_a": 1.4618145995086695,
+      "final_speed_rad_s": 30.936679042802503,
+      "final_estimated_speed_rad_s": 29.975686602684977,
+      "mean_nis": 2.2409638909225427,
+      "steady_tracking_mae_rad_s": 0.9587265532683927,
+      "minimum_speed_after_load_rad_s": 13.658004382574392,
+      "steady_torque_std_nm": 0.00041561295495071696,
+      "steady_current_std_a": 0.0015973752292712023,
+      "gate_active_fraction": 0.00636,
+      "load_start_s": 0.9689000276592051,
+      "load_level_nm": 0.32531948252692267,
+      "controller": {
+        "flux_reference": 0.35,
+        "current_bandwidth": 400.0,
+        "speed_bandwidth": 20.0,
+        "torque_limit": 1.1,
+        "current_limit": 2.8,
+        "preflux_s": 0.25,
+        "load_feedforward": true
+      },
+      "actual_parameters": {
+        "rs": 8.036115101862766,
+        "rr": 20.184054013000484,
+        "ls": 0.4848975835206992,
+        "lr": 0.48434230603642564,
+        "lm": 0.48240691185340717,
+        "inertia": 7.413565115978607e-05,
+        "friction": 0.00012234942382924376,
+        "pole_pairs": 1
+      },
+      "measurement_covariance": [
+        [
+          9.695663569267623e-05,
+          -2.2963360022406402e-06
+        ],
+        [
+          -2.2963360022406402e-06,
+          0.00010036446752812216
+        ]
+      ]
+    },
+    {
+      "seed": 73200,
+      "method": "full_covariance_ekf",
+      "scenario": "very_low_speed",
+      "duration_s": 2.5,
+      "parameter_span": 0.05,
+      "completed_steps": 25000,
+      "failure": null,
+      "tracking_mae_rad_s": 5.941003531020083,
+      "estimation_mae_rad_s": 0.44041061523073677,
+      "peak_current_a": 0.9599930832340727,
+      "final_speed_rad_s": 3.118704789559868,
+      "final_estimated_speed_rad_s": 3.1729355484797823,
+      "mean_nis": 3.1404402045773945,
+      "steady_tracking_mae_rad_s": 0.058723252221382964,
+      "minimum_speed_after_load_rad_s": -65.13571690921255,
+      "steady_torque_std_nm": 0.0006547536734067118,
+      "steady_current_std_a": 0.0017000246698425005,
+      "gate_active_fraction": 0.0,
+      "load_start_s": 1.1911845702115087,
+      "load_level_nm": 0.29652219083117426,
+      "controller": {
+        "flux_reference": 0.35,
+        "current_bandwidth": 400.0,
+        "speed_bandwidth": 20.0,
+        "torque_limit": 1.1,
+        "current_limit": 2.8,
+        "preflux_s": 0.25,
+        "load_feedforward": false
+      },
+      "actual_parameters": {
+        "rs": 7.902174491784522,
+        "rr": 20.746753740927797,
+        "ls": 0.4848975835206992,
+        "lr": 0.48434230603642564,
+        "lm": 0.48240691185340717,
+        "inertia": 7.897805395790808e-05,
+        "friction": 0.00012091247611575291,
+        "pole_pairs": 1
+      },
+      "measurement_covariance": [
+        [
+          9.695663569267623e-05,
+          -2.2963360022406402e-06
+        ],
+        [
+          -2.2963360022406402e-06,
+          0.00010036446752812216
+        ]
+      ]
+    },
+    {
+      "seed": 73200,
+      "method": "full_covariance_load_ff",
+      "scenario": "very_low_speed",
+      "duration_s": 2.5,
+      "parameter_span": 0.05,
+      "completed_steps": 25000,
+      "failure": null,
+      "tracking_mae_rad_s": 1.4519896162667167,
+      "estimation_mae_rad_s": 0.37663192364383596,
+      "peak_current_a": 0.9959019418506312,
+      "final_speed_rad_s": 3.107279462900907,
+      "final_estimated_speed_rad_s": 2.9641856362012784,
+      "mean_nis": 3.151002684537554,
+      "steady_tracking_mae_rad_s": 0.05316887007413753,
+      "minimum_speed_after_load_rad_s": -26.54127511111574,
+      "steady_torque_std_nm": 0.0004858477428134384,
+      "steady_current_std_a": 0.0015995193128965721,
+      "gate_active_fraction": 0.0,
+      "load_start_s": 1.1911845702115087,
+      "load_level_nm": 0.29652219083117426,
+      "controller": {
+        "flux_reference": 0.35,
+        "current_bandwidth": 400.0,
+        "speed_bandwidth": 20.0,
+        "torque_limit": 1.1,
+        "current_limit": 2.8,
+        "preflux_s": 0.25,
+        "load_feedforward": true
+      },
+      "actual_parameters": {
+        "rs": 7.902174491784522,
+        "rr": 20.746753740927797,
+        "ls": 0.4848975835206992,
+        "lr": 0.48434230603642564,
+        "lm": 0.48240691185340717,
+        "inertia": 7.897805395790808e-05,
+        "friction": 0.00012091247611575291,
+        "pole_pairs": 1
+      },
+      "measurement_covariance": [
+        [
+          9.695663569267623e-05,
+          -2.2963360022406402e-06
+        ],
+        [
+          -2.2963360022406402e-06,
+          0.00010036446752812216
+        ]
+      ]
+    },
+    {
+      "seed": 73200,
+      "method": "fixed_load_q_001",
+      "scenario": "very_low_speed",
+      "duration_s": 2.5,
+      "parameter_span": 0.05,
+      "completed_steps": 25000,
+      "failure": null,
+      "tracking_mae_rad_s": 0.5183219929101031,
+      "estimation_mae_rad_s": 0.2717078126838572,
+      "peak_current_a": 1.00801837195888,
+      "final_speed_rad_s": 3.031594746967602,
+      "final_estimated_speed_rad_s": 2.7586497645691352,
+      "mean_nis": 2.029922548306581,
+      "steady_tracking_mae_rad_s": 0.08064641182361504,
+      "minimum_speed_after_load_rad_s": -10.295884226703762,
+      "steady_torque_std_nm": 0.002735492103386784,
+      "steady_current_std_a": 0.004020366362761641,
+      "gate_active_fraction": 0.0,
+      "load_start_s": 1.1911845702115087,
+      "load_level_nm": 0.29652219083117426,
+      "controller": {
+        "flux_reference": 0.35,
+        "current_bandwidth": 400.0,
+        "speed_bandwidth": 20.0,
+        "torque_limit": 1.1,
+        "current_limit": 2.8,
+        "preflux_s": 0.25,
+        "load_feedforward": true
+      },
+      "actual_parameters": {
+        "rs": 7.902174491784522,
+        "rr": 20.746753740927797,
+        "ls": 0.4848975835206992,
+        "lr": 0.48434230603642564,
+        "lm": 0.48240691185340717,
+        "inertia": 7.897805395790808e-05,
+        "friction": 0.00012091247611575291,
+        "pole_pairs": 1
+      },
+      "measurement_covariance": [
+        [
+          9.695663569267623e-05,
+          -2.2963360022406402e-06
+        ],
+        [
+          -2.2963360022406402e-06,
+          0.00010036446752812216
+        ]
+      ]
+    },
+    {
+      "seed": 73200,
+      "method": "fixed_load_q_01",
+      "scenario": "very_low_speed",
+      "duration_s": 2.5,
+      "parameter_span": 0.05,
+      "completed_steps": 25000,
+      "failure": null,
+      "tracking_mae_rad_s": 0.41069101841377786,
+      "estimation_mae_rad_s": 0.3009601545730385,
+      "peak_current_a": 1.1018309144036813,
+      "final_speed_rad_s": 3.102862056372121,
+      "final_estimated_speed_rad_s": 2.684264108924024,
+      "mean_nis": 1.970287965696995,
+      "steady_tracking_mae_rad_s": 0.12383626488012771,
+      "minimum_speed_after_load_rad_s": -6.747807892390226,
+      "steady_torque_std_nm": 0.006323014549295175,
+      "steady_current_std_a": 0.009452885525748918,
+      "gate_active_fraction": 0.0,
+      "load_start_s": 1.1911845702115087,
+      "load_level_nm": 0.29652219083117426,
+      "controller": {
+        "flux_reference": 0.35,
+        "current_bandwidth": 400.0,
+        "speed_bandwidth": 20.0,
+        "torque_limit": 1.1,
+        "current_limit": 2.8,
+        "preflux_s": 0.25,
+        "load_feedforward": true
+      },
+      "actual_parameters": {
+        "rs": 7.902174491784522,
+        "rr": 20.746753740927797,
+        "ls": 0.4848975835206992,
+        "lr": 0.48434230603642564,
+        "lm": 0.48240691185340717,
+        "inertia": 7.897805395790808e-05,
+        "friction": 0.00012091247611575291,
+        "pole_pairs": 1
+      },
+      "measurement_covariance": [
+        [
+          9.695663569267623e-05,
+          -2.2963360022406402e-06
+        ],
+        [
+          -2.2963360022406402e-06,
+          0.00010036446752812216
+        ]
+      ]
+    },
+    {
+      "seed": 73200,
+      "method": "coherence_load_gate",
+      "scenario": "very_low_speed",
+      "duration_s": 2.5,
+      "parameter_span": 0.05,
+      "completed_steps": 25000,
+      "failure": null,
+      "tracking_mae_rad_s": 0.3963971148400472,
+      "estimation_mae_rad_s": 0.23195108148813837,
+      "peak_current_a": 1.2635987939294413,
+      "final_speed_rad_s": 3.1110548883390052,
+      "final_estimated_speed_rad_s": 2.980446098388187,
+      "mean_nis": 2.0517097310244212,
+      "steady_tracking_mae_rad_s": 0.050864819114671785,
+      "minimum_speed_after_load_rad_s": -10.175122740641928,
+      "steady_torque_std_nm": 0.00048192434265504984,
+      "steady_current_std_a": 0.0015869045034512853,
+      "gate_active_fraction": 0.00652,
+      "load_start_s": 1.1911845702115087,
+      "load_level_nm": 0.29652219083117426,
+      "controller": {
+        "flux_reference": 0.35,
+        "current_bandwidth": 400.0,
+        "speed_bandwidth": 20.0,
+        "torque_limit": 1.1,
+        "current_limit": 2.8,
+        "preflux_s": 0.25,
+        "load_feedforward": true
+      },
+      "actual_parameters": {
+        "rs": 7.902174491784522,
+        "rr": 20.746753740927797,
+        "ls": 0.4848975835206992,
+        "lr": 0.48434230603642564,
+        "lm": 0.48240691185340717,
+        "inertia": 7.897805395790808e-05,
+        "friction": 0.00012091247611575291,
+        "pole_pairs": 1
+      },
+      "measurement_covariance": [
+        [
+          9.695663569267623e-05,
+          -2.2963360022406402e-06
+        ],
+        [
+          -2.2963360022406402e-06,
+          0.00010036446752812216
+        ]
+      ]
+    },
+    {
+      "seed": 73200,
+      "method": "energy_load_gate",
+      "scenario": "very_low_speed",
+      "duration_s": 2.5,
+      "parameter_span": 0.05,
+      "completed_steps": 25000,
+      "failure": null,
+      "tracking_mae_rad_s": 0.4203691126540761,
+      "estimation_mae_rad_s": 0.23545447754314713,
+      "peak_current_a": 1.3070386467423258,
+      "final_speed_rad_s": 3.1110054053003093,
+      "final_estimated_speed_rad_s": 2.980106665981363,
+      "mean_nis": 2.0919364974393924,
+      "steady_tracking_mae_rad_s": 0.05088786994204373,
+      "minimum_speed_after_load_rad_s": -11.749601703546585,
+      "steady_torque_std_nm": 0.00048204061920495504,
+      "steady_current_std_a": 0.0015872962874206092,
+      "gate_active_fraction": 0.00624,
+      "load_start_s": 1.1911845702115087,
+      "load_level_nm": 0.29652219083117426,
+      "controller": {
+        "flux_reference": 0.35,
+        "current_bandwidth": 400.0,
+        "speed_bandwidth": 20.0,
+        "torque_limit": 1.1,
+        "current_limit": 2.8,
+        "preflux_s": 0.25,
+        "load_feedforward": true
+      },
+      "actual_parameters": {
+        "rs": 7.902174491784522,
+        "rr": 20.746753740927797,
+        "ls": 0.4848975835206992,
+        "lr": 0.48434230603642564,
+        "lm": 0.48240691185340717,
+        "inertia": 7.897805395790808e-05,
+        "friction": 0.00012091247611575291,
+        "pole_pairs": 1
+      },
+      "measurement_covariance": [
+        [
+          9.695663569267623e-05,
+          -2.2963360022406402e-06
+        ],
+        [
+          -2.2963360022406402e-06,
+          0.00010036446752812216
+        ]
+      ]
+    },
+    {
+      "seed": 73201,
+      "method": "full_covariance_ekf",
+      "scenario": "very_low_speed",
+      "duration_s": 2.5,
+      "parameter_span": 0.05,
+      "completed_steps": 25000,
+      "failure": null,
+      "tracking_mae_rad_s": 6.47237868163521,
+      "estimation_mae_rad_s": 1.0495485704568024,
+      "peak_current_a": 0.9947117359827498,
+      "final_speed_rad_s": 3.644077030387876,
+      "final_estimated_speed_rad_s": 3.022742755907405,
+      "mean_nis": 3.6824097587632605,
+      "steady_tracking_mae_rad_s": 0.7141692032460549,
+      "minimum_speed_after_load_rad_s": -67.15443376210915,
+      "steady_torque_std_nm": 0.0006682997175796211,
+      "steady_current_std_a": 0.0017315710975021302,
+      "gate_active_fraction": 0.0,
+      "load_start_s": 0.9689000276592051,
+      "load_level_nm": 0.32531948252692267,
+      "controller": {
+        "flux_reference": 0.35,
+        "current_bandwidth": 400.0,
+        "speed_bandwidth": 20.0,
+        "torque_limit": 1.1,
+        "current_limit": 2.8,
+        "preflux_s": 0.25,
+        "load_feedforward": false
+      },
+      "actual_parameters": {
+        "rs": 8.036115101862766,
+        "rr": 20.184054013000484,
+        "ls": 0.4848975835206992,
+        "lr": 0.48434230603642564,
+        "lm": 0.48240691185340717,
+        "inertia": 7.413565115978607e-05,
+        "friction": 0.00012234942382924376,
+        "pole_pairs": 1
+      },
+      "measurement_covariance": [
+        [
+          9.695663569267623e-05,
+          -2.2963360022406402e-06
+        ],
+        [
+          -2.2963360022406402e-06,
+          0.00010036446752812216
+        ]
+      ]
+    },
+    {
+      "seed": 73201,
+      "method": "full_covariance_load_ff",
+      "scenario": "very_low_speed",
+      "duration_s": 2.5,
+      "parameter_span": 0.05,
+      "completed_steps": 25000,
+      "failure": null,
+      "tracking_mae_rad_s": 2.1000594028480877,
+      "estimation_mae_rad_s": 0.9425496176386531,
+      "peak_current_a": 1.0345482519397957,
+      "final_speed_rad_s": 3.7755621367282326,
+      "final_estimated_speed_rad_s": 2.969440025934657,
+      "mean_nis": 3.625197749865172,
+      "steady_tracking_mae_rad_s": 0.6799149446534013,
+      "minimum_speed_after_load_rad_s": -27.549379277260513,
+      "steady_torque_std_nm": 0.0004988443522767806,
+      "steady_current_std_a": 0.001580771727354772,
+      "gate_active_fraction": 0.0,
+      "load_start_s": 0.9689000276592051,
+      "load_level_nm": 0.32531948252692267,
+      "controller": {
+        "flux_reference": 0.35,
+        "current_bandwidth": 400.0,
+        "speed_bandwidth": 20.0,
+        "torque_limit": 1.1,
+        "current_limit": 2.8,
+        "preflux_s": 0.25,
+        "load_feedforward": true
+      },
+      "actual_parameters": {
+        "rs": 8.036115101862766,
+        "rr": 20.184054013000484,
+        "ls": 0.4848975835206992,
+        "lr": 0.48434230603642564,
+        "lm": 0.48240691185340717,
+        "inertia": 7.413565115978607e-05,
+        "friction": 0.00012234942382924376,
+        "pole_pairs": 1
+      },
+      "measurement_covariance": [
+        [
+          9.695663569267623e-05,
+          -2.2963360022406402e-06
+        ],
+        [
+          -2.2963360022406402e-06,
+          0.00010036446752812216
+        ]
+      ]
+    },
+    {
+      "seed": 73201,
+      "method": "fixed_load_q_001",
+      "scenario": "very_low_speed",
+      "duration_s": 2.5,
+      "parameter_span": 0.05,
+      "completed_steps": 25000,
+      "failure": null,
+      "tracking_mae_rad_s": 1.0112722402538579,
+      "estimation_mae_rad_s": 0.8021808947199995,
+      "peak_current_a": 1.1003471729363963,
+      "final_speed_rad_s": 3.742174480775092,
+      "final_estimated_speed_rad_s": 2.9805730211480665,
+      "mean_nis": 2.261996685033696,
+      "steady_tracking_mae_rad_s": 0.5809188655289308,
+      "minimum_speed_after_load_rad_s": -9.982975169674015,
+      "steady_torque_std_nm": 0.0030757198331215325,
+      "steady_current_std_a": 0.004851275106738322,
+      "gate_active_fraction": 0.0,
+      "load_start_s": 0.9689000276592051,
+      "load_level_nm": 0.32531948252692267,
+      "controller": {
+        "flux_reference": 0.35,
+        "current_bandwidth": 400.0,
+        "speed_bandwidth": 20.0,
+        "torque_limit": 1.1,
+        "current_limit": 2.8,
+        "preflux_s": 0.25,
+        "load_feedforward": true
+      },
+      "actual_parameters": {
+        "rs": 8.036115101862766,
+        "rr": 20.184054013000484,
+        "ls": 0.4848975835206992,
+        "lr": 0.48434230603642564,
+        "lm": 0.48240691185340717,
+        "inertia": 7.413565115978607e-05,
+        "friction": 0.00012234942382924376,
+        "pole_pairs": 1
+      },
+      "measurement_covariance": [
+        [
+          9.695663569267623e-05,
+          -2.2963360022406402e-06
+        ],
+        [
+          -2.2963360022406402e-06,
+          0.00010036446752812216
+        ]
+      ]
+    },
+    {
+      "seed": 73201,
+      "method": "fixed_load_q_01",
+      "scenario": "very_low_speed",
+      "duration_s": 2.5,
+      "parameter_span": 0.05,
+      "completed_steps": 25000,
+      "failure": null,
+      "tracking_mae_rad_s": 0.8870509695246179,
+      "estimation_mae_rad_s": 0.8039159167936211,
+      "peak_current_a": 1.2298051160595274,
+      "final_speed_rad_s": 3.7466028628164296,
+      "final_estimated_speed_rad_s": 2.983189253288468,
+      "mean_nis": 2.187270610524299,
+      "steady_tracking_mae_rad_s": 0.5834842696772312,
+      "minimum_speed_after_load_rad_s": -6.0427800584787255,
+      "steady_torque_std_nm": 0.007980521563674427,
+      "steady_current_std_a": 0.012922105357384481,
+      "gate_active_fraction": 0.0,
+      "load_start_s": 0.9689000276592051,
+      "load_level_nm": 0.32531948252692267,
+      "controller": {
+        "flux_reference": 0.35,
+        "current_bandwidth": 400.0,
+        "speed_bandwidth": 20.0,
+        "torque_limit": 1.1,
+        "current_limit": 2.8,
+        "preflux_s": 0.25,
+        "load_feedforward": true
+      },
+      "actual_parameters": {
+        "rs": 8.036115101862766,
+        "rr": 20.184054013000484,
+        "ls": 0.4848975835206992,
+        "lr": 0.48434230603642564,
+        "lm": 0.48240691185340717,
+        "inertia": 7.413565115978607e-05,
+        "friction": 0.00012234942382924376,
+        "pole_pairs": 1
+      },
+      "measurement_covariance": [
+        [
+          9.695663569267623e-05,
+          -2.2963360022406402e-06
+        ],
+        [
+          -2.2963360022406402e-06,
+          0.00010036446752812216
+        ]
+      ]
+    },
+    {
+      "seed": 73201,
+      "method": "coherence_load_gate",
+      "scenario": "very_low_speed",
+      "duration_s": 2.5,
+      "parameter_span": 0.05,
+      "completed_steps": 25000,
+      "failure": null,
+      "tracking_mae_rad_s": 0.9161300020089904,
+      "estimation_mae_rad_s": 0.8156127230872124,
+      "peak_current_a": 1.4396814245135965,
+      "final_speed_rad_s": 3.4618443078454577,
+      "final_estimated_speed_rad_s": 2.746222280426231,
+      "mean_nis": 2.2857888633587002,
+      "steady_tracking_mae_rad_s": 0.5956610934150715,
+      "minimum_speed_after_load_rad_s": -10.118041596530428,
+      "steady_torque_std_nm": 0.004864927391282806,
+      "steady_current_std_a": 0.007799187944473886,
+      "gate_active_fraction": 0.25932,
+      "load_start_s": 0.9689000276592051,
+      "load_level_nm": 0.32531948252692267,
+      "controller": {
+        "flux_reference": 0.35,
+        "current_bandwidth": 400.0,
+        "speed_bandwidth": 20.0,
+        "torque_limit": 1.1,
+        "current_limit": 2.8,
+        "preflux_s": 0.25,
+        "load_feedforward": true
+      },
+      "actual_parameters": {
+        "rs": 8.036115101862766,
+        "rr": 20.184054013000484,
+        "ls": 0.4848975835206992,
+        "lr": 0.48434230603642564,
+        "lm": 0.48240691185340717,
+        "inertia": 7.413565115978607e-05,
+        "friction": 0.00012234942382924376,
+        "pole_pairs": 1
+      },
+      "measurement_covariance": [
+        [
+          9.695663569267623e-05,
+          -2.2963360022406402e-06
+        ],
+        [
+          -2.2963360022406402e-06,
+          0.00010036446752812216
+        ]
+      ]
+    },
+    {
+      "seed": 73201,
+      "method": "energy_load_gate",
+      "scenario": "very_low_speed",
+      "duration_s": 2.5,
+      "parameter_span": 0.05,
+      "completed_steps": 25000,
+      "failure": null,
+      "tracking_mae_rad_s": 1.0205736834022812,
+      "estimation_mae_rad_s": 0.8975607740537961,
+      "peak_current_a": 1.4812505661188833,
+      "final_speed_rad_s": 3.786076758381337,
+      "final_estimated_speed_rad_s": 2.9940583663344156,
+      "mean_nis": 2.3301086960925113,
+      "steady_tracking_mae_rad_s": 0.6822068941740431,
+      "minimum_speed_after_load_rad_s": -11.484995630860277,
+      "steady_torque_std_nm": 0.000490118884280285,
+      "steady_current_std_a": 0.0015531212394732468,
+      "gate_active_fraction": 0.00636,
+      "load_start_s": 0.9689000276592051,
+      "load_level_nm": 0.32531948252692267,
+      "controller": {
+        "flux_reference": 0.35,
+        "current_bandwidth": 400.0,
+        "speed_bandwidth": 20.0,
+        "torque_limit": 1.1,
+        "current_limit": 2.8,
+        "preflux_s": 0.25,
+        "load_feedforward": true
+      },
+      "actual_parameters": {
+        "rs": 8.036115101862766,
+        "rr": 20.184054013000484,
+        "ls": 0.4848975835206992,
+        "lr": 0.48434230603642564,
+        "lm": 0.48240691185340717,
+        "inertia": 7.413565115978607e-05,
+        "friction": 0.00012234942382924376,
+        "pole_pairs": 1
+      },
+      "measurement_covariance": [
+        [
+          9.695663569267623e-05,
+          -2.2963360022406402e-06
+        ],
+        [
+          -2.2963360022406402e-06,
+          0.00010036446752812216
+        ]
+      ]
+    },
+    {
+      "seed": 73200,
+      "method": "full_covariance_ekf",
+      "scenario": "reversal",
+      "duration_s": 2.5,
+      "parameter_span": 0.05,
+      "completed_steps": 25000,
+      "failure": null,
+      "tracking_mae_rad_s": 8.199991546306002,
+      "estimation_mae_rad_s": 0.3100997954187091,
+      "peak_current_a": 0.9884155085113792,
+      "final_speed_rad_s": -149.9618631035593,
+      "final_estimated_speed_rad_s": -149.98180833457738,
+      "mean_nis": 3.181584229441862,
+      "steady_tracking_mae_rad_s": 0.44558283209187394,
+      "minimum_speed_after_load_rad_s": 80.70024860256277,
+      "steady_torque_std_nm": 0.001029117017967146,
+      "steady_current_std_a": 0.002179003964348456,
+      "gate_active_fraction": 0.0,
+      "load_start_s": 1.1911845702115087,
+      "load_level_nm": 0.29652219083117426,
+      "controller": {
+        "flux_reference": 0.35,
+        "current_bandwidth": 400.0,
+        "speed_bandwidth": 20.0,
+        "torque_limit": 1.1,
+        "current_limit": 2.8,
+        "preflux_s": 0.25,
+        "load_feedforward": false
+      },
+      "actual_parameters": {
+        "rs": 7.902174491784522,
+        "rr": 20.746753740927797,
+        "ls": 0.4848975835206992,
+        "lr": 0.48434230603642564,
+        "lm": 0.48240691185340717,
+        "inertia": 7.897805395790808e-05,
+        "friction": 0.00012091247611575291,
+        "pole_pairs": 1
+      },
+      "measurement_covariance": [
+        [
+          9.695663569267623e-05,
+          -2.2963360022406402e-06
+        ],
+        [
+          -2.2963360022406402e-06,
+          0.00010036446752812216
+        ]
+      ]
+    },
+    {
+      "seed": 73200,
+      "method": "full_covariance_load_ff",
+      "scenario": "reversal",
+      "duration_s": 2.5,
+      "parameter_span": 0.05,
+      "completed_steps": 25000,
+      "failure": null,
+      "tracking_mae_rad_s": 3.8403925004560517,
+      "estimation_mae_rad_s": 0.3056616179011961,
+      "peak_current_a": 1.029617359153053,
+      "final_speed_rad_s": -149.99326229823137,
+      "final_estimated_speed_rad_s": -150.16755991611802,
+      "mean_nis": 3.2059309362100414,
+      "steady_tracking_mae_rad_s": 0.37907012030846493,
+      "minimum_speed_after_load_rad_s": 117.65082261983085,
+      "steady_torque_std_nm": 0.000773987516044727,
+      "steady_current_std_a": 0.001907276932592494,
+      "gate_active_fraction": 0.0,
+      "load_start_s": 1.1911845702115087,
+      "load_level_nm": 0.29652219083117426,
+      "controller": {
+        "flux_reference": 0.35,
+        "current_bandwidth": 400.0,
+        "speed_bandwidth": 20.0,
+        "torque_limit": 1.1,
+        "current_limit": 2.8,
+        "preflux_s": 0.25,
+        "load_feedforward": true
+      },
+      "actual_parameters": {
+        "rs": 7.902174491784522,
+        "rr": 20.746753740927797,
+        "ls": 0.4848975835206992,
+        "lr": 0.48434230603642564,
+        "lm": 0.48240691185340717,
+        "inertia": 7.897805395790808e-05,
+        "friction": 0.00012091247611575291,
+        "pole_pairs": 1
+      },
+      "measurement_covariance": [
+        [
+          9.695663569267623e-05,
+          -2.2963360022406402e-06
+        ],
+        [
+          -2.2963360022406402e-06,
+          0.00010036446752812216
+        ]
+      ]
+    },
+    {
+      "seed": 73200,
+      "method": "fixed_load_q_001",
+      "scenario": "reversal",
+      "duration_s": 2.5,
+      "parameter_span": 0.05,
+      "completed_steps": 25000,
+      "failure": null,
+      "tracking_mae_rad_s": 2.799097129912775,
+      "estimation_mae_rad_s": 0.17400650273874005,
+      "peak_current_a": 1.0287057998995057,
+      "final_speed_rad_s": -149.96197964717078,
+      "final_estimated_speed_rad_s": -150.3167665606222,
+      "mean_nis": 2.015863302141733,
+      "steady_tracking_mae_rad_s": 0.40884365702169717,
+      "minimum_speed_after_load_rad_s": 135.56830202264524,
+      "steady_torque_std_nm": 0.0024337511588927285,
+      "steady_current_std_a": 0.003074574148827913,
+      "gate_active_fraction": 0.0,
+      "load_start_s": 1.1911845702115087,
+      "load_level_nm": 0.29652219083117426,
+      "controller": {
+        "flux_reference": 0.35,
+        "current_bandwidth": 400.0,
+        "speed_bandwidth": 20.0,
+        "torque_limit": 1.1,
+        "current_limit": 2.8,
+        "preflux_s": 0.25,
+        "load_feedforward": true
+      },
+      "actual_parameters": {
+        "rs": 7.902174491784522,
+        "rr": 20.746753740927797,
+        "ls": 0.4848975835206992,
+        "lr": 0.48434230603642564,
+        "lm": 0.48240691185340717,
+        "inertia": 7.897805395790808e-05,
+        "friction": 0.00012091247611575291,
+        "pole_pairs": 1
+      },
+      "measurement_covariance": [
+        [
+          9.695663569267623e-05,
+          -2.2963360022406402e-06
+        ],
+        [
+          -2.2963360022406402e-06,
+          0.00010036446752812216
+        ]
+      ]
+    },
+    {
+      "seed": 73200,
+      "method": "fixed_load_q_01",
+      "scenario": "reversal",
+      "duration_s": 2.5,
+      "parameter_span": 0.05,
+      "completed_steps": 25000,
+      "failure": null,
+      "tracking_mae_rad_s": 2.6599133247234867,
+      "estimation_mae_rad_s": 0.20928804356268255,
+      "peak_current_a": 1.138552786774331,
+      "final_speed_rad_s": -149.92590034022578,
+      "final_estimated_speed_rad_s": -150.42409160501643,
+      "mean_nis": 1.9565351386156913,
+      "steady_tracking_mae_rad_s": 0.4288814235171633,
+      "minimum_speed_after_load_rad_s": 139.27218278470045,
+      "steady_torque_std_nm": 0.005735156323383765,
+      "steady_current_std_a": 0.0071303785997499005,
+      "gate_active_fraction": 0.0,
+      "load_start_s": 1.1911845702115087,
+      "load_level_nm": 0.29652219083117426,
+      "controller": {
+        "flux_reference": 0.35,
+        "current_bandwidth": 400.0,
+        "speed_bandwidth": 20.0,
+        "torque_limit": 1.1,
+        "current_limit": 2.8,
+        "preflux_s": 0.25,
+        "load_feedforward": true
+      },
+      "actual_parameters": {
+        "rs": 7.902174491784522,
+        "rr": 20.746753740927797,
+        "ls": 0.4848975835206992,
+        "lr": 0.48434230603642564,
+        "lm": 0.48240691185340717,
+        "inertia": 7.897805395790808e-05,
+        "friction": 0.00012091247611575291,
+        "pole_pairs": 1
+      },
+      "measurement_covariance": [
+        [
+          9.695663569267623e-05,
+          -2.2963360022406402e-06
+        ],
+        [
+          -2.2963360022406402e-06,
+          0.00010036446752812216
+        ]
+      ]
+    },
+    {
+      "seed": 73200,
+      "method": "coherence_load_gate",
+      "scenario": "reversal",
+      "duration_s": 2.5,
+      "parameter_span": 0.05,
+      "completed_steps": 25000,
+      "failure": null,
+      "tracking_mae_rad_s": 2.6890909060157275,
+      "estimation_mae_rad_s": 0.11781368910968872,
+      "peak_current_a": 1.3073295072523252,
+      "final_speed_rad_s": -149.98026682331374,
+      "final_estimated_speed_rad_s": -150.16548758444054,
+      "mean_nis": 2.0371841407770237,
+      "steady_tracking_mae_rad_s": 0.3827641516408276,
+      "minimum_speed_after_load_rad_s": 135.517474198917,
+      "steady_torque_std_nm": 0.000762446485521082,
+      "steady_current_std_a": 0.0018944904858156028,
+      "gate_active_fraction": 0.00804,
+      "load_start_s": 1.1911845702115087,
+      "load_level_nm": 0.29652219083117426,
+      "controller": {
+        "flux_reference": 0.35,
+        "current_bandwidth": 400.0,
+        "speed_bandwidth": 20.0,
+        "torque_limit": 1.1,
+        "current_limit": 2.8,
+        "preflux_s": 0.25,
+        "load_feedforward": true
+      },
+      "actual_parameters": {
+        "rs": 7.902174491784522,
+        "rr": 20.746753740927797,
+        "ls": 0.4848975835206992,
+        "lr": 0.48434230603642564,
+        "lm": 0.48240691185340717,
+        "inertia": 7.897805395790808e-05,
+        "friction": 0.00012091247611575291,
+        "pole_pairs": 1
+      },
+      "measurement_covariance": [
+        [
+          9.695663569267623e-05,
+          -2.2963360022406402e-06
+        ],
+        [
+          -2.2963360022406402e-06,
+          0.00010036446752812216
+        ]
+      ]
+    },
+    {
+      "seed": 73200,
+      "method": "energy_load_gate",
+      "scenario": "reversal",
+      "duration_s": 2.5,
+      "parameter_span": 0.05,
+      "completed_steps": 25000,
+      "failure": null,
+      "tracking_mae_rad_s": 2.712968191212188,
+      "estimation_mae_rad_s": 0.12069700778823209,
+      "peak_current_a": 1.3442367969361204,
+      "final_speed_rad_s": -149.98066198225138,
+      "final_estimated_speed_rad_s": -150.16561012735247,
+      "mean_nis": 2.0702368098823594,
+      "steady_tracking_mae_rad_s": 0.382643819959739,
+      "minimum_speed_after_load_rad_s": 134.087645262614,
+      "steady_torque_std_nm": 0.000762834484406651,
+      "steady_current_std_a": 0.0018950689107441498,
+      "gate_active_fraction": 0.00624,
+      "load_start_s": 1.1911845702115087,
+      "load_level_nm": 0.29652219083117426,
+      "controller": {
+        "flux_reference": 0.35,
+        "current_bandwidth": 400.0,
+        "speed_bandwidth": 20.0,
+        "torque_limit": 1.1,
+        "current_limit": 2.8,
+        "preflux_s": 0.25,
+        "load_feedforward": true
+      },
+      "actual_parameters": {
+        "rs": 7.902174491784522,
+        "rr": 20.746753740927797,
+        "ls": 0.4848975835206992,
+        "lr": 0.48434230603642564,
+        "lm": 0.48240691185340717,
+        "inertia": 7.897805395790808e-05,
+        "friction": 0.00012091247611575291,
+        "pole_pairs": 1
+      },
+      "measurement_covariance": [
+        [
+          9.695663569267623e-05,
+          -2.2963360022406402e-06
+        ],
+        [
+          -2.2963360022406402e-06,
+          0.00010036446752812216
+        ]
+      ]
+    },
+    {
+      "seed": 73201,
+      "method": "full_covariance_ekf",
+      "scenario": "reversal",
+      "duration_s": 2.5,
+      "parameter_span": 0.05,
+      "completed_steps": 25000,
+      "failure": null,
+      "tracking_mae_rad_s": 8.752681744911001,
+      "estimation_mae_rad_s": 0.9808780240084656,
+      "peak_current_a": 1.0308235898207407,
+      "final_speed_rad_s": -149.33179469682773,
+      "final_estimated_speed_rad_s": -150.2373856148786,
+      "mean_nis": 3.560590208455375,
+      "steady_tracking_mae_rad_s": 0.5353253263179727,
+      "minimum_speed_after_load_rad_s": 74.40589908597802,
+      "steady_torque_std_nm": 0.0009795883707022178,
+      "steady_current_std_a": 0.002023690970727952,
+      "gate_active_fraction": 0.0,
+      "load_start_s": 0.9689000276592051,
+      "load_level_nm": 0.32531948252692267,
+      "controller": {
+        "flux_reference": 0.35,
+        "current_bandwidth": 400.0,
+        "speed_bandwidth": 20.0,
+        "torque_limit": 1.1,
+        "current_limit": 2.8,
+        "preflux_s": 0.25,
+        "load_feedforward": false
+      },
+      "actual_parameters": {
+        "rs": 8.036115101862766,
+        "rr": 20.184054013000484,
+        "ls": 0.4848975835206992,
+        "lr": 0.48434230603642564,
+        "lm": 0.48240691185340717,
+        "inertia": 7.413565115978607e-05,
+        "friction": 0.00012234942382924376,
+        "pole_pairs": 1
+      },
+      "measurement_covariance": [
+        [
+          9.695663569267623e-05,
+          -2.2963360022406402e-06
+        ],
+        [
+          -2.2963360022406402e-06,
+          0.00010036446752812216
+        ]
+      ]
+    },
+    {
+      "seed": 73201,
+      "method": "full_covariance_load_ff",
+      "scenario": "reversal",
+      "duration_s": 2.5,
+      "parameter_span": 0.05,
+      "completed_steps": 25000,
+      "failure": null,
+      "tracking_mae_rad_s": 4.275997643703859,
+      "estimation_mae_rad_s": 0.9573145665601841,
+      "peak_current_a": 1.0783668001441997,
+      "final_speed_rad_s": -149.12887497214118,
+      "final_estimated_speed_rad_s": -150.1013305520442,
+      "mean_nis": 3.54258259158432,
+      "steady_tracking_mae_rad_s": 0.5821858330108063,
+      "minimum_speed_after_load_rad_s": 115.41608729142155,
+      "steady_torque_std_nm": 0.0007323489602585064,
+      "steady_current_std_a": 0.0018434517010010125,
+      "gate_active_fraction": 0.0,
+      "load_start_s": 0.9689000276592051,
+      "load_level_nm": 0.32531948252692267,
+      "controller": {
+        "flux_reference": 0.35,
+        "current_bandwidth": 400.0,
+        "speed_bandwidth": 20.0,
+        "torque_limit": 1.1,
+        "current_limit": 2.8,
+        "preflux_s": 0.25,
+        "load_feedforward": true
+      },
+      "actual_parameters": {
+        "rs": 8.036115101862766,
+        "rr": 20.184054013000484,
+        "ls": 0.4848975835206992,
+        "lr": 0.48434230603642564,
+        "lm": 0.48240691185340717,
+        "inertia": 7.413565115978607e-05,
+        "friction": 0.00012234942382924376,
+        "pole_pairs": 1
+      },
+      "measurement_covariance": [
+        [
+          9.695663569267623e-05,
+          -2.2963360022406402e-06
+        ],
+        [
+          -2.2963360022406402e-06,
+          0.00010036446752812216
+        ]
+      ]
+    },
+    {
+      "seed": 73201,
+      "method": "fixed_load_q_001",
+      "scenario": "reversal",
+      "duration_s": 2.5,
+      "parameter_span": 0.05,
+      "completed_steps": 25000,
+      "failure": null,
+      "tracking_mae_rad_s": 3.1509301149976636,
+      "estimation_mae_rad_s": 0.775686758100089,
+      "peak_current_a": 1.0991888070388192,
+      "final_speed_rad_s": -148.961671194916,
+      "final_estimated_speed_rad_s": -150.01937179373525,
+      "mean_nis": 2.0723530030372626,
+      "steady_tracking_mae_rad_s": 0.5760473746123633,
+      "minimum_speed_after_load_rad_s": 135.1650239387714,
+      "steady_torque_std_nm": 0.0026532545613866267,
+      "steady_current_std_a": 0.0035106084842339443,
+      "gate_active_fraction": 0.0,
+      "load_start_s": 0.9689000276592051,
+      "load_level_nm": 0.32531948252692267,
+      "controller": {
+        "flux_reference": 0.35,
+        "current_bandwidth": 400.0,
+        "speed_bandwidth": 20.0,
+        "torque_limit": 1.1,
+        "current_limit": 2.8,
+        "preflux_s": 0.25,
+        "load_feedforward": true
+      },
+      "actual_parameters": {
+        "rs": 8.036115101862766,
+        "rr": 20.184054013000484,
+        "ls": 0.4848975835206992,
+        "lr": 0.48434230603642564,
+        "lm": 0.48240691185340717,
+        "inertia": 7.413565115978607e-05,
+        "friction": 0.00012234942382924376,
+        "pole_pairs": 1
+      },
+      "measurement_covariance": [
+        [
+          9.695663569267623e-05,
+          -2.2963360022406402e-06
+        ],
+        [
+          -2.2963360022406402e-06,
+          0.00010036446752812216
+        ]
+      ]
+    },
+    {
+      "seed": 73201,
+      "method": "fixed_load_q_01",
+      "scenario": "reversal",
+      "duration_s": 2.5,
+      "parameter_span": 0.05,
+      "completed_steps": 25000,
+      "failure": null,
+      "tracking_mae_rad_s": 2.9960056605731857,
+      "estimation_mae_rad_s": 0.767670168700002,
+      "peak_current_a": 1.2388491274407971,
+      "final_speed_rad_s": -148.87390414240315,
+      "final_estimated_speed_rad_s": -149.92382563661616,
+      "mean_nis": 1.9996322071722183,
+      "steady_tracking_mae_rad_s": 0.5785749266836564,
+      "minimum_speed_after_load_rad_s": 139.29986766506985,
+      "steady_torque_std_nm": 0.006317411063284962,
+      "steady_current_std_a": 0.00815506711689187,
+      "gate_active_fraction": 0.0,
+      "load_start_s": 0.9689000276592051,
+      "load_level_nm": 0.32531948252692267,
+      "controller": {
+        "flux_reference": 0.35,
+        "current_bandwidth": 400.0,
+        "speed_bandwidth": 20.0,
+        "torque_limit": 1.1,
+        "current_limit": 2.8,
+        "preflux_s": 0.25,
+        "load_feedforward": true
+      },
+      "actual_parameters": {
+        "rs": 8.036115101862766,
+        "rr": 20.184054013000484,
+        "ls": 0.4848975835206992,
+        "lr": 0.48434230603642564,
+        "lm": 0.48240691185340717,
+        "inertia": 7.413565115978607e-05,
+        "friction": 0.00012234942382924376,
+        "pole_pairs": 1
+      },
+      "measurement_covariance": [
+        [
+          9.695663569267623e-05,
+          -2.2963360022406402e-06
+        ],
+        [
+          -2.2963360022406402e-06,
+          0.00010036446752812216
+        ]
+      ]
+    },
+    {
+      "seed": 73201,
+      "method": "coherence_load_gate",
+      "scenario": "reversal",
+      "duration_s": 2.5,
+      "parameter_span": 0.05,
+      "completed_steps": 25000,
+      "failure": null,
+      "tracking_mae_rad_s": 3.0742651800289176,
+      "estimation_mae_rad_s": 0.8259418931465169,
+      "peak_current_a": 1.4408543029350787,
+      "final_speed_rad_s": -149.1216999150784,
+      "final_estimated_speed_rad_s": -150.11120678900667,
+      "mean_nis": 2.1001524431884873,
+      "steady_tracking_mae_rad_s": 0.5810552446612329,
+      "minimum_speed_after_load_rad_s": 134.8997364191606,
+      "steady_torque_std_nm": 0.0007348330285269479,
+      "steady_current_std_a": 0.0018356112780435441,
+      "gate_active_fraction": 0.01328,
+      "load_start_s": 0.9689000276592051,
+      "load_level_nm": 0.32531948252692267,
+      "controller": {
+        "flux_reference": 0.35,
+        "current_bandwidth": 400.0,
+        "speed_bandwidth": 20.0,
+        "torque_limit": 1.1,
+        "current_limit": 2.8,
+        "preflux_s": 0.25,
+        "load_feedforward": true
+      },
+      "actual_parameters": {
+        "rs": 8.036115101862766,
+        "rr": 20.184054013000484,
+        "ls": 0.4848975835206992,
+        "lr": 0.48434230603642564,
+        "lm": 0.48240691185340717,
+        "inertia": 7.413565115978607e-05,
+        "friction": 0.00012234942382924376,
+        "pole_pairs": 1
+      },
+      "measurement_covariance": [
+        [
+          9.695663569267623e-05,
+          -2.2963360022406402e-06
+        ],
+        [
+          -2.2963360022406402e-06,
+          0.00010036446752812216
+        ]
+      ]
+    },
+    {
+      "seed": 73201,
+      "method": "energy_load_gate",
+      "scenario": "reversal",
+      "duration_s": 2.5,
+      "parameter_span": 0.05,
+      "completed_steps": 25000,
+      "failure": null,
+      "tracking_mae_rad_s": 3.1003799055536003,
+      "estimation_mae_rad_s": 0.826604586691167,
+      "peak_current_a": 1.4782787373343265,
+      "final_speed_rad_s": -149.1218666711605,
+      "final_estimated_speed_rad_s": -150.11108045658546,
+      "mean_nis": 2.136217886340202,
+      "steady_tracking_mae_rad_s": 0.5814187942893753,
+      "minimum_speed_after_load_rad_s": 133.50059856017077,
+      "steady_torque_std_nm": 0.0007355088884774038,
+      "steady_current_std_a": 0.0018362287737295284,
+      "gate_active_fraction": 0.00632,
+      "load_start_s": 0.9689000276592051,
+      "load_level_nm": 0.32531948252692267,
+      "controller": {
+        "flux_reference": 0.35,
+        "current_bandwidth": 400.0,
+        "speed_bandwidth": 20.0,
+        "torque_limit": 1.1,
+        "current_limit": 2.8,
+        "preflux_s": 0.25,
+        "load_feedforward": true
+      },
+      "actual_parameters": {
+        "rs": 8.036115101862766,
+        "rr": 20.184054013000484,
+        "ls": 0.4848975835206992,
+        "lr": 0.48434230603642564,
+        "lm": 0.48240691185340717,
+        "inertia": 7.413565115978607e-05,
+        "friction": 0.00012234942382924376,
+        "pole_pairs": 1
+      },
+      "measurement_covariance": [
+        [
+          9.695663569267623e-05,
+          -2.2963360022406402e-06
+        ],
+        [
+          -2.2963360022406402e-06,
+          0.00010036446752812216
+        ]
+      ]
+    }
+  ],
+  "source_sha256": {
+    "C:\\mic_theory\\control\\current_only_induction_ekf.py": "ba16e37da2dc061068fd684a1e3c094f6577321a019849c2b1fbae7f9b2d5afc",
+    "C:\\mic_theory\\control\\current_only_speed_foc.py": "5d49f6966ed35f73f4a1ccb652c76020f45ef37ca43de68ec5552ced94f9b698",
+    "C:\\mic_theory\\control\\innovation_load_gate.py": "cc592785fb1b3c982033b87c4dbab9641634faca0817a2a8f022833d55ac0190",
+    "C:\\mic_theory\\tools\\study_current_only_speed_loop.py": "d633306a71cb04c665fc93f9679ffa37c00de906d6cb72daaf11e938f62fded7",
+    "C:\\mic_theory\\config\\env.py": "d1a6e106e0838f75bebc99783c9ffce76ff97acef60687dbb94b5bdc03c4d400",
+    "C:\\mic_practice\\research\\mic_ai_theory\\snh_pwm\\source\\models\\induction_motor_current_flux_rk4.py": "943956c0d62f2f382ac25e4728b97a1a7411cf7972e1fa309778b518a47e1dfa"
+  }
+}

@@ -1,0 +1,1378 @@
+{
+  "result_sha256": "be48d329fdd740c1f6757cbbeb0688e878aeefd7875a16fa4ea39d1a6b8c09a4",
+  "trials": 960,
+  "seed_clusters": 20,
+  "scenarios": [
+    "anisotropic_noise",
+    "low_speed",
+    "resistance_error",
+    "reversal",
+    "startup_load",
+    "very_low_speed"
+  ],
+  "summary": [
+    {
+      "scenario": "all",
+      "method": "full_covariance_ekf",
+      "tracking_mae_rad_s": 7.9550985502803275,
+      "estimation_mae_rad_s": 1.311427787784537,
+      "peak_current_a": 1.0400208071539538,
+      "steady_torque_std_nm": 0.0007549645482482114,
+      "steady_current_std_a": 0.0018338099593085708,
+      "gate_active_fraction": 0.0
+    },
+    {
+      "scenario": "all",
+      "method": "full_covariance_load_ff",
+      "tracking_mae_rad_s": 2.788454133802624,
+      "estimation_mae_rad_s": 1.2399914263942724,
+      "peak_current_a": 1.0898823343746207,
+      "steady_torque_std_nm": 0.0005126651855437497,
+      "steady_current_std_a": 0.0018066216557034586,
+      "gate_active_fraction": 0.0
+    },
+    {
+      "scenario": "all",
+      "method": "fixed_load_q_0001",
+      "tracking_mae_rad_s": 2.0739916209368787,
+      "estimation_mae_rad_s": 1.1418670898896968,
+      "peak_current_a": 1.0688871945060077,
+      "steady_torque_std_nm": 0.0009322846967473834,
+      "steady_current_std_a": 0.002257572846620732,
+      "gate_active_fraction": 0.0
+    },
+    {
+      "scenario": "all",
+      "method": "fixed_load_q_001",
+      "tracking_mae_rad_s": 1.8457398064819577,
+      "estimation_mae_rad_s": 1.1571074138320816,
+      "peak_current_a": 1.0917400497423593,
+      "steady_torque_std_nm": 0.0030863874925518065,
+      "steady_current_std_a": 0.005245339924627077,
+      "gate_active_fraction": 0.0
+    },
+    {
+      "scenario": "all",
+      "method": "fixed_load_q_01",
+      "tracking_mae_rad_s": 1.7682054064385693,
+      "estimation_mae_rad_s": 1.1781633498821782,
+      "peak_current_a": 1.198989096721445,
+      "steady_torque_std_nm": 0.007527172932912623,
+      "steady_current_std_a": 0.012625410535045508,
+      "gate_active_fraction": 0.0
+    },
+    {
+      "scenario": "all",
+      "method": "coherence_load_gate",
+      "tracking_mae_rad_s": 1.7886307356463567,
+      "estimation_mae_rad_s": 1.18049653617776,
+      "peak_current_a": 1.3712906816706565,
+      "steady_torque_std_nm": 0.002923228350202319,
+      "steady_current_std_a": 0.005451321883740586,
+      "gate_active_fraction": 0.2078163333333333
+    },
+    {
+      "scenario": "all",
+      "method": "energy_load_gate",
+      "tracking_mae_rad_s": 1.6901542340538462,
+      "estimation_mae_rad_s": 1.07849819659105,
+      "peak_current_a": 1.420728795544445,
+      "steady_torque_std_nm": 0.0007304525290614968,
+      "steady_current_std_a": 0.0021188033766535424,
+      "gate_active_fraction": 0.014519666666666669
+    },
+    {
+      "scenario": "all",
+      "method": "energy_bounded_gate",
+      "tracking_mae_rad_s": 1.8555394945435288,
+      "estimation_mae_rad_s": 1.094080901755009,
+      "peak_current_a": 1.1878097419754177,
+      "steady_torque_std_nm": 0.0006641054981284095,
+      "steady_current_std_a": 0.0020093587673298235,
+      "gate_active_fraction": 0.015193333333333333
+    },
+    {
+      "scenario": "anisotropic_noise",
+      "method": "full_covariance_ekf",
+      "tracking_mae_rad_s": 7.592832002983168,
+      "estimation_mae_rad_s": 1.1874668374094821,
+      "peak_current_a": 1.0461498649477377,
+      "steady_torque_std_nm": 0.0007994535905445219,
+      "steady_current_std_a": 0.0018646579487136023,
+      "gate_active_fraction": 0.0
+    },
+    {
+      "scenario": "anisotropic_noise",
+      "method": "full_covariance_load_ff",
+      "tracking_mae_rad_s": 2.497174236152493,
+      "estimation_mae_rad_s": 1.1797513741539125,
+      "peak_current_a": 1.1143706628291414,
+      "steady_torque_std_nm": 0.0005603562512019961,
+      "steady_current_std_a": 0.00199926315781494,
+      "gate_active_fraction": 0.0
+    },
+    {
+      "scenario": "anisotropic_noise",
+      "method": "fixed_load_q_0001",
+      "tracking_mae_rad_s": 1.7787531996302755,
+      "estimation_mae_rad_s": 1.002763533904516,
+      "peak_current_a": 1.0940301375750026,
+      "steady_torque_std_nm": 0.0011700514082204024,
+      "steady_current_std_a": 0.0030039293857515364,
+      "gate_active_fraction": 0.0
+    },
+    {
+      "scenario": "anisotropic_noise",
+      "method": "fixed_load_q_001",
+      "tracking_mae_rad_s": 1.450246636252169,
+      "estimation_mae_rad_s": 0.9473124634313859,
+      "peak_current_a": 1.115272150515734,
+      "steady_torque_std_nm": 0.0038459970109718184,
+      "steady_current_std_a": 0.007176466471193933,
+      "gate_active_fraction": 0.0
+    },
+    {
+      "scenario": "anisotropic_noise",
+      "method": "fixed_load_q_01",
+      "tracking_mae_rad_s": 1.3031823424996718,
+      "estimation_mae_rad_s": 0.9515889693830634,
+      "peak_current_a": 1.211213791220701,
+      "steady_torque_std_nm": 0.009739606403569563,
+      "steady_current_std_a": 0.01787663996950336,
+      "gate_active_fraction": 0.0
+    },
+    {
+      "scenario": "anisotropic_noise",
+      "method": "coherence_load_gate",
+      "tracking_mae_rad_s": 1.3176589569667054,
+      "estimation_mae_rad_s": 0.9436259174396129,
+      "peak_current_a": 1.4148927054604452,
+      "steady_torque_std_nm": 0.0008358294501746433,
+      "steady_current_std_a": 0.002385884094292479,
+      "gate_active_fraction": 0.015414
+    },
+    {
+      "scenario": "anisotropic_noise",
+      "method": "energy_load_gate",
+      "tracking_mae_rad_s": 1.3377054579748688,
+      "estimation_mae_rad_s": 0.9526968781764882,
+      "peak_current_a": 1.460397392621946,
+      "steady_torque_std_nm": 0.0005612788592470263,
+      "steady_current_std_a": 0.0020009753193470656,
+      "gate_active_fraction": 0.0065060000000000005
+    },
+    {
+      "scenario": "anisotropic_noise",
+      "method": "energy_bounded_gate",
+      "tracking_mae_rad_s": 1.5466959414873234,
+      "estimation_mae_rad_s": 0.9845884869896674,
+      "peak_current_a": 1.2435716530445977,
+      "steady_torque_std_nm": 0.0005611591029267883,
+      "steady_current_std_a": 0.0020012343840208916,
+      "gate_active_fraction": 0.008373999999999998
+    },
+    {
+      "scenario": "low_speed",
+      "method": "full_covariance_ekf",
+      "tracking_mae_rad_s": 7.438993998184754,
+      "estimation_mae_rad_s": 1.237068874421226,
+      "peak_current_a": 1.0308092754911664,
+      "steady_torque_std_nm": 0.0006446019921940228,
+      "steady_current_std_a": 0.001691098831905588,
+      "gate_active_fraction": 0.0
+    },
+    {
+      "scenario": "low_speed",
+      "method": "full_covariance_load_ff",
+      "tracking_mae_rad_s": 2.281533106440065,
+      "estimation_mae_rad_s": 1.1379831867193146,
+      "peak_current_a": 1.0630389744307855,
+      "steady_torque_std_nm": 0.0004513951812209442,
+      "steady_current_std_a": 0.0016982227064836486,
+      "gate_active_fraction": 0.0
+    },
+    {
+      "scenario": "low_speed",
+      "method": "fixed_load_q_0001",
+      "tracking_mae_rad_s": 1.4786118542436282,
+      "estimation_mae_rad_s": 0.9756231571280651,
+      "peak_current_a": 1.0451325291263451,
+      "steady_torque_std_nm": 0.0009215404526828463,
+      "steady_current_std_a": 0.0020690581433726375,
+      "gate_active_fraction": 0.0
+    },
+    {
+      "scenario": "low_speed",
+      "method": "fixed_load_q_001",
+      "tracking_mae_rad_s": 1.1803510238698203,
+      "estimation_mae_rad_s": 0.9462094857605553,
+      "peak_current_a": 1.0869491915400835,
+      "steady_torque_std_nm": 0.0030601589792008865,
+      "steady_current_std_a": 0.004963259923583992,
+      "gate_active_fraction": 0.0
+    },
+    {
+      "scenario": "low_speed",
+      "method": "fixed_load_q_01",
+      "tracking_mae_rad_s": 1.0609213109747313,
+      "estimation_mae_rad_s": 0.9450789823974528,
+      "peak_current_a": 1.2090761439953899,
+      "steady_torque_std_nm": 0.007546979425122113,
+      "steady_current_std_a": 0.012327540155166874,
+      "gate_active_fraction": 0.0
+    },
+    {
+      "scenario": "low_speed",
+      "method": "coherence_load_gate",
+      "tracking_mae_rad_s": 1.0808812193906276,
+      "estimation_mae_rad_s": 0.955369265054715,
+      "peak_current_a": 1.4036293784203668,
+      "steady_torque_std_nm": 0.0041450784719989225,
+      "steady_current_std_a": 0.007173168242082487,
+      "gate_active_fraction": 0.261688
+    },
+    {
+      "scenario": "low_speed",
+      "method": "energy_load_gate",
+      "tracking_mae_rad_s": 1.083411457160822,
+      "estimation_mae_rad_s": 0.9470323431223925,
+      "peak_current_a": 1.4440753314239827,
+      "steady_torque_std_nm": 0.0004521305648867752,
+      "steady_current_std_a": 0.0017005809243406899,
+      "gate_active_fraction": 0.0063019999999999994
+    },
+    {
+      "scenario": "low_speed",
+      "method": "energy_bounded_gate",
+      "tracking_mae_rad_s": 1.265583473543974,
+      "estimation_mae_rad_s": 0.9656701316425714,
+      "peak_current_a": 1.1885384934622256,
+      "steady_torque_std_nm": 0.00045205321509872936,
+      "steady_current_std_a": 0.0017003515101140995,
+      "gate_active_fraction": 0.00766
+    },
+    {
+      "scenario": "resistance_error",
+      "method": "full_covariance_ekf",
+      "tracking_mae_rad_s": 8.36657623137355,
+      "estimation_mae_rad_s": 1.5781520752645095,
+      "peak_current_a": 1.0496037737158712,
+      "steady_torque_std_nm": 0.000666797656088529,
+      "steady_current_std_a": 0.0017078605683234858,
+      "gate_active_fraction": 0.0
+    },
+    {
+      "scenario": "resistance_error",
+      "method": "full_covariance_load_ff",
+      "tracking_mae_rad_s": 2.7653217025279218,
+      "estimation_mae_rad_s": 1.5300167766422443,
+      "peak_current_a": 1.0987752850275654,
+      "steady_torque_std_nm": 0.00037453891488987816,
+      "steady_current_std_a": 0.0017329788519346331,
+      "gate_active_fraction": 0.0
+    },
+    {
+      "scenario": "resistance_error",
+      "method": "fixed_load_q_0001",
+      "tracking_mae_rad_s": 2.2087892006512964,
+      "estimation_mae_rad_s": 1.6185495713111977,
+      "peak_current_a": 1.0665438753666465,
+      "steady_torque_std_nm": 0.0007505527358694903,
+      "steady_current_std_a": 0.002230853982360696,
+      "gate_active_fraction": 0.0
+    },
+    {
+      "scenario": "resistance_error",
+      "method": "fixed_load_q_001",
+      "tracking_mae_rad_s": 2.392186387282032,
+      "estimation_mae_rad_s": 1.8860015172145395,
+      "peak_current_a": 1.043196523437253,
+      "steady_torque_std_nm": 0.0026300388129540378,
+      "steady_current_std_a": 0.004993279626674946,
+      "gate_active_fraction": 0.0
+    },
+    {
+      "scenario": "resistance_error",
+      "method": "fixed_load_q_01",
+      "tracking_mae_rad_s": 2.561171306294167,
+      "estimation_mae_rad_s": 2.00368975776559,
+      "peak_current_a": 1.0728219010389786,
+      "steady_torque_std_nm": 0.005730387829128895,
+      "steady_current_std_a": 0.010390332913541026,
+      "gate_active_fraction": 0.0
+    },
+    {
+      "scenario": "resistance_error",
+      "method": "coherence_load_gate",
+      "tracking_mae_rad_s": 2.5811122543182115,
+      "estimation_mae_rad_s": 2.026678869392046,
+      "peak_current_a": 1.2109815475636667,
+      "steady_torque_std_nm": 0.005742000037277274,
+      "steady_current_std_a": 0.0104123971168846,
+      "gate_active_fraction": 0.559656
+    },
+    {
+      "scenario": "resistance_error",
+      "method": "energy_load_gate",
+      "tracking_mae_rad_s": 1.9767909321155384,
+      "estimation_mae_rad_s": 1.4488708777969095,
+      "peak_current_a": 1.2435615795805073,
+      "steady_torque_std_nm": 0.0016814666091309108,
+      "steady_current_std_a": 0.0036100563456350375,
+      "gate_active_fraction": 0.05538599999999999
+    },
+    {
+      "scenario": "resistance_error",
+      "method": "energy_bounded_gate",
+      "tracking_mae_rad_s": 2.0326593957814545,
+      "estimation_mae_rad_s": 1.432049789754008,
+      "peak_current_a": 1.0940924816412043,
+      "steady_torque_std_nm": 0.0012833301473745087,
+      "steady_current_std_a": 0.0029524139521001033,
+      "gate_active_fraction": 0.051902000000000004
+    },
+    {
+      "scenario": "reversal",
+      "method": "full_covariance_ekf",
+      "tracking_mae_rad_s": 9.036442825234094,
+      "estimation_mae_rad_s": 1.0691954263353374,
+      "peak_current_a": 1.046648406828141,
+      "steady_torque_std_nm": 0.0010344477528045262,
+      "steady_current_std_a": 0.002165198886150066,
+      "gate_active_fraction": 0.0
+    },
+    {
+      "scenario": "reversal",
+      "method": "full_covariance_load_ff",
+      "tracking_mae_rad_s": 4.198488518574625,
+      "estimation_mae_rad_s": 1.0634854668166371,
+      "peak_current_a": 1.0995704395707517,
+      "steady_torque_std_nm": 0.0007628490651507079,
+      "steady_current_std_a": 0.0018280193050732696,
+      "gate_active_fraction": 0.0
+    },
+    {
+      "scenario": "reversal",
+      "method": "fixed_load_q_0001",
+      "tracking_mae_rad_s": 3.4219233879815816,
+      "estimation_mae_rad_s": 0.92992810292897,
+      "peak_current_a": 1.0741741469129489,
+      "steady_torque_std_nm": 0.0009481528071855173,
+      "steady_current_std_a": 0.0018010773922165816,
+      "gate_active_fraction": 0.0
+    },
+    {
+      "scenario": "reversal",
+      "method": "fixed_load_q_001",
+      "tracking_mae_rad_s": 3.0965590106788357,
+      "estimation_mae_rad_s": 0.8948777175601833,
+      "peak_current_a": 1.1061762845865066,
+      "steady_torque_std_nm": 0.002828474916058192,
+      "steady_current_std_a": 0.0038156685081176126,
+      "gate_active_fraction": 0.0
+    },
+    {
+      "scenario": "reversal",
+      "method": "fixed_load_q_01",
+      "tracking_mae_rad_s": 2.9660545517135932,
+      "estimation_mae_rad_s": 0.899036149022232,
+      "peak_current_a": 1.2475899280162566,
+      "steady_torque_std_nm": 0.0069507946837548155,
+      "steady_current_std_a": 0.009279055034140993,
+      "gate_active_fraction": 0.0
+    },
+    {
+      "scenario": "reversal",
+      "method": "coherence_load_gate",
+      "tracking_mae_rad_s": 2.9934845651105118,
+      "estimation_mae_rad_s": 0.8875886969081496,
+      "peak_current_a": 1.4307420120917764,
+      "steady_torque_std_nm": 0.001102819732396141,
+      "steady_current_std_a": 0.002229712700207169,
+      "gate_active_fraction": 0.06185
+    },
+    {
+      "scenario": "reversal",
+      "method": "energy_load_gate",
+      "tracking_mae_rad_s": 2.997254967485964,
+      "estimation_mae_rad_s": 0.8823688595584563,
+      "peak_current_a": 1.4691128788107402,
+      "steady_torque_std_nm": 0.0007614968505769068,
+      "steady_current_std_a": 0.001828054445165317,
+      "gate_active_fraction": 0.006298
+    },
+    {
+      "scenario": "reversal",
+      "method": "energy_bounded_gate",
+      "tracking_mae_rad_s": 3.1852340510020136,
+      "estimation_mae_rad_s": 0.9051249468273271,
+      "peak_current_a": 1.2035343320613479,
+      "steady_torque_std_nm": 0.0007617580203377465,
+      "steady_current_std_a": 0.00182812105582453,
+      "gate_active_fraction": 0.007776000000000001
+    },
+    {
+      "scenario": "startup_load",
+      "method": "full_covariance_ekf",
+      "tracking_mae_rad_s": 7.520675514385587,
+      "estimation_mae_rad_s": 1.1194548762963787,
+      "peak_current_a": 1.046648406828141,
+      "steady_torque_std_nm": 0.000709774946213359,
+      "steady_current_std_a": 0.0018784993037277032,
+      "gate_active_fraction": 0.0
+    },
+    {
+      "scenario": "startup_load",
+      "method": "full_covariance_load_ff",
+      "tracking_mae_rad_s": 2.484062734999454,
+      "estimation_mae_rad_s": 1.1104148395365907,
+      "peak_current_a": 1.0995704395707517,
+      "steady_torque_std_nm": 0.00041442500421062426,
+      "steady_current_std_a": 0.0019522411579616795,
+      "gate_active_fraction": 0.0
+    },
+    {
+      "scenario": "startup_load",
+      "method": "fixed_load_q_0001",
+      "tracking_mae_rad_s": 1.714762865214169,
+      "estimation_mae_rad_s": 0.9655390288389685,
+      "peak_current_a": 1.0741741469129489,
+      "steady_torque_std_nm": 0.0008662993120992169,
+      "steady_current_std_a": 0.0025282891640817117,
+      "gate_active_fraction": 0.0
+    },
+    {
+      "scenario": "startup_load",
+      "method": "fixed_load_q_001",
+      "tracking_mae_rad_s": 1.3908681918040606,
+      "estimation_mae_rad_s": 0.9227151898979384,
+      "peak_current_a": 1.1061762845865066,
+      "steady_torque_std_nm": 0.0030709900195352645,
+      "steady_current_std_a": 0.005708417902803368,
+      "gate_active_fraction": 0.0
+    },
+    {
+      "scenario": "startup_load",
+      "method": "fixed_load_q_01",
+      "tracking_mae_rad_s": 1.261251894155007,
+      "estimation_mae_rad_s": 0.9218054325574556,
+      "peak_current_a": 1.2475899280162566,
+      "steady_torque_std_nm": 0.0075576874875981585,
+      "steady_current_std_a": 0.013779217115375622,
+      "gate_active_fraction": 0.0
+    },
+    {
+      "scenario": "startup_load",
+      "method": "coherence_load_gate",
+      "tracking_mae_rad_s": 1.2920945327432718,
+      "estimation_mae_rad_s": 0.9246896077392094,
+      "peak_current_a": 1.4307420120917764,
+      "steady_torque_std_nm": 0.0009713006388561752,
+      "steady_current_std_a": 0.002694027442412193,
+      "gate_active_fraction": 0.018212
+    },
+    {
+      "scenario": "startup_load",
+      "method": "energy_load_gate",
+      "tracking_mae_rad_s": 1.3045556226336958,
+      "estimation_mae_rad_s": 0.9294751138676467,
+      "peak_current_a": 1.4691128788107402,
+      "steady_torque_std_nm": 0.00041330439168504456,
+      "steady_current_std_a": 0.001946334515161436,
+      "gate_active_fraction": 0.006298
+    },
+    {
+      "scenario": "startup_load",
+      "method": "energy_bounded_gate",
+      "tracking_mae_rad_s": 1.4892575324784025,
+      "estimation_mae_rad_s": 0.9521883707819901,
+      "peak_current_a": 1.2035343320613479,
+      "steady_torque_std_nm": 0.00041346840287159736,
+      "steady_current_std_a": 0.0019472087176954634,
+      "gate_active_fraction": 0.007776000000000001
+    },
+    {
+      "scenario": "very_low_speed",
+      "method": "full_covariance_ekf",
+      "tracking_mae_rad_s": 7.775070729520809,
+      "estimation_mae_rad_s": 1.6772286369802878,
+      "peak_current_a": 1.0202651151126654,
+      "steady_torque_std_nm": 0.0006747113516443104,
+      "steady_current_std_a": 0.0016955442170309778,
+      "gate_active_fraction": 0.0
+    },
+    {
+      "scenario": "very_low_speed",
+      "method": "full_covariance_load_ff",
+      "tracking_mae_rad_s": 2.504144504121185,
+      "estimation_mae_rad_s": 1.4182969144969346,
+      "peak_current_a": 1.0639682048187278,
+      "steady_torque_std_nm": 0.0005124266965883474,
+      "steady_current_std_a": 0.0016290047549525808,
+      "gate_active_fraction": 0.0
+    },
+    {
+      "scenario": "very_low_speed",
+      "method": "fixed_load_q_0001",
+      "tracking_mae_rad_s": 1.8411092179003208,
+      "estimation_mae_rad_s": 1.358799145226463,
+      "peak_current_a": 1.0592683311421527,
+      "steady_torque_std_nm": 0.0009371114644268274,
+      "steady_current_std_a": 0.0019122290119412302,
+      "gate_active_fraction": 0.0
+    },
+    {
+      "scenario": "very_low_speed",
+      "method": "fixed_load_q_001",
+      "tracking_mae_rad_s": 1.5642275890048292,
+      "estimation_mae_rad_s": 1.3455281091278866,
+      "peak_current_a": 1.0926698637880703,
+      "steady_torque_std_nm": 0.0030826652165906404,
+      "steady_current_std_a": 0.00481494711538861,
+      "gate_active_fraction": 0.0
+    },
+    {
+      "scenario": "very_low_speed",
+      "method": "fixed_load_q_01",
+      "tracking_mae_rad_s": 1.4566510329942457,
+      "estimation_mae_rad_s": 1.347780808167274,
+      "peak_current_a": 1.205642888041088,
+      "steady_torque_std_nm": 0.0076375817683021945,
+      "steady_current_std_a": 0.012099678022545173,
+      "gate_active_fraction": 0.0
+    },
+    {
+      "scenario": "very_low_speed",
+      "method": "coherence_load_gate",
+      "tracking_mae_rad_s": 1.4665528853488128,
+      "estimation_mae_rad_s": 1.3450268605328282,
+      "peak_current_a": 1.3367564343959075,
+      "steady_torque_std_nm": 0.0047423417705107565,
+      "steady_current_std_a": 0.007812741706564588,
+      "gate_active_fraction": 0.330078
+    },
+    {
+      "scenario": "very_low_speed",
+      "method": "energy_load_gate",
+      "tracking_mae_rad_s": 1.441206966952188,
+      "estimation_mae_rad_s": 1.3105451070244087,
+      "peak_current_a": 1.4381127120187536,
+      "steady_torque_std_nm": 0.0005130378988423168,
+      "steady_current_std_a": 0.0016268187102717077,
+      "gate_active_fraction": 0.006328
+    },
+    {
+      "scenario": "very_low_speed",
+      "method": "energy_bounded_gate",
+      "tracking_mae_rad_s": 1.6138065729680064,
+      "estimation_mae_rad_s": 1.3248636845344897,
+      "peak_current_a": 1.1935871595817835,
+      "steady_torque_std_nm": 0.0005128641001610872,
+      "steady_current_std_a": 0.0016268229842238534,
+      "gate_active_fraction": 0.007672
+    }
+  ],
+  "comparisons": [
+    {
+      "candidate": "coherence_load_gate",
+      "baseline": "full_covariance_load_ff",
+      "seed_clusters": 20,
+      "scenarios": [
+        "anisotropic_noise",
+        "low_speed",
+        "resistance_error",
+        "reversal",
+        "startup_load",
+        "very_low_speed"
+      ],
+      "metrics": {
+        "tracking_mae_rad_s": {
+          "candidate_mean": 1.7886307356463564,
+          "baseline_mean": 2.7884541338026234,
+          "ratio": 0.6414416912811814,
+          "ratio_ci95": [
+            0.6204106996499774,
+            0.6651958349676544
+          ],
+          "difference_ci95": [
+            -1.0694620043793126,
+            -0.9299176204853293
+          ]
+        },
+        "estimation_mae_rad_s": {
+          "candidate_mean": 1.1804965361777602,
+          "baseline_mean": 1.2399914263942722,
+          "ratio": 0.952019918081599,
+          "ratio_ci95": [
+            0.9270013513222342,
+            0.9777662222270518
+          ],
+          "difference_ci95": [
+            -0.094593886180405,
+            -0.026079351308384718
+          ]
+        },
+        "peak_current_a": {
+          "candidate_mean": 1.3712906816706567,
+          "baseline_mean": 1.0898823343746207,
+          "ratio": 1.2582006684762987,
+          "ratio_ci95": [
+            1.236389659634645,
+            1.282143029263721
+          ],
+          "difference_ci95": [
+            0.25514679151862174,
+            0.3095565252758505
+          ]
+        },
+        "steady_torque_std_nm": {
+          "candidate_mean": 0.0029232283502023185,
+          "baseline_mean": 0.0005126651855437496,
+          "ratio": 5.702022358124136,
+          "ratio_ci95": [
+            4.549305386292354,
+            6.85145549747522
+          ],
+          "difference_ci95": [
+            0.0018116534817594096,
+            0.0030190005136110846
+          ]
+        },
+        "steady_current_std_a": {
+          "candidate_mean": 0.005451321883740586,
+          "baseline_mean": 0.0018066216557034588,
+          "ratio": 3.017412011270263,
+          "ratio_ci95": [
+            2.511635793739334,
+            3.5261841217666174
+          ],
+          "difference_ci95": [
+            0.0027222875027541177,
+            0.004587934453276924
+          ]
+        }
+      }
+    },
+    {
+      "candidate": "coherence_load_gate",
+      "baseline": "fixed_load_q_001",
+      "seed_clusters": 20,
+      "scenarios": [
+        "anisotropic_noise",
+        "low_speed",
+        "resistance_error",
+        "reversal",
+        "startup_load",
+        "very_low_speed"
+      ],
+      "metrics": {
+        "tracking_mae_rad_s": {
+          "candidate_mean": 1.7886307356463564,
+          "baseline_mean": 1.8457398064819575,
+          "ratio": 0.9690589807755987,
+          "ratio_ci95": [
+            0.9576921724459281,
+            0.9807444477107329
+          ],
+          "difference_ci95": [
+            -0.0803595987073638,
+            -0.03538817857135435
+          ]
+        },
+        "estimation_mae_rad_s": {
+          "candidate_mean": 1.1804965361777602,
+          "baseline_mean": 1.1571074138320816,
+          "ratio": 1.0202134409183492,
+          "ratio_ci95": [
+            1.0061802903008268,
+            1.037477861862884
+          ],
+          "difference_ci95": [
+            0.007628755361647749,
+            0.03939220348720671
+          ]
+        },
+        "peak_current_a": {
+          "candidate_mean": 1.3712906816706567,
+          "baseline_mean": 1.0917400497423593,
+          "ratio": 1.2560597021188962,
+          "ratio_ci95": [
+            1.2418146484828942,
+            1.270738644862467
+          ],
+          "difference_ci95": [
+            0.25709781106276586,
+            0.30306440537355483
+          ]
+        },
+        "steady_torque_std_nm": {
+          "candidate_mean": 0.0029232283502023185,
+          "baseline_mean": 0.0030863874925518065,
+          "ratio": 0.947135885321195,
+          "ratio_ci95": [
+            0.7621164239530847,
+            1.1285760917214962
+          ],
+          "difference_ci95": [
+            -0.0007244916837102838,
+            0.00040320469838730247
+          ]
+        },
+        "steady_current_std_a": {
+          "candidate_mean": 0.005451321883740586,
+          "baseline_mean": 0.005245339924627076,
+          "ratio": 1.0392695158127725,
+          "ratio_ci95": [
+            0.8794694289291237,
+            1.1937328128648796
+          ],
+          "difference_ci95": [
+            -0.0006190560172617323,
+            0.0010396735463712318
+          ]
+        }
+      }
+    },
+    {
+      "candidate": "coherence_load_gate",
+      "baseline": "fixed_load_q_01",
+      "seed_clusters": 20,
+      "scenarios": [
+        "anisotropic_noise",
+        "low_speed",
+        "resistance_error",
+        "reversal",
+        "startup_load",
+        "very_low_speed"
+      ],
+      "metrics": {
+        "tracking_mae_rad_s": {
+          "candidate_mean": 1.7886307356463564,
+          "baseline_mean": 1.7682054064385693,
+          "ratio": 1.0115514459651647,
+          "ratio_ci95": [
+            1.000740666534269,
+            1.0230962376582222
+          ],
+          "difference_ci95": [
+            0.0013926959598519572,
+            0.03896019133235316
+          ]
+        },
+        "estimation_mae_rad_s": {
+          "candidate_mean": 1.1804965361777602,
+          "baseline_mean": 1.178163349882178,
+          "ratio": 1.0019803589169665,
+          "ratio_ci95": [
+            0.9873798649978537,
+            1.0180320465162482
+          ],
+          "difference_ci95": [
+            -0.015444666392604141,
+            0.020425739641830903
+          ]
+        },
+        "peak_current_a": {
+          "candidate_mean": 1.3712906816706567,
+          "baseline_mean": 1.1989890967214452,
+          "ratio": 1.143705714606045,
+          "ratio_ci95": [
+            1.1372082885055557,
+            1.150202583452435
+          ],
+          "difference_ci95": [
+            0.16108113322833895,
+            0.18395524816019204
+          ]
+        },
+        "steady_torque_std_nm": {
+          "candidate_mean": 0.0029232283502023185,
+          "baseline_mean": 0.007527172932912623,
+          "ratio": 0.38835674113723084,
+          "ratio_ci95": [
+            0.3137487240876868,
+            0.46209700617631655
+          ],
+          "difference_ci95": [
+            -0.005120413101100162,
+            -0.0040931371197904225
+          ]
+        },
+        "steady_current_std_a": {
+          "candidate_mean": 0.005451321883740586,
+          "baseline_mean": 0.012625410535045506,
+          "ratio": 0.4317738317188858,
+          "ratio_ci95": [
+            0.3663283151350684,
+            0.4946944190324205
+          ],
+          "difference_ci95": [
+            -0.007917103391683552,
+            -0.006452936299950943
+          ]
+        }
+      }
+    },
+    {
+      "candidate": "energy_load_gate",
+      "baseline": "full_covariance_load_ff",
+      "seed_clusters": 20,
+      "scenarios": [
+        "anisotropic_noise",
+        "low_speed",
+        "resistance_error",
+        "reversal",
+        "startup_load",
+        "very_low_speed"
+      ],
+      "metrics": {
+        "tracking_mae_rad_s": {
+          "candidate_mean": 1.6901542340538462,
+          "baseline_mean": 2.7884541338026234,
+          "ratio": 0.6061258865854027,
+          "ratio_ci95": [
+            0.5839246449224198,
+            0.6286629395005991
+          ],
+          "difference_ci95": [
+            -1.1764323217398198,
+            -1.0258990032648378
+          ]
+        },
+        "estimation_mae_rad_s": {
+          "candidate_mean": 1.0784981965910503,
+          "baseline_mean": 1.2399914263942722,
+          "ratio": 0.869762623865213,
+          "ratio_ci95": [
+            0.8439664149060814,
+            0.8912452735734947
+          ],
+          "difference_ci95": [
+            -0.19103849821036636,
+            -0.13339649319578548
+          ]
+        },
+        "peak_current_a": {
+          "candidate_mean": 1.4207287955444448,
+          "baseline_mean": 1.0898823343746207,
+          "ratio": 1.3035616329717512,
+          "ratio_ci95": [
+            1.2777790970053458,
+            1.3312783279416542
+          ],
+          "difference_ci95": [
+            0.2986081903017544,
+            0.3652324470431457
+          ]
+        },
+        "steady_torque_std_nm": {
+          "candidate_mean": 0.0007304525290614968,
+          "baseline_mean": 0.0005126651855437496,
+          "ratio": 1.4248139910002955,
+          "ratio_ci95": [
+            1.1066675676069453,
+            1.8314831165503518
+          ],
+          "difference_ci95": [
+            5.454522798808525e-05,
+            0.00042692495434806923
+          ]
+        },
+        "steady_current_std_a": {
+          "candidate_mean": 0.0021188033766535424,
+          "baseline_mean": 0.0018066216557034588,
+          "ratio": 1.1727986155621095,
+          "ratio_ci95": [
+            1.034813027376712,
+            1.3479724146686163
+          ],
+          "difference_ci95": [
+            6.262070245537129e-05,
+            0.0006249103491627829
+          ]
+        }
+      }
+    },
+    {
+      "candidate": "energy_load_gate",
+      "baseline": "fixed_load_q_001",
+      "seed_clusters": 20,
+      "scenarios": [
+        "anisotropic_noise",
+        "low_speed",
+        "resistance_error",
+        "reversal",
+        "startup_load",
+        "very_low_speed"
+      ],
+      "metrics": {
+        "tracking_mae_rad_s": {
+          "candidate_mean": 1.6901542340538462,
+          "baseline_mean": 1.8457398064819575,
+          "ratio": 0.9157055767656317,
+          "ratio_ci95": [
+            0.8883228786333472,
+            0.9452518047839925
+          ],
+          "difference_ci95": [
+            -0.21143484203948057,
+            -0.0987880932868428
+          ]
+        },
+        "estimation_mae_rad_s": {
+          "candidate_mean": 1.0784981965910503,
+          "baseline_mean": 1.1571074138320816,
+          "ratio": 0.9320640276768298,
+          "ratio_ci95": [
+            0.8953673393679681,
+            0.9685764824221571
+          ],
+          "difference_ci95": [
+            -0.12176836825691018,
+            -0.036134675298715294
+          ]
+        },
+        "peak_current_a": {
+          "candidate_mean": 1.4207287955444448,
+          "baseline_mean": 1.0917400497423593,
+          "ratio": 1.3013434799609338,
+          "ratio_ci95": [
+            1.2829127661259294,
+            1.3204998844058256
+          ],
+          "difference_ci95": [
+            0.300007458456682,
+            0.35947326566883464
+          ]
+        },
+        "steady_torque_std_nm": {
+          "candidate_mean": 0.0007304525290614968,
+          "baseline_mean": 0.0030863874925518065,
+          "ratio": 0.23666909317908202,
+          "ratio_ci95": [
+            0.18299044015616048,
+            0.3050794576642797
+          ],
+          "difference_ci95": [
+            -0.0025349740457148964,
+            -0.0021389459560076027
+          ]
+        },
+        "steady_current_std_a": {
+          "candidate_mean": 0.0021188033766535424,
+          "baseline_mean": 0.005245339924627076,
+          "ratio": 0.40394014632029424,
+          "ratio_ci95": [
+            0.35938829362310043,
+            0.4591498217848329
+          ],
+          "difference_ci95": [
+            -0.0033962579737938457,
+            -0.0028284808378111134
+          ]
+        }
+      }
+    },
+    {
+      "candidate": "energy_load_gate",
+      "baseline": "fixed_load_q_01",
+      "seed_clusters": 20,
+      "scenarios": [
+        "anisotropic_noise",
+        "low_speed",
+        "resistance_error",
+        "reversal",
+        "startup_load",
+        "very_low_speed"
+      ],
+      "metrics": {
+        "tracking_mae_rad_s": {
+          "candidate_mean": 1.6901542340538462,
+          "baseline_mean": 1.7682054064385693,
+          "ratio": 0.955858537644713,
+          "ratio_ci95": [
+            0.9266504590444388,
+            0.9889068406362702
+          ],
+          "difference_ci95": [
+            -0.13437600694718313,
+            -0.018959371415164263
+          ]
+        },
+        "estimation_mae_rad_s": {
+          "candidate_mean": 1.0784981965910503,
+          "baseline_mean": 1.178163349882178,
+          "ratio": 0.9154063370744857,
+          "ratio_ci95": [
+            0.8770093807177616,
+            0.9531162360773278
+          ],
+          "difference_ci95": [
+            -0.1447553624686523,
+            -0.05526117404011928
+          ]
+        },
+        "peak_current_a": {
+          "candidate_mean": 1.4207287955444448,
+          "baseline_mean": 1.1989890967214452,
+          "ratio": 1.1849388784512986,
+          "ratio_ci95": [
+            1.1770970744866012,
+            1.192822998698624
+          ],
+          "difference_ci95": [
+            0.20528843722827275,
+            0.23938577219597046
+          ]
+        },
+        "steady_torque_std_nm": {
+          "candidate_mean": 0.0007304525290614968,
+          "baseline_mean": 0.007527172932912623,
+          "ratio": 0.09704208147890256,
+          "ratio_ci95": [
+            0.07454011925470742,
+            0.12576991718820207
+          ],
+          "difference_ci95": [
+            -0.007127005399236664,
+            -0.006467570676553954
+          ]
+        },
+        "steady_current_std_a": {
+          "candidate_mean": 0.0021188033766535424,
+          "baseline_mean": 0.012625410535045506,
+          "ratio": 0.16782055290575987,
+          "ratio_ci95": [
+            0.14823142419743474,
+            0.19191621595430133
+          ],
+          "difference_ci95": [
+            -0.011088940490001054,
+            -0.009953247692812774
+          ]
+        }
+      }
+    },
+    {
+      "candidate": "energy_bounded_gate",
+      "baseline": "full_covariance_load_ff",
+      "seed_clusters": 20,
+      "scenarios": [
+        "anisotropic_noise",
+        "low_speed",
+        "resistance_error",
+        "reversal",
+        "startup_load",
+        "very_low_speed"
+      ],
+      "metrics": {
+        "tracking_mae_rad_s": {
+          "candidate_mean": 1.8555394945435293,
+          "baseline_mean": 2.7884541338026234,
+          "ratio": 0.6654366202585246,
+          "ratio_ci95": [
+            0.6487233698353786,
+            0.6818943141966387
+          ],
+          "difference_ci95": [
+            -0.9976274720655123,
+            -0.8726640381639881
+          ]
+        },
+        "estimation_mae_rad_s": {
+          "candidate_mean": 1.094080901755009,
+          "baseline_mean": 1.2399914263942722,
+          "ratio": 0.882329408467322,
+          "ratio_ci95": [
+            0.860425482822609,
+            0.9003631936868736
+          ],
+          "difference_ci95": [
+            -0.17116079436229562,
+            -0.122876975175176
+          ]
+        },
+        "peak_current_a": {
+          "candidate_mean": 1.1878097419754177,
+          "baseline_mean": 1.0898823343746207,
+          "ratio": 1.0898513578137663,
+          "ratio_ci95": [
+            1.0785437833415012,
+            1.101986972095557
+          ],
+          "difference_ci95": [
+            0.08492568543100902,
+            0.11182354827449832
+          ]
+        },
+        "steady_torque_std_nm": {
+          "candidate_mean": 0.0006641054981284095,
+          "baseline_mean": 0.0005126651855437496,
+          "ratio": 1.2953980821304207,
+          "ratio_ci95": [
+            1.0679763415939119,
+            1.581171938661402
+          ],
+          "difference_ci95": [
+            3.4799284022407654e-05,
+            0.0002983364873420555
+          ]
+        },
+        "steady_current_std_a": {
+          "candidate_mean": 0.0020093587673298235,
+          "baseline_mean": 0.0018066216557034588,
+          "ratio": 1.112218909247727,
+          "ratio_ci95": [
+            1.0212384817902542,
+            1.2270928499648022
+          ],
+          "difference_ci95": [
+            3.840559952249331e-05,
+            0.00040732627678069776
+          ]
+        }
+      }
+    },
+    {
+      "candidate": "energy_bounded_gate",
+      "baseline": "fixed_load_q_001",
+      "seed_clusters": 20,
+      "scenarios": [
+        "anisotropic_noise",
+        "low_speed",
+        "resistance_error",
+        "reversal",
+        "startup_load",
+        "very_low_speed"
+      ],
+      "metrics": {
+        "tracking_mae_rad_s": {
+          "candidate_mean": 1.8555394945435293,
+          "baseline_mean": 1.8457398064819575,
+          "ratio": 1.0053093551036592,
+          "ratio_ci95": [
+            0.980120355748306,
+            1.0335841568327397
+          ],
+          "difference_ci95": [
+            -0.03809366425477779,
+            0.05951621430066021
+          ]
+        },
+        "estimation_mae_rad_s": {
+          "candidate_mean": 1.094080901755009,
+          "baseline_mean": 1.1571074138320816,
+          "ratio": 0.9455309754966111,
+          "ratio_ci95": [
+            0.9110744240466541,
+            0.9796554921277851
+          ],
+          "difference_ci95": [
+            -0.10372987542929143,
+            -0.02309574763105712
+          ]
+        },
+        "peak_current_a": {
+          "candidate_mean": 1.1878097419754177,
+          "baseline_mean": 1.0917400497423593,
+          "ratio": 1.0879968562623767,
+          "ratio_ci95": [
+            1.081544710899403,
+            1.0945670593051793
+          ],
+          "difference_ci95": [
+            0.08610330501893439,
+            0.10655231517622904
+          ]
+        },
+        "steady_torque_std_nm": {
+          "candidate_mean": 0.0006641054981284095,
+          "baseline_mean": 0.0030863874925518065,
+          "ratio": 0.2151724304647603,
+          "ratio_ci95": [
+            0.17696128318603147,
+            0.26342708541113136
+          ],
+          "difference_ci95": [
+            -0.002555154419768557,
+            -0.0022658111228690027
+          ]
+        },
+        "steady_current_std_a": {
+          "candidate_mean": 0.0020093587673298235,
+          "baseline_mean": 0.005245339924627076,
+          "ratio": 0.38307503349702954,
+          "ratio_ci95": [
+            0.35391392155833973,
+            0.4184887169929692
+          ],
+          "difference_ci95": [
+            -0.0034432536973166986,
+            -0.003023590982620509
+          ]
+        }
+      }
+    },
+    {
+      "candidate": "energy_bounded_gate",
+      "baseline": "fixed_load_q_01",
+      "seed_clusters": 20,
+      "scenarios": [
+        "anisotropic_noise",
+        "low_speed",
+        "resistance_error",
+        "reversal",
+        "startup_load",
+        "very_low_speed"
+      ],
+      "metrics": {
+        "tracking_mae_rad_s": {
+          "candidate_mean": 1.8555394945435293,
+          "baseline_mean": 1.7682054064385693,
+          "ratio": 1.0493913703616957,
+          "ratio_ci95": [
+            1.0189007870363487,
+            1.083860921530232
+          ],
+          "difference_ci95": [
+            0.03514285871703079,
+            0.14149483067019406
+          ]
+        },
+        "estimation_mae_rad_s": {
+          "candidate_mean": 1.094080901755009,
+          "baseline_mean": 1.178163349882178,
+          "ratio": 0.9286326058813682,
+          "ratio_ci95": [
+            0.8921675817043684,
+            0.9641166735891812
+          ],
+          "difference_ci95": [
+            -0.1265536438628987,
+            -0.041904767306493534
+          ]
+        },
+        "peak_current_a": {
+          "candidate_mean": 1.1878097419754177,
+          "baseline_mean": 1.1989890967214452,
+          "ratio": 0.990676016340268,
+          "ratio_ci95": [
+            0.982496300941539,
+            0.9987322466797997
+          ],
+          "difference_ci95": [
+            -0.021161285163880668,
+            -0.0015077635431095884
+          ]
+        },
+        "steady_torque_std_nm": {
+          "candidate_mean": 0.0006641054981284095,
+          "baseline_mean": 0.007527172932912623,
+          "ratio": 0.0882277455357247,
+          "ratio_ci95": [
+            0.07212411677761717,
+            0.10851860900798284
+          ],
+          "difference_ci95": [
+            -0.007162174813423316,
+            -0.006573313888805593
+          ]
+        },
+        "steady_current_std_a": {
+          "candidate_mean": 0.0020093587673298235,
+          "baseline_mean": 0.012625410535045506,
+          "ratio": 0.15915195484156833,
+          "ratio_ci95": [
+            0.14574111923113436,
+            0.17520509460298497
+          ],
+          "difference_ci95": [
+            -0.011168035608755712,
+            -0.010089982476953098
+          ]
+        }
+      }
+    },
+    {
+      "candidate": "full_covariance_load_ff",
+      "baseline": "full_covariance_ekf",
+      "seed_clusters": 20,
+      "scenarios": [
+        "anisotropic_noise",
+        "low_speed",
+        "resistance_error",
+        "reversal",
+        "startup_load",
+        "very_low_speed"
+      ],
+      "metrics": {
+        "tracking_mae_rad_s": {
+          "candidate_mean": 2.7884541338026234,
+          "baseline_mean": 7.955098550280328,
+          "ratio": 0.3505241470207005,
+          "ratio_ci95": [
+            0.33665945846215045,
+            0.366776550782264
+          ],
+          "difference_ci95": [
+            -5.640169492302505,
+            -4.710830388199588
+          ]
+        },
+        "estimation_mae_rad_s": {
+          "candidate_mean": 1.2399914263942722,
+          "baseline_mean": 1.3114277877845368,
+          "ratio": 0.9455277964553841,
+          "ratio_ci95": [
+            0.9255274891136308,
+            0.9627597650101318
+          ],
+          "difference_ci95": [
+            -0.09237666949895387,
+            -0.05158070132995075
+          ]
+        },
+        "peak_current_a": {
+          "candidate_mean": 1.0898823343746207,
+          "baseline_mean": 1.0400208071539538,
+          "ratio": 1.0479428169875893,
+          "ratio_ci95": [
+            1.0425900696114672,
+            1.0531919866370831
+          ],
+          "difference_ci95": [
+            0.04278076298285767,
+            0.05726714120954755
+          ]
+        },
+        "steady_torque_std_nm": {
+          "candidate_mean": 0.0005126651855437496,
+          "baseline_mean": 0.0007549645482482115,
+          "ratio": 0.6790586216708012,
+          "ratio_ci95": [
+            0.6697407766796541,
+            0.688307313287932
+          ],
+          "difference_ci95": [
+            -0.0002541623627377362,
+            -0.0002312614927502454
+          ]
+        },
+        "steady_current_std_a": {
+          "candidate_mean": 0.0018066216557034588,
+          "baseline_mean": 0.001833809959308571,
+          "ratio": 0.9851738706799458,
+          "ratio_ci95": [
+            0.9759728294387908,
+            0.9936401054619298
+          ],
+          "difference_ci95": [
+            -4.4030376922799725e-05,
+            -1.1634357182273693e-05
+          ]
+        }
+      }
+    }
+  ],
+  "inference": "paired pointwise 95% bootstrap CI over seed clusters, not simultaneous superiority"
+}

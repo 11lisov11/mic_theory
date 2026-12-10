@@ -1,0 +1,87 @@
+{
+  "status": "synthetic_not_hardware_evidence",
+  "seed": 20261008,
+  "splits": 20,
+  "bootstrap_seed": 20261008,
+  "bootstrap_resamples": 20000,
+  "resampling_unit": "paired whole split",
+  "by_arm": {
+    "isotropic": {
+      "methods": {
+        "raw_global": {
+          "mean_area_a2": 0.008866732942616338,
+          "covered": 5712,
+          "trials": 6000
+        },
+        "c6_current": {
+          "mean_area_a2": 0.008963056047484229,
+          "covered": 5711,
+          "trials": 6000
+        },
+        "continuous_current": {
+          "mean_area_a2": 0.009053602163470481,
+          "covered": 5721,
+          "trials": 6000
+        },
+        "global_ellipse": {
+          "mean_area_a2": 0.008004013691052523,
+          "covered": 5721,
+          "trials": 6000
+        }
+      },
+      "c6_to_ellipse_area_ratio": 1.1202722145078257,
+      "paired_bootstrap_95_ci": [
+        1.101635614860063,
+        1.138657607524484
+      ],
+      "c6_smaller_split_count": 0
+    },
+    "anisotropic": {
+      "methods": {
+        "raw_global": {
+          "mean_area_a2": 0.026941810205730592,
+          "covered": 5729,
+          "trials": 6000
+        },
+        "c6_current": {
+          "mean_area_a2": 0.06520516920764523,
+          "covered": 5740,
+          "trials": 6000
+        },
+        "continuous_current": {
+          "mean_area_a2": 0.06541833003788852,
+          "covered": 5754,
+          "trials": 6000
+        },
+        "global_ellipse": {
+          "mean_area_a2": 0.021979085337209416,
+          "covered": 5708,
+          "trials": 6000
+        }
+      },
+      "c6_to_ellipse_area_ratio": 2.969119052643296,
+      "paired_bootstrap_95_ci": [
+        2.8957349639421217,
+        3.0479058899722404
+      ],
+      "c6_smaller_split_count": 0
+    }
+  },
+  "anisotropic_minus_isotropic_c6_to_ellipse_ratio": {
+    "mean": 1.8488468381354703,
+    "paired_bootstrap_95_ci": [
+      1.775128362890306,
+      1.9301374443775745
+    ]
+  },
+  "source_sha256": {
+    "tools/study_asymmetric_current_noise.py": "be84ab538f70fea4b15f014f2b563501a300bcef99631ba4f8796d428b3ae052",
+    "tools/study_current_residual_c6.py": "9480689aa5607ea207da810aee872d53ff9920a7c8845009e7db5387579bf806",
+    "tools/study_consensus_regret_pwm.py": "43d3e140590afc2f6eb43abea0181a7931b0fc467f9a61d98d8ac5b981da014b",
+    "tools/run_safe_neural_horizon_pwm_study.py": "52460999dde524d00fe9a240c26ea09e64a4562d3f9ff8aa8f12c9b859299407",
+    "control/cyclic_conformal_reachability.py": "ea02aa3e702e70460ba58c95e107445b26381a4bda72b8b0e016d5fe2217de36",
+    "models/induction_motor_alpha_beta.py": "c008ef84727815c3844bd09c9f61470bc7a4b7de6047fd5bd7a3d059b7750c57",
+    "models/two_level_inverter.py": "99db8b14ba1368303b751a8a263c3873bcf737e2c6fa4b0f832d6fa6583b050d",
+    "config/env.py": "d1a6e106e0838f75bebc99783c9ffce76ff97acef60687dbb94b5bdc03c4d400"
+  }
+}

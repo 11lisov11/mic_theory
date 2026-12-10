@@ -1,0 +1,31 @@
+{
+  "source_csv": "C:\\mic_theory\\outputs\\article_air56_20260302\\load_characteristics.csv",
+  "font_scale_vs_original": 2.0,
+  "curve_key": {
+    "а": "$M_2$",
+    "б": "$I_1$",
+    "в": "$n_2$",
+    "г": "$\\eta$",
+    "д": "$\\cos\\varphi$"
+  },
+  "policy_key": {
+    "FOC": "solid",
+    "MIC": "dashed"
+  },
+  "variants": [
+    {
+      "name": "bw_direct_symbols",
+      "monochrome": true,
+      "inset": false,
+      "description": "Monochrome with direct variable labels on the solid FOC curves.",
+      "direct_symbols": true,
+      "metric_legend": false,
+      "markers": false
+    }
+  ],
+  "artifacts": [
+    "C:\\mic_theory\\paper\\pgups_2026\\fig\\working_characteristics_variants\\working_characteristics_air56_bw_direct_symbols.png",
+    "C:\\mic_theory\\paper\\pgups_2026\\fig\\working_characteristics_variants\\working_characteristics_air56_bw_direct_symbols.pdf",
+    "C:\\mic_theory\\paper\\pgups_2026\\fig\\working_characteristics_variants\\working_characteristics_air56_bw_direct_symbols.svg"
+  ]
+}

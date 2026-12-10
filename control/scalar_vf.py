@@ -7,7 +7,7 @@ from __future__ import annotations
 import math
 from typing import Tuple
 
-from config.env import NAMEPLATE_U_LL, ScalarVfParams
+from config.env import ScalarVfParams
 
 
 class ScalarVfController:
@@ -16,7 +16,11 @@ class ScalarVfController:
         self.dt = dt
         self.p = p
         self.v_limit = vdc / math.sqrt(3.0)
-        self.U_ph_nom = NAMEPLATE_U_LL / math.sqrt(3.0)
+        self.U_ph_nom = float(
+            params.u_phase_nom
+            if params.u_phase_nom is not None
+            else self.v_limit
+        )
 
         self.theta_e = 0.0
         self.omega_e = 0.0

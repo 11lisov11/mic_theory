@@ -1,0 +1,290 @@
+{
+  "cells": [
+    {
+      "scenario": "nominal",
+      "eligible": false,
+      "scores": {
+        "none": [
+          0.08767300155057735,
+          0.13483600686563613,
+          0.166009455032579,
+          0.12905932962078231,
+          0.1367210978473891,
+          0.11491665276724118
+        ],
+        "constant": [
+          null,
+          1.3347044672984858,
+          4.498056248257389,
+          1.9851267569759408,
+          3.6325088456634265,
+          1.932378017099755
+        ],
+        "current_sign": [
+          0.10011324388586934,
+          0.15371022093331324,
+          0.1680506565140465,
+          0.13148647397161203,
+          0.14118823044365947,
+          0.13017043178621504
+        ]
+      },
+      "paired_joint_differences": null,
+      "auc_against_none": null,
+      "auc_against_current_sign": null,
+      "accepted_windows": {
+        "none": [
+          17,
+          17,
+          17,
+          17,
+          17,
+          17
+        ],
+        "constant": [
+          10,
+          17,
+          17,
+          17,
+          17,
+          17
+        ],
+        "current_sign": [
+          17,
+          17,
+          17,
+          17,
+          17,
+          17
+        ]
+      }
+    },
+    {
+      "scenario": "parameter_drift",
+      "eligible": false,
+      "scores": {
+        "none": [
+          0.09056297876567412,
+          0.14967400690074367,
+          0.16786218975360626,
+          0.125664848639064,
+          0.13236412998233588,
+          0.11279263929053486
+        ],
+        "constant": [
+          null,
+          1.2353907715107604,
+          3.9509855177493387,
+          1.7578650274383822,
+          3.100474983212903,
+          1.5898530973559484
+        ],
+        "current_sign": [
+          0.14028428018950242,
+          0.1540827872320915,
+          0.1684925384862461,
+          0.1257622450383381,
+          0.15093250122903643,
+          0.13709961175052535
+        ]
+      },
+      "paired_joint_differences": null,
+      "auc_against_none": null,
+      "auc_against_current_sign": null,
+      "accepted_windows": {
+        "none": [
+          17,
+          17,
+          17,
+          17,
+          17,
+          17
+        ],
+        "constant": [
+          6,
+          17,
+          17,
+          17,
+          17,
+          17
+        ],
+        "current_sign": [
+          17,
+          17,
+          17,
+          17,
+          17,
+          17
+        ]
+      }
+    },
+    {
+      "scenario": "composite",
+      "eligible": true,
+      "scores": {
+        "none": [
+          0.10522170631121205,
+          0.16075389597554438,
+          0.20162202848430233,
+          0.14024985581309224,
+          0.14214758265498895,
+          0.13550338663670242
+        ],
+        "constant": [
+          8.197896953352142,
+          1.1990931048750848,
+          3.9846816300722763,
+          1.7248232690917826,
+          3.0250083174455105,
+          1.6108977933150876
+        ],
+        "current_sign": [
+          0.14871267564478435,
+          0.18639183702582945,
+          0.1974140600913037,
+          0.13922389479829395,
+          0.13430601223432845,
+          0.12754487046328794
+        ]
+      },
+      "paired_joint_differences": [
+        -8.049184277707358,
+        -1.0127012678492553,
+        -3.783059601587974,
+        -1.5845734132786904,
+        -2.8828607347905217,
+        -1.4753944066783853
+      ],
+      "auc_against_none": 1.0,
+      "auc_against_current_sign": 1.0,
+      "accepted_windows": {
+        "none": [
+          17,
+          17,
+          17,
+          17,
+          17,
+          17
+        ],
+        "constant": [
+          17,
+          17,
+          17,
+          17,
+          17,
+          17
+        ],
+        "current_sign": [
+          17,
+          17,
+          17,
+          17,
+          17,
+          17
+        ]
+      }
+    },
+    {
+      "scenario": "slow_composite",
+      "eligible": false,
+      "scores": {
+        "none": [
+          0.09145393477976824,
+          null,
+          null,
+          null,
+          0.15177914532802633,
+          null
+        ],
+        "constant": [
+          null,
+          null,
+          3.014263804230783,
+          null,
+          null,
+          null
+        ],
+        "current_sign": [
+          0.1431738396939742,
+          null,
+          0.18230500223539783,
+          null,
+          0.20888349210633766,
+          null
+        ]
+      },
+      "paired_joint_differences": null,
+      "auc_against_none": null,
+      "auc_against_current_sign": null,
+      "accepted_windows": {
+        "none": [
+          14,
+          8,
+          12,
+          12,
+          14,
+          0
+        ],
+        "constant": [
+          0,
+          11,
+          15,
+          11,
+          12,
+          8
+        ],
+        "current_sign": [
+          14,
+          13,
+          15,
+          13,
+          14,
+          11
+        ]
+      }
+    }
+  ],
+  "primary": [
+    {
+      "scenario": "parameter_drift",
+      "eligible": false,
+      "test": null,
+      "paired_joint_differences": null,
+      "holm_adjusted_p": null
+    },
+    {
+      "scenario": "composite",
+      "eligible": true,
+      "test": {
+        "wins": 6,
+        "losses": 0,
+        "ties": 0,
+        "nontied_seeds": 6,
+        "p_one_sided": 0.015625
+      },
+      "paired_joint_differences": [
+        -8.049184277707358,
+        -1.0127012678492553,
+        -3.783059601587974,
+        -1.5845734132786904,
+        -2.8828607347905217,
+        -1.4753944066783853
+      ],
+      "holm_adjusted_p": null
+    }
+  ],
+  "gates": {
+    "all_identity_matched": true,
+    "all_complete": true,
+    "all_coverage_eligible": false,
+    "primary_exploratory_separation": false,
+    "all_case_auc": false
+  },
+  "diagnostic_gate_passed": false,
+  "training_only": true,
+  "new_seed_clusters": 0,
+  "final_holdout_opened": false,
+  "controller_improvement_claim": false,
+  "novelty_claim": false,
+  "hardware_claim": false
+}

@@ -62,6 +62,7 @@ class ProtectedAiPwmH1BaselineController(SafeNeuralHorizonPwmController):
         measured_state: AlphaBetaMotorState | None = None,
         measured_i_abs: float = 0.0,
         vdc: float | None = None,
+        feedback_requested_override: bool | None = None,
     ) -> ControllerStepResult:
         result = super().step(
             omega_ref=omega_ref,
@@ -69,6 +70,7 @@ class ProtectedAiPwmH1BaselineController(SafeNeuralHorizonPwmController):
             measured_state=measured_state,
             measured_i_abs=measured_i_abs,
             vdc=vdc,
+            feedback_requested_override=feedback_requested_override,
         )
         metrics = dict(result.metrics)
         metrics["prior_protected_h1_baseline"] = 1.0

@@ -1,0 +1,1144 @@
+{
+  "rows": [
+    {
+      "speed_rad_s": 0.0,
+      "horizon_s": 0.002,
+      "plan": "ordinary",
+      "no_bias_eigenvalues": [
+        5.8145149305562805e-12,
+        1.2321742284641184e-05,
+        6.620063764426045e-05
+      ],
+      "bias_eigenvalues": [
+        6.763837407163516e-16,
+        5.276875091254302e-13,
+        1.384685449449099e-06
+      ],
+      "no_bias_command_variance_v2": 15.364981744249306,
+      "bias_command_variance_v2": 15.365611790893036,
+      "prior_command_variance_v2": 15.365621064053123,
+      "nuisance_removed_fraction": 0.999999999493432,
+      "nuisance_rank": 10,
+      "probe_voltage_energy_v2s": 0.0,
+      "probe_sum_v": [
+        0.0,
+        0.0
+      ],
+      "predicted_peak_current_a": 0.9256317566477043,
+      "parameter_posterior_diagonal": [
+        0.9999998292108886,
+        0.9999987861188284,
+        0.9999999999862226
+      ]
+    },
+    {
+      "speed_rad_s": 0.0,
+      "horizon_s": 0.002,
+      "plan": "axis",
+      "no_bias_eigenvalues": [
+        2.1888401055148097e-05,
+        0.00025613629568178815,
+        1.1469569709620115
+      ],
+      "bias_eigenvalues": [
+        7.05562504418517e-09,
+        8.79826492524985e-05,
+        0.24746482133773273
+      ],
+      "no_bias_command_variance_v2": 11.7578633662923,
+      "bias_command_variance_v2": 14.027332781949106,
+      "prior_command_variance_v2": 15.365621064053123,
+      "nuisance_removed_fraction": 0.9999099574905386,
+      "nuisance_rank": 10,
+      "probe_voltage_energy_v2s": 0.512,
+      "probe_sum_v": [
+        0.0,
+        0.0
+      ],
+      "predicted_peak_current_a": 1.1457895311754607,
+      "parameter_posterior_diagonal": [
+        0.9752659350017481,
+        0.8264627191009366,
+        0.9998091756551045
+      ]
+    },
+    {
+      "speed_rad_s": 0.0,
+      "horizon_s": 0.002,
+      "plan": "paired_axes",
+      "no_bias_eigenvalues": [
+        0.00026065309649115633,
+        0.0006642645943303884,
+        9.728786377221555
+      ],
+      "bias_eigenvalues": [
+        8.839623682515373e-07,
+        0.0001495918017482073,
+        9.111091814926796
+      ],
+      "no_bias_command_variance_v2": 9.275331583729209,
+      "bias_command_variance_v2": 9.314479871223664,
+      "prior_command_variance_v2": 15.365621064053123,
+      "nuisance_removed_fraction": 0.9966910775985539,
+      "nuisance_rank": 10,
+      "probe_voltage_energy_v2s": 0.512,
+      "probe_sum_v": [
+        0.0,
+        0.0
+      ],
+      "predicted_peak_current_a": 1.1457895311754607,
+      "parameter_posterior_diagonal": [
+        0.8859769651719048,
+        0.21299344057651173,
+        0.9997804285082947
+      ]
+    },
+    {
+      "speed_rad_s": 0.0,
+      "horizon_s": 0.002,
+      "plan": "cyclic_axes",
+      "no_bias_eigenvalues": [
+        0.00035856754813995504,
+        0.00048151650662676677,
+        15.948781693321077
+      ],
+      "bias_eigenvalues": [
+        1.8727371997178494e-06,
+        0.0001462777000362374,
+        3.075575363625479
+      ],
+      "no_bias_command_variance_v2": 9.036870921429877,
+      "bias_command_variance_v2": 10.292349931057005,
+      "prior_command_variance_v2": 15.365621064053123,
+      "nuisance_removed_fraction": 0.9988895512314392,
+      "nuisance_rank": 10,
+      "probe_voltage_energy_v2s": 0.512,
+      "probe_sum_v": [
+        0.0,
+        0.0
+      ],
+      "predicted_peak_current_a": 1.2072551417814354,
+      "parameter_posterior_diagonal": [
+        0.9050155314427317,
+        0.3404391770109973,
+        0.9997612916857372
+      ]
+    },
+    {
+      "speed_rad_s": 0.0,
+      "horizon_s": 0.01,
+      "plan": "ordinary",
+      "no_bias_eigenvalues": [
+        2.8641100682386492e-09,
+        2.335433072283365e-05,
+        0.3962610154841399
+      ],
+      "bias_eigenvalues": [
+        9.597425918922446e-12,
+        1.3833823373310718e-07,
+        1.761684979695406e-05
+      ],
+      "no_bias_command_variance_v2": 12.930515181193194,
+      "bias_command_variance_v2": 15.365501938473955,
+      "prior_command_variance_v2": 15.365621064053123,
+      "nuisance_removed_fraction": 0.9999999985984493,
+      "nuisance_rank": 10,
+      "probe_voltage_energy_v2s": 0.0,
+      "probe_sum_v": [
+        0.0,
+        0.0
+      ],
+      "predicted_peak_current_a": 0.9257383530097475,
+      "parameter_posterior_diagonal": [
+        0.9999977806418905,
+        0.9999845566533344,
+        0.9999999078175138
+      ]
+    },
+    {
+      "speed_rad_s": 0.0,
+      "horizon_s": 0.01,
+      "plan": "axis",
+      "no_bias_eigenvalues": [
+        0.00017273314674293622,
+        0.37090872849991585,
+        5.588259071333141
+      ],
+      "bias_eigenvalues": [
+        4.897725859998277e-07,
+        0.00039759095068128675,
+        5.224789283821987
+      ],
+      "no_bias_command_variance_v2": 7.414685066000019,
+      "bias_command_variance_v2": 9.686899519358796,
+      "prior_command_variance_v2": 15.365621064053123,
+      "nuisance_removed_fraction": 0.9995893352077988,
+      "nuisance_rank": 10,
+      "probe_voltage_energy_v2s": 2.56,
+      "probe_sum_v": [
+        0.0,
+        0.0
+      ],
+      "predicted_peak_current_a": 1.1457895311754607,
+      "parameter_posterior_diagonal": [
+        0.8951170351035618,
+        0.26633810748698467,
+        0.9987949429165087
+      ]
+    },
+    {
+      "speed_rad_s": 0.0,
+      "horizon_s": 0.01,
+      "plan": "paired_axes",
+      "no_bias_eigenvalues": [
+        0.0021039423879058022,
+        0.3814194157828738,
+        51.88893300754725
+      ],
+      "bias_eigenvalues": [
+        4.90353308466752e-05,
+        0.0012187421522926914,
+        51.51134540495239
+      ],
+      "no_bias_command_variance_v2": 6.527416180623118,
+      "bias_command_variance_v2": 8.771473520091641,
+      "prior_command_variance_v2": 15.365621064053123,
+      "nuisance_removed_fraction": 0.9959577613712896,
+      "nuisance_rank": 10,
+      "probe_voltage_energy_v2s": 2.56,
+      "probe_sum_v": [
+        0.0,
+        0.0
+      ],
+      "predicted_peak_current_a": 1.1457895311754607,
+      "parameter_posterior_diagonal": [
+        0.8758112693030505,
+        0.14322288702788977,
+        0.9987430558049364
+      ]
+    },
+    {
+      "speed_rad_s": 0.0,
+      "horizon_s": 0.01,
+      "plan": "cyclic_axes",
+      "no_bias_eigenvalues": [
+        0.0020089130025791597,
+        0.3822360660192011,
+        82.58308189109023
+      ],
+      "bias_eigenvalues": [
+        9.423999113202242e-05,
+        0.00163287187976194,
+        30.428290905447785
+      ],
+      "no_bias_command_variance_v2": 6.465884786080489,
+      "bias_command_variance_v2": 8.848350025902368,
+      "prior_command_variance_v2": 15.365621064053123,
+      "nuisance_removed_fraction": 0.9976222505660549,
+      "nuisance_rank": 10,
+      "probe_voltage_energy_v2s": 2.56,
+      "probe_sum_v": [
+        0.0,
+        0.0
+      ],
+      "predicted_peak_current_a": 1.2072551417814354,
+      "parameter_posterior_diagonal": [
+        0.8776929401139546,
+        0.1540699550395775,
+        0.9983311296013051
+      ]
+    },
+    {
+      "speed_rad_s": 0.0,
+      "horizon_s": 0.04,
+      "plan": "ordinary",
+      "no_bias_eigenvalues": [
+        2.3891197728850324e-06,
+        0.0002843564054089861,
+        594.3656229308878
+      ],
+      "bias_eigenvalues": [
+        1.305838194241884e-07,
+        2.5180901273010294e-05,
+        0.12188360735218892
+      ],
+      "no_bias_command_variance_v2": 6.798765245663018,
+      "bias_command_variance_v2": 14.433425134061181,
+      "prior_command_variance_v2": 15.365621064053123,
+      "nuisance_removed_fraction": 0.9999955481466215,
+      "nuisance_rank": 10,
+      "probe_voltage_energy_v2s": 0.0,
+      "probe_sum_v": [
+        0.0,
+        0.0
+      ],
+      "predicted_peak_current_a": 0.9257391340785756,
+      "parameter_posterior_diagonal": [
+        0.9603521066862424,
+        0.9999772252825688,
+        0.9310034209281144
+      ]
+    },
+    {
+      "speed_rad_s": 0.0,
+      "horizon_s": 0.04,
+      "plan": "axis",
+      "no_bias_eigenvalues": [
+        0.0003175609561342965,
+        19.931376176125376,
+        595.6358672645026
+      ],
+      "bias_eigenvalues": [
+        0.0002312006898670432,
+        0.11207300016460446,
+        21.019885034529807
+      ],
+      "no_bias_command_variance_v2": 0.8220689058898567,
+      "bias_command_variance_v2": 8.09496782706143,
+      "prior_command_variance_v2": 15.365621064053123,
+      "nuisance_removed_fraction": 0.9992319859652078,
+      "nuisance_rank": 10,
+      "probe_voltage_energy_v2s": 10.24,
+      "probe_sum_v": [
+        0.0,
+        0.0
+      ],
+      "predicted_peak_current_a": 1.1457895311754607,
+      "parameter_posterior_diagonal": [
+        0.8521679864977149,
+        0.16028598061069715,
+        0.9319499271934879
+      ]
+    },
+    {
+      "speed_rad_s": 0.0,
+      "horizon_s": 0.04,
+      "plan": "paired_axes",
+      "no_bias_eigenvalues": [
+        0.00432588061964978,
+        194.34088208898453,
+        617.8344810113877
+      ],
+      "bias_eigenvalues": [
+        0.00430031248412431,
+        0.12731099612615981,
+        209.99792024064757
+      ],
+      "no_bias_command_variance_v2": 0.5453529535932339,
+      "bias_command_variance_v2": 7.759397743643437,
+      "prior_command_variance_v2": 15.365621064053123,
+      "nuisance_removed_fraction": 0.9924006495685791,
+      "nuisance_rank": 10,
+      "probe_voltage_energy_v2s": 10.24,
+      "probe_sum_v": [
+        0.0,
+        0.0
+      ],
+      "predicted_peak_current_a": 1.1822737303245585,
+      "parameter_posterior_diagonal": [
+        0.8391072315922966,
+        0.12528665223872706,
+        0.9231302602940566
+      ]
+    },
+    {
+      "speed_rad_s": 0.0,
+      "horizon_s": 0.04,
+      "plan": "cyclic_axes",
+      "no_bias_eigenvalues": [
+        0.005866756585140118,
+        297.31336980360237,
+        642.3777820044643
+      ],
+      "bias_eigenvalues": [
+        0.005653809281640375,
+        0.12822792334369196,
+        330.58948717330674
+      ],
+      "no_bias_command_variance_v2": 0.5308194348567886,
+      "bias_command_variance_v2": 7.727214051771052,
+      "prior_command_variance_v2": 15.365621064053123,
+      "nuisance_removed_fraction": 0.9881169254888729,
+      "nuisance_rank": 10,
+      "probe_voltage_energy_v2s": 10.24,
+      "probe_sum_v": [
+        0.0,
+        0.0
+      ],
+      "predicted_peak_current_a": 1.2072551417814354,
+      "parameter_posterior_diagonal": [
+        0.8374200029749556,
+        0.1253185716123762,
+        0.9210009070750708
+      ]
+    },
+    {
+      "speed_rad_s": 3.0,
+      "horizon_s": 0.002,
+      "plan": "ordinary",
+      "no_bias_eigenvalues": [
+        9.061597230255472e-11,
+        1.643025951235634e-05,
+        8.277269685733236e-05
+      ],
+      "bias_eigenvalues": [
+        8.659463782496162e-16,
+        3.381190425513942e-12,
+        2.006238975019608e-06
+      ],
+      "no_bias_command_variance_v2": 15.364822819545452,
+      "bias_command_variance_v2": 15.36562444023976,
+      "prior_command_variance_v2": 15.36563788147759,
+      "nuisance_removed_fraction": 0.999999999265445,
+      "nuisance_rank": 10,
+      "probe_voltage_energy_v2s": 0.0,
+      "probe_sum_v": [
+        0.0,
+        0.0
+      ],
+      "predicted_peak_current_a": 0.92580930392419,
+      "parameter_posterior_diagonal": [
+        0.999999751593686,
+        0.9999982422036017,
+        0.9999999999643798
+      ]
+    },
+    {
+      "speed_rad_s": 3.0,
+      "horizon_s": 0.002,
+      "plan": "axis",
+      "no_bias_eigenvalues": [
+        2.3314504505966182e-05,
+        0.0002625467131781043,
+        1.1462563191230475
+      ],
+      "bias_eigenvalues": [
+        4.720561609065158e-09,
+        8.915239650695596e-05,
+        0.41317795746919306
+      ],
+      "no_bias_command_variance_v2": 11.75877209300054,
+      "bias_command_variance_v2": 13.391586148149889,
+      "prior_command_variance_v2": 15.36563788147759,
+      "nuisance_removed_fraction": 0.9998495571530953,
+      "nuisance_rank": 10,
+      "probe_voltage_energy_v2s": 0.512,
+      "probe_sum_v": [
+        0.0,
+        0.0
+      ],
+      "predicted_peak_current_a": 1.1458104406859826,
+      "parameter_posterior_diagonal": [
+        0.9635086372717806,
+        0.7443073821673707,
+        0.9997197944856515
+      ]
+    },
+    {
+      "speed_rad_s": 3.0,
+      "horizon_s": 0.002,
+      "plan": "paired_axes",
+      "no_bias_eigenvalues": [
+        0.00025172519331716464,
+        0.0006777680535572127,
+        9.731819781910081
+      ],
+      "bias_eigenvalues": [
+        8.724200674974861e-07,
+        0.0001513447893418705,
+        9.1112111007055
+      ],
+      "no_bias_command_variance_v2": 9.274847828263391,
+      "bias_command_variance_v2": 9.31442155050383,
+      "prior_command_variance_v2": 15.36563788147759,
+      "nuisance_removed_fraction": 0.9966884536167047,
+      "nuisance_rank": 10,
+      "probe_voltage_energy_v2s": 0.512,
+      "probe_sum_v": [
+        0.0,
+        0.0
+      ],
+      "predicted_peak_current_a": 1.1458104406859826,
+      "parameter_posterior_diagonal": [
+        0.8859778104565041,
+        0.21299159977295365,
+        0.9997785163334916
+      ]
+    },
+    {
+      "speed_rad_s": 3.0,
+      "horizon_s": 0.002,
+      "plan": "cyclic_axes",
+      "no_bias_eigenvalues": [
+        0.0003335335482040918,
+        0.0004928498031057297,
+        15.981128695611705
+      ],
+      "bias_eigenvalues": [
+        2.0656624338095293e-06,
+        0.00014390607010257513,
+        2.590766394527001
+      ],
+      "no_bias_command_variance_v2": 9.035133678383522,
+      "bias_command_variance_v2": 10.514452688533519,
+      "prior_command_variance_v2": 15.36563788147759,
+      "nuisance_removed_fraction": 0.9990638585205676,
+      "nuisance_rank": 10,
+      "probe_voltage_energy_v2s": 0.512,
+      "probe_sum_v": [
+        0.0,
+        0.0
+      ],
+      "predicted_peak_current_a": 1.2073698983610692,
+      "parameter_posterior_diagonal": [
+        0.9092261449590427,
+        0.369358687649292,
+        0.9997612958107389
+      ]
+    },
+    {
+      "speed_rad_s": 3.0,
+      "horizon_s": 0.01,
+      "plan": "ordinary",
+      "no_bias_eigenvalues": [
+        5.245526336907865e-07,
+        3.1556424091545905e-05,
+        0.49931903988071463
+      ],
+      "bias_eigenvalues": [
+        2.965374417621674e-11,
+        2.5892415077636013e-07,
+        2.3481413540646853e-05
+      ],
+      "no_bias_command_variance_v2": 12.465972930471276,
+      "bias_command_variance_v2": 15.36547832489815,
+      "prior_command_variance_v2": 15.36563788147759,
+      "nuisance_removed_fraction": 0.9999999981100751,
+      "nuisance_rank": 10,
+      "probe_voltage_energy_v2s": 0.0,
+      "probe_sum_v": [
+        0.0,
+        0.0
+      ],
+      "predicted_peak_current_a": 0.9260707635812738,
+      "parameter_posterior_diagonal": [
+        0.9999970036310837,
+        0.9999794391421091,
+        0.999999817410893
+      ]
+    },
+    {
+      "speed_rad_s": 3.0,
+      "horizon_s": 0.01,
+      "plan": "axis",
+      "no_bias_eigenvalues": [
+        0.00014174423234904307,
+        0.4701884996275302,
+        5.591389673916883
+      ],
+      "bias_eigenvalues": [
+        8.782199538979339e-07,
+        0.0004071400519609702,
+        5.199095111242401
+      ],
+      "no_bias_command_variance_v2": 6.964110902041838,
+      "bias_command_variance_v2": 9.68979432966751,
+      "prior_command_variance_v2": 15.36563788147759,
+      "nuisance_removed_fraction": 0.9995878911213828,
+      "nuisance_rank": 10,
+      "probe_voltage_energy_v2s": 2.56,
+      "probe_sum_v": [
+        0.0,
+        0.0
+      ],
+      "predicted_peak_current_a": 1.1458104406859826,
+      "parameter_posterior_diagonal": [
+        0.8950781977361699,
+        0.26707550250995526,
+        0.9987523134853993
+      ]
+    },
+    {
+      "speed_rad_s": 3.0,
+      "horizon_s": 0.01,
+      "plan": "paired_axes",
+      "no_bias_eigenvalues": [
+        0.0019275553259114962,
+        0.4828187924431897,
+        51.91214088045488
+      ],
+      "bias_eigenvalues": [
+        3.801302764248606e-05,
+        0.0015601075103552355,
+        51.5308852384256
+      ],
+      "no_bias_command_variance_v2": 6.075033786371074,
+      "bias_command_variance_v2": 8.769231686744055,
+      "prior_command_variance_v2": 15.36563788147759,
+      "nuisance_removed_fraction": 0.9959220574193686,
+      "nuisance_rank": 10,
+      "probe_voltage_energy_v2s": 2.56,
+      "probe_sum_v": [
+        0.0,
+        0.0
+      ],
+      "predicted_peak_current_a": 1.1458104406859826,
+      "parameter_posterior_diagonal": [
+        0.8758146749730956,
+        0.14321323032936245,
+        0.9984128258558097
+      ]
+    },
+    {
+      "speed_rad_s": 3.0,
+      "horizon_s": 0.01,
+      "plan": "cyclic_axes",
+      "no_bias_eigenvalues": [
+        0.001888968381474191,
+        0.4837279858198333,
+        82.62465559512424
+      ],
+      "bias_eigenvalues": [
+        0.00010329995697200628,
+        0.00244353883038137,
+        33.496380175442525
+      ],
+      "no_bias_command_variance_v2": 6.014321751676218,
+      "bias_command_variance_v2": 8.82606228852048,
+      "prior_command_variance_v2": 15.36563788147759,
+      "nuisance_removed_fraction": 0.9973604009518613,
+      "nuisance_rank": 10,
+      "probe_voltage_energy_v2s": 2.56,
+      "probe_sum_v": [
+        0.0,
+        0.0
+      ],
+      "predicted_peak_current_a": 1.2073698983610692,
+      "parameter_posterior_diagonal": [
+        0.8772142868544283,
+        0.15169945543195024,
+        0.9975339347195058
+      ]
+    },
+    {
+      "speed_rad_s": 3.0,
+      "horizon_s": 0.04,
+      "plan": "ordinary",
+      "no_bias_eigenvalues": [
+        1.2210230942652798e-05,
+        0.00036846536859308607,
+        888.3914821488573
+      ],
+      "bias_eigenvalues": [
+        4.776255037709588e-07,
+        3.411432330592469e-05,
+        0.24171440191178778
+      ],
+      "no_bias_command_variance_v2": 6.6680697908574835,
+      "bias_command_variance_v2": 13.670894976951729,
+      "prior_command_variance_v2": 15.36563788147759,
+      "nuisance_removed_fraction": 0.9999909902176393,
+      "nuisance_rank": 10,
+      "probe_voltage_energy_v2s": 0.0,
+      "probe_sum_v": [
+        0.0,
+        0.0
+      ],
+      "predicted_peak_current_a": 0.9260884676249962,
+      "parameter_posterior_diagonal": [
+        0.9364017250003408,
+        0.9999693535904144,
+        0.8689324973239062
+      ]
+    },
+    {
+      "speed_rad_s": 3.0,
+      "horizon_s": 0.04,
+      "plan": "axis",
+      "no_bias_eigenvalues": [
+        0.00029400498884742034,
+        20.05087184591109,
+        889.6288571612915
+      ],
+      "bias_eigenvalues": [
+        0.00021960994711922878,
+        0.22432457157024246,
+        21.021991678895112
+      ],
+      "no_bias_command_variance_v2": 0.6711443659302743,
+      "bias_command_variance_v2": 7.397720181798308,
+      "prior_command_variance_v2": 15.36563788147759,
+      "nuisance_removed_fraction": 0.9992118327278301,
+      "nuisance_rank": 10,
+      "probe_voltage_energy_v2s": 10.24,
+      "probe_sum_v": [
+        0.0,
+        0.0
+      ],
+      "predicted_peak_current_a": 1.1458104406859826,
+      "parameter_posterior_diagonal": [
+        0.8335987852589073,
+        0.1575809927638286,
+        0.8707866907231218
+      ]
+    },
+    {
+      "speed_rad_s": 3.0,
+      "horizon_s": 0.04,
+      "plan": "paired_axes",
+      "no_bias_eigenvalues": [
+        0.004009189128883706,
+        197.86395779441264,
+        910.91164845062
+      ],
+      "bias_eigenvalues": [
+        0.003770769772243238,
+        0.2438083609386404,
+        210.070173541129
+      ],
+      "no_bias_command_variance_v2": 0.39709973955277195,
+      "bias_command_variance_v2": 7.053221932382807,
+      "prior_command_variance_v2": 15.36563788147759,
+      "nuisance_removed_fraction": 0.9922382265909431,
+      "nuisance_rank": 10,
+      "probe_voltage_energy_v2s": 10.24,
+      "probe_sum_v": [
+        0.0,
+        0.0
+      ],
+      "predicted_peak_current_a": 1.1826095307299846,
+      "parameter_posterior_diagonal": [
+        0.8215564046852954,
+        0.1225958315192596,
+        0.8608112950829616
+      ]
+    },
+    {
+      "speed_rad_s": 3.0,
+      "horizon_s": 0.04,
+      "plan": "cyclic_axes",
+      "no_bias_eigenvalues": [
+        0.005585153537627008,
+        307.7115109445121,
+        931.0018408166627
+      ],
+      "bias_eigenvalues": [
+        0.0049679924434660825,
+        0.24787037479738128,
+        330.80871125848404
+      ],
+      "no_bias_command_variance_v2": 0.38322761459952653,
+      "bias_command_variance_v2": 7.007276143204724,
+      "prior_command_variance_v2": 15.36563788147759,
+      "nuisance_removed_fraction": 0.9878618266998692,
+      "nuisance_rank": 10,
+      "probe_voltage_energy_v2s": 10.24,
+      "probe_sum_v": [
+        0.0,
+        0.0
+      ],
+      "predicted_peak_current_a": 1.2073698983610692,
+      "parameter_posterior_diagonal": [
+        0.8197323439800015,
+        0.12223715066626266,
+        0.8574661426663149
+      ]
+    },
+    {
+      "speed_rad_s": 150.0,
+      "horizon_s": 0.002,
+      "plan": "ordinary",
+      "no_bias_eigenvalues": [
+        1.6309548457303897e-08,
+        0.0019013625592412902,
+        0.0246949007547681
+      ],
+      "bias_eigenvalues": [
+        4.716931376463036e-10,
+        6.0514665264984444e-09,
+        0.0005961534985071796
+      ],
+      "no_bias_command_variance_v2": 15.182831428756282,
+      "bias_command_variance_v2": 15.364211166043738,
+      "prior_command_variance_v2": 15.368187142146374,
+      "nuisance_removed_fraction": 0.9999997691937101,
+      "nuisance_rank": 10,
+      "probe_voltage_energy_v2s": 0.0,
+      "probe_sum_v": [
+        0.0,
+        0.0
+      ],
+      "predicted_peak_current_a": 0.9436134421870254,
+      "parameter_posterior_diagonal": [
+        0.9999271332337781,
+        0.9994770897323156,
+        0.9999999721994871
+      ]
+    },
+    {
+      "speed_rad_s": 150.0,
+      "horizon_s": 0.002,
+      "plan": "axis",
+      "no_bias_eigenvalues": [
+        2.1014595908856626e-06,
+        0.01714017222815144,
+        1.0920288319811489
+      ],
+      "bias_eigenvalues": [
+        1.0998627278231198e-06,
+        2.104510666865589e-05,
+        0.6085674360426457
+      ],
+      "no_bias_command_variance_v2": 11.660775683184287,
+      "bias_command_variance_v2": 12.806608658364441,
+      "prior_command_variance_v2": 15.368187142146374,
+      "nuisance_removed_fraction": 0.9997656000318108,
+      "nuisance_rank": 10,
+      "probe_voltage_energy_v2s": 0.512,
+      "probe_sum_v": [
+        0.0,
+        0.0
+      ],
+      "predicted_peak_current_a": 1.1530340060043107,
+      "parameter_posterior_diagonal": [
+        0.952806046260956,
+        0.6692489395662766,
+        0.9995940396545975
+      ]
+    },
+    {
+      "speed_rad_s": 150.0,
+      "horizon_s": 0.002,
+      "plan": "paired_axes",
+      "no_bias_eigenvalues": [
+        3.1612828339913976e-05,
+        0.020785321961455258,
+        9.9198392688574
+      ],
+      "bias_eigenvalues": [
+        3.89643093352548e-06,
+        0.00014176382995122677,
+        9.284598964507
+      ],
+      "no_bias_command_variance_v2": 9.126153461448947,
+      "bias_command_variance_v2": 9.304416459149351,
+      "prior_command_variance_v2": 15.368187142146374,
+      "nuisance_removed_fraction": 0.9964369151663958,
+      "nuisance_rank": 10,
+      "probe_voltage_energy_v2s": 0.512,
+      "probe_sum_v": [
+        0.0,
+        0.0
+      ],
+      "predicted_peak_current_a": 1.1530340060043107,
+      "parameter_posterior_diagonal": [
+        0.8857626658682245,
+        0.21153310066987338,
+        0.9997913588708662
+      ]
+    },
+    {
+      "speed_rad_s": 150.0,
+      "horizon_s": 0.002,
+      "plan": "cyclic_axes",
+      "no_bias_eigenvalues": [
+        8.305683327101897e-05,
+        0.021307901863274314,
+        16.449361679853958
+      ],
+      "bias_eigenvalues": [
+        3.3639502513273615e-05,
+        9.972971917916652e-05,
+        10.833444713700393
+      ],
+      "no_bias_command_variance_v2": 8.876229061855376,
+      "bias_command_variance_v2": 9.215330744800346,
+      "prior_command_variance_v2": 15.368187142146374,
+      "nuisance_removed_fraction": 0.995866734141083,
+      "nuisance_rank": 10,
+      "probe_voltage_energy_v2s": 0.512,
+      "probe_sum_v": [
+        0.0,
+        0.0
+      ],
+      "predicted_peak_current_a": 1.2207391824097027,
+      "parameter_posterior_diagonal": [
+        0.885394803051212,
+        0.1991903181745531,
+        0.9997877674739244
+      ]
+    },
+    {
+      "speed_rad_s": 150.0,
+      "horizon_s": 0.01,
+      "plan": "ordinary",
+      "no_bias_eigenvalues": [
+        0.0025713850305096593,
+        0.00986756004711783,
+        50.23506217926978
+      ],
+      "bias_eigenvalues": [
+        6.399863330312382e-08,
+        0.004445669033479808,
+        0.016674095859974706
+      ],
+      "no_bias_command_variance_v2": 7.193971111402747,
+      "bias_command_variance_v2": 15.2194421438478,
+      "prior_command_variance_v2": 15.368187142146374,
+      "nuisance_removed_fraction": 0.9999976347379432,
+      "nuisance_rank": 10,
+      "probe_voltage_energy_v2s": 0.0,
+      "probe_sum_v": [
+        0.0,
+        0.0
+      ],
+      "predicted_peak_current_a": 0.9436134421870254,
+      "parameter_posterior_diagonal": [
+        0.9993659124810753,
+        0.99367471695971,
+        0.9861326838448768
+      ]
+    },
+    {
+      "speed_rad_s": 150.0,
+      "horizon_s": 0.01,
+      "plan": "axis",
+      "no_bias_eigenvalues": [
+        0.0037882449496231714,
+        5.2630112418168675,
+        50.40414162656197
+      ],
+      "bias_eigenvalues": [
+        7.070962321842665e-06,
+        0.012377465932505109,
+        5.2814412877942
+      ],
+      "no_bias_command_variance_v2": 1.7048349728167373,
+      "bias_command_variance_v2": 9.570957496847843,
+      "prior_command_variance_v2": 15.368187142146374,
+      "nuisance_removed_fraction": 0.9994087459771777,
+      "nuisance_rank": 10,
+      "probe_voltage_energy_v2s": 2.56,
+      "probe_sum_v": [
+        0.0,
+        0.0
+      ],
+      "predicted_peak_current_a": 1.1530340060043107,
+      "parameter_posterior_diagonal": [
+        0.8945248681471748,
+        0.26541252724068365,
+        0.9870285282501048
+      ]
+    },
+    {
+      "speed_rad_s": 150.0,
+      "horizon_s": 0.01,
+      "plan": "paired_axes",
+      "no_bias_eigenvalues": [
+        0.0037255411082362253,
+        48.198750001415405,
+        54.34000003960032
+      ],
+      "bias_eigenvalues": [
+        0.00015769037819442474,
+        0.01626251625984891,
+        52.28914483453483
+      ],
+      "no_bias_command_variance_v2": 0.7983752157969626,
+      "bias_command_variance_v2": 8.64808587907061,
+      "prior_command_variance_v2": 15.368187142146374,
+      "nuisance_removed_fraction": 0.9941771110513066,
+      "nuisance_rank": 10,
+      "probe_voltage_energy_v2s": 2.56,
+      "probe_sum_v": [
+        0.0,
+        0.0
+      ],
+      "predicted_peak_current_a": 1.1956411705586882,
+      "parameter_posterior_diagonal": [
+        0.8755372621187959,
+        0.14293044432658575,
+        0.9841378970014069
+      ]
+    },
+    {
+      "speed_rad_s": 150.0,
+      "horizon_s": 0.01,
+      "plan": "cyclic_axes",
+      "no_bias_eigenvalues": [
+        0.004878964619044538,
+        49.29507512483958,
+        84.65806772117189
+      ],
+      "bias_eigenvalues": [
+        0.00028352338103341347,
+        0.015734252260807824,
+        83.74292356029562
+      ],
+      "no_bias_command_variance_v2": 0.7562303343823691,
+      "bias_command_variance_v2": 8.614866992760064,
+      "prior_command_variance_v2": 15.368187142146374,
+      "nuisance_removed_fraction": 0.9907049625130772,
+      "nuisance_rank": 10,
+      "probe_voltage_energy_v2s": 2.56,
+      "probe_sum_v": [
+        0.0,
+        0.0
+      ],
+      "predicted_peak_current_a": 1.2207391824097027,
+      "parameter_posterior_diagonal": [
+        0.8766546656059608,
+        0.13473205785145986,
+        0.9846397083574425
+      ]
+    },
+    {
+      "speed_rad_s": 150.0,
+      "horizon_s": 0.04,
+      "plan": "ordinary",
+      "no_bias_eigenvalues": [
+        1.1930318566559706,
+        3.290628471484054,
+        45179.93366821555
+      ],
+      "bias_eigenvalues": [
+        0.007282380777781565,
+        0.23215262997449815,
+        13283.717722166435
+      ],
+      "no_bias_command_variance_v2": 1.8142932250443362,
+      "bias_command_variance_v2": 5.813517121635799,
+      "prior_command_variance_v2": 15.368187142146374,
+      "nuisance_removed_fraction": 0.7613212143759022,
+      "nuisance_rank": 10,
+      "probe_voltage_energy_v2s": 0.0,
+      "probe_sum_v": [
+        0.0,
+        0.0
+      ],
+      "predicted_peak_current_a": 0.9594040115927388,
+      "parameter_posterior_diagonal": [
+        0.9613330090266367,
+        0.8211915688044532,
+        0.021908731244770212
+      ]
+    },
+    {
+      "speed_rad_s": 150.0,
+      "horizon_s": 0.04,
+      "plan": "axis",
+      "no_bias_eigenvalues": [
+        1.111709657327973,
+        24.15232618751107,
+        45166.26872948991
+      ],
+      "bias_eigenvalues": [
+        0.007439883342785184,
+        20.994547004874466,
+        13292.09532874142
+      ],
+      "no_bias_command_variance_v2": 0.47804100843042846,
+      "bias_command_variance_v2": 0.7550376589908204,
+      "prior_command_variance_v2": 15.368187142146374,
+      "nuisance_removed_fraction": 0.7607616926876952,
+      "nuisance_rank": 10,
+      "probe_voltage_energy_v2s": 10.24,
+      "probe_sum_v": [
+        0.0,
+        0.0
+      ],
+      "predicted_peak_current_a": 1.1530340060043107,
+      "parameter_posterior_diagonal": [
+        0.8600646421020715,
+        0.15806127671317044,
+        0.02003018272722701
+      ]
+    },
+    {
+      "speed_rad_s": 150.0,
+      "horizon_s": 0.04,
+      "plan": "paired_axes",
+      "no_bias_eigenvalues": [
+        1.4384826986510342,
+        213.7011754710696,
+        45195.96676519971
+      ],
+      "bias_eigenvalues": [
+        0.01188888559077551,
+        210.3783733916228,
+        13270.686893008327
+      ],
+      "no_bias_command_variance_v2": 0.21270768387221267,
+      "bias_command_variance_v2": 0.4842478748023278,
+      "prior_command_variance_v2": 15.368187142146374,
+      "nuisance_removed_fraction": 0.7584970138151904,
+      "nuisance_rank": 10,
+      "probe_voltage_energy_v2s": 10.24,
+      "probe_sum_v": [
+        0.0,
+        0.0
+      ],
+      "predicted_peak_current_a": 1.2157805947681002,
+      "parameter_posterior_diagonal": [
+        0.8475250969519976,
+        0.12582136457463539,
+        0.019710539100428692
+      ]
+    },
+    {
+      "speed_rad_s": 150.0,
+      "horizon_s": 0.04,
+      "plan": "cyclic_axes",
+      "no_bias_eigenvalues": [
+        1.5878279952816041,
+        338.23723535323774,
+        45215.55395228351
+      ],
+      "bias_eigenvalues": [
+        0.012867441752745354,
+        334.5009590220299,
+        13260.816005658107
+      ],
+      "no_bias_command_variance_v2": 0.19032504069733153,
+      "bias_command_variance_v2": 0.4718054099177974,
+      "prior_command_variance_v2": 15.368187142146374,
+      "nuisance_removed_fraction": 0.7568283224036565,
+      "nuisance_rank": 10,
+      "probe_voltage_energy_v2s": 10.24,
+      "probe_sum_v": [
+        0.0,
+        0.0
+      ],
+      "predicted_peak_current_a": 1.2207391824097027,
+      "parameter_posterior_diagonal": [
+        0.8479661128236275,
+        0.1225799706546844,
+        0.019805964283753842
+      ]
+    }
+  ],
+  "nominal": {
+    "rs": 7.8680919534358695,
+    "rr": 20.831969806024176,
+    "ls": 0.4848975835206992,
+    "lr": 0.48434230603642564,
+    "lm": 0.48240691185340717,
+    "inertia": 7.646282455209753e-05,
+    "friction": 0.00011804380989131773,
+    "pole_pairs": 1
+  },
+  "source_sha256": {
+    "C:\\mic_theory\\tools\\audit_control_relevant_information.py": "32477936652b35844ff46ee85e4d0f39f8c8b62d74b069aa8165ac9bd8ba055e",
+    "C:\\mic_theory\\control\\control_relevant_parameter_information.py": "ef7fb2e9b1e5a5155202c0219c3c3f8aaf5e75651c0397150e462908655916b3",
+    "C:\\mic_theory\\control\\parameter_adaptive_induction_ekf.py": "36081be5d61df67ebf5a3abf60cb1bcc915945c11ac30973edaae7e5f1b99e21",
+    "C:\\mic_theory\\control\\current_only_induction_ekf.py": "ba16e37da2dc061068fd684a1e3c094f6577321a019849c2b1fbae7f9b2d5afc",
+    "C:\\mic_theory\\control\\current_only_speed_foc.py": "5d49f6966ed35f73f4a1ccb652c76020f45ef37ca43de68ec5552ced94f9b698",
+    "C:\\mic_theory\\tools\\study_current_only_speed_loop.py": "f2635275d788919120a46d2afff186686e3384094506b72d547f45226c115ee3",
+    "C:\\mic_theory\\docs\\control_relevant_information_protocol.md": "829dad8a08fb68a83e6a290a949e981ef32b3deb18418c542d4c2e5cd1d50833",
+    "C:\\mic_practice\\artifacts\\air56b2_fidelity_bundle.json": "5a95aab1a02643f17e4a41f7a2e957cc1de43d5f13d7487a7fbed7ec7748b115"
+  },
+  "hardware_claim": false,
+  "novelty_claim": false,
+  "control_gain_claim": false,
+  "contract": "synthetic estimated anchor only, independent Gaussian current noise; local linear data-only nuisance projection"
+}

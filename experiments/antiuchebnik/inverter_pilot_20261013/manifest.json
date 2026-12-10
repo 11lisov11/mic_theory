@@ -1,0 +1,46 @@
+{
+  "seeds": [
+    130200,
+    130201,
+    130202,
+    130203,
+    130204,
+    130205
+  ],
+  "cases": [
+    "nominal",
+    "composite",
+    "slow_composite"
+  ],
+  "distortions": [
+    "none",
+    "constant",
+    "current_sign"
+  ],
+  "arms": [
+    "joint10",
+    "bias_projected",
+    "signed_projected"
+  ],
+  "source_sha256": {
+    "C:\\mic_theory\\control\\antiuchebnik_inverter_observer.py": "7c0b87f89d2e1cedea09000c3233275598525e1bb83a464366ae87585c4cb1e0",
+    "C:\\mic_theory\\tools\\study_antiuchebnik_inverter.py": "9023291f939653701eca20bcf1eeffa6ed272a8296c84f832d8518da7873a28d",
+    "C:\\mic_theory\\tools\\study_voltage_bias_full_loop.py": "8a9fca63a78e00d1577b6d6e2317a405009e4ea8cfc15cb811a25a1ce3baa3ca",
+    "C:\\mic_theory\\control\\voltage_bias_fixed80_foc.py": "c0d62e62666261835658e75bf6d615462664defa51ca038f42b026a60c0477c7",
+    "C:\\mic_theory\\control\\voltage_bias_induction_ekf.py": "6d5a617e492fe5ef6be317485f837d0224b940fa1c71954d8116cceec5364d58",
+    "C:\\mic_theory\\control\\leakage_adaptive_induction_ekf.py": "bd4ca2e94b5ef620a1db491c94e311696f9fc277506f864c12fe7a6802604390",
+    "C:\\mic_theory\\control\\conditional_spectral_commissioning.py": "b66c2f78db8a469ddad59a543a72e568656f413ffd705bb248a0505a10a498ef",
+    "C:\\mic_theory\\control\\current_only_speed_foc.py": "5d49f6966ed35f73f4a1ccb652c76020f45ef37ca43de68ec5552ced94f9b698",
+    "C:\\mic_theory\\control\\timestamped_current_observer.py": "03c46a91cf4e55fe1bc3410afd669601cbba51fb8a7943a29edea5d658e5a915",
+    "C:\\mic_theory\\tools\\study_current_observer_stress.py": "c37f645984fdc2f4ba4912470ef3581a025a00ae43b7c3ee89be9fd4a87dfd31",
+    "C:\\mic_theory\\docs\\antiuchebnik_simulation_protocol_20261013.md": "ee4b2cd623980c9314ce8c0ba6a00011b3e7201701462b67aabba6cbb9309f0b",
+    "C:\\mic_practice\\artifacts\\air56b2_fidelity_bundle.json": "5a95aab1a02643f17e4a41f7a2e957cc1de43d5f13d7487a7fbed7ec7748b115",
+    "C:\\mic_practice\\research\\mic_ai_theory\\snh_pwm\\source\\models\\induction_motor_current_flux_rk4.py": "943956c0d62f2f382ac25e4728b97a1a7411cf7972e1fa309778b518a47e1dfa"
+  },
+  "duration_s": 2.5,
+  "dt_s": 0.0001,
+  "exploratory": true,
+  "holdout_opened": false,
+  "hardware_operated": false,
+  "expected_trials": 162
+}

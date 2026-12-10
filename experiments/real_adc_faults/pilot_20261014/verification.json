@@ -1,0 +1,26 @@
+{
+  "unique_expected_combinations": 192,
+  "complete": true,
+  "source_hash_checks": {
+    "C:\\mic_theory\\control\\real_edge_adc.py": true,
+    "C:\\mic_theory\\control\\current_fault_bank.py": true,
+    "C:\\mic_theory\\control\\current_fault_kernels.py": true,
+    "C:\\mic_theory\\tests\\test_real_adc_faults.py": true,
+    "C:\\mic_theory\\models\\switched_induction_pilot.py": true,
+    "C:\\mic_theory\\models\\switched_induction_kernels.py": true,
+    "C:\\mic_theory\\tools\\study_real_adc_faults.py": true,
+    "C:\\mic_theory\\control\\current_only_induction_ekf.py": true,
+    "C:\\mic_theory\\control\\current_only_speed_foc.py": true,
+    "C:\\mic_theory\\control\\leakage_adaptive_induction_ekf.py": true,
+    "C:\\mic_theory\\control\\parameter_adaptive_induction_ekf.py": true,
+    "C:\\mic_theory\\tools\\study_current_only_speed_loop.py": true,
+    "C:\\mic_theory\\docs\\real_adc_fault_protocol_20261014.md": true,
+    "C:\\mic_practice\\artifacts\\air56b2_fidelity_bundle.json": true,
+    "C:\\mic_theory\\experiments\\real_adc_faults\\prerequisites_v5_20261014.json": true,
+    "C:\\mic_theory\\experiments\\real_adc_faults\\unit_checks_final_20261014.xml": true,
+    "C:\\mic_theory\\requirements-real-adc.txt": true
+  },
+  "hardware_operated": false,
+  "holdout_opened": false,
+  "analysis_source_sha256": "0efb61b0eb1d66698e7999be3b30486f3407f971b73a2446847f4759e0d6bd99"
+}

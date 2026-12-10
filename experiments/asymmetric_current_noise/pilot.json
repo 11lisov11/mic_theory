@@ -1,0 +1,386 @@
+{
+  "status": "host_only_asymmetric_current_noise",
+  "seed": 20261007,
+  "splits": 2,
+  "train": 20,
+  "calibration": 60,
+  "test": 80,
+  "steps": 20,
+  "burn_in": 20,
+  "noise_arms": {
+    "isotropic": [
+      0.01,
+      0.01,
+      0.0
+    ],
+    "anisotropic": [
+      0.01,
+      0.03,
+      0.4
+    ]
+  },
+  "methods": [
+    "raw_global",
+    "c6_current",
+    "continuous_current",
+    "global_ellipse"
+  ],
+  "rows": [
+    {
+      "split": 0,
+      "arm": "isotropic",
+      "method": "raw_global",
+      "covered": 77,
+      "area": 0.008547531783988758,
+      "tube": {
+        "method": "raw_global",
+        "alpha": 0.05,
+        "quantile": 2.6101490305294033,
+        "rank": 58,
+        "scales": {
+          "0": [
+            0.01799119476127889,
+            0.01743372208650959
+          ]
+        }
+      },
+      "split_seed_digest": "2aba83b818969c4a6f07cd900cc5ef2396479e2e1779b468ce65fc1cac4c8716"
+    },
+    {
+      "split": 0,
+      "arm": "isotropic",
+      "method": "c6_current",
+      "covered": 75,
+      "area": 0.007467114631533401,
+      "tube": {
+        "method": "c6_current",
+        "alpha": 0.05,
+        "quantile": 2.485887612821026,
+        "rank": 58,
+        "scales": {
+          "0": [
+            0.018092525024234914,
+            0.016696700793084933
+          ]
+        }
+      },
+      "split_seed_digest": "2aba83b818969c4a6f07cd900cc5ef2396479e2e1779b468ce65fc1cac4c8716"
+    },
+    {
+      "split": 0,
+      "arm": "isotropic",
+      "method": "continuous_current",
+      "covered": 75,
+      "area": 0.007828189623005329,
+      "tube": {
+        "method": "continuous_current",
+        "alpha": 0.05,
+        "quantile": 2.5164421837020456,
+        "rank": 58,
+        "scales": {
+          "0": [
+            0.018178721241105124,
+            0.017000594246375192
+          ]
+        }
+      },
+      "split_seed_digest": "2aba83b818969c4a6f07cd900cc5ef2396479e2e1779b468ce65fc1cac4c8716"
+    },
+    {
+      "split": 0,
+      "arm": "isotropic",
+      "method": "global_ellipse",
+      "covered": 76,
+      "area": 0.00751494860697356,
+      "tube": {
+        "centre": [
+          -7.257443522279694e-06,
+          0.00025211928505420656
+        ],
+        "covariance": [
+          [
+            0.0001991861973939408,
+            1.0943465887434329e-05
+          ],
+          [
+            1.0943465887434329e-05,
+            0.00017685604929889608
+          ]
+        ],
+        "quantile": 3.5730411605746495,
+        "rank": 58
+      },
+      "split_seed_digest": "2aba83b818969c4a6f07cd900cc5ef2396479e2e1779b468ce65fc1cac4c8716"
+    },
+    {
+      "split": 0,
+      "arm": "anisotropic",
+      "method": "raw_global",
+      "covered": 77,
+      "area": 0.025133445472203787,
+      "tube": {
+        "method": "raw_global",
+        "alpha": 0.05,
+        "quantile": 2.568687305492998,
+        "rank": 58,
+        "scales": {
+          "0": [
+            0.018102994517815593,
+            0.05260404477805082
+          ]
+        }
+      },
+      "split_seed_digest": "2aba83b818969c4a6f07cd900cc5ef2396479e2e1779b468ce65fc1cac4c8716"
+    },
+    {
+      "split": 0,
+      "arm": "anisotropic",
+      "method": "c6_current",
+      "covered": 76,
+      "area": 0.06879130610398163,
+      "tube": {
+        "method": "c6_current",
+        "alpha": 0.05,
+        "quantile": 3.659583923203447,
+        "rank": 58,
+        "scales": {
+          "0": [
+            0.029802050454564338,
+            0.04308875999729592
+          ]
+        }
+      },
+      "split_seed_digest": "2aba83b818969c4a6f07cd900cc5ef2396479e2e1779b468ce65fc1cac4c8716"
+    },
+    {
+      "split": 0,
+      "arm": "anisotropic",
+      "method": "continuous_current",
+      "covered": 77,
+      "area": 0.07642481754105426,
+      "tube": {
+        "method": "continuous_current",
+        "alpha": 0.05,
+        "quantile": 3.8585633565491393,
+        "rank": 58,
+        "scales": {
+          "0": [
+            0.02924838492611615,
+            0.04387541711820926
+          ]
+        }
+      },
+      "split_seed_digest": "2aba83b818969c4a6f07cd900cc5ef2396479e2e1779b468ce65fc1cac4c8716"
+    },
+    {
+      "split": 0,
+      "arm": "anisotropic",
+      "method": "global_ellipse",
+      "covered": 78,
+      "area": 0.022143110554384397,
+      "tube": {
+        "centre": [
+          8.55221161473569e-05,
+          -0.00015454376559674061
+        ],
+        "covariance": [
+          [
+            0.00019211192381310085,
+            0.0002637484528443995
+          ],
+          [
+            0.0002637484528443995,
+            0.0017396893087161503
+          ]
+        ],
+        "quantile": 3.701482148742907,
+        "rank": 58
+      },
+      "split_seed_digest": "2aba83b818969c4a6f07cd900cc5ef2396479e2e1779b468ce65fc1cac4c8716"
+    },
+    {
+      "split": 1,
+      "arm": "isotropic",
+      "method": "raw_global",
+      "covered": 76,
+      "area": 0.008702609826419338,
+      "tube": {
+        "method": "raw_global",
+        "alpha": 0.05,
+        "quantile": 2.5902615133153755,
+        "rank": 58,
+        "scales": {
+          "0": [
+            0.01930975397975787,
+            0.01679289433647038
+          ]
+        }
+      },
+      "split_seed_digest": "36efa5b9baabed74e79924e880bef63a81b3e80a154859371c17644fbe68d817"
+    },
+    {
+      "split": 1,
+      "arm": "isotropic",
+      "method": "c6_current",
+      "covered": 78,
+      "area": 0.009199078423922601,
+      "tube": {
+        "method": "c6_current",
+        "alpha": 0.05,
+        "quantile": 2.706191352217405,
+        "rank": 58,
+        "scales": {
+          "0": [
+            0.01853938066033069,
+            0.016938389078864854
+          ]
+        }
+      },
+      "split_seed_digest": "36efa5b9baabed74e79924e880bef63a81b3e80a154859371c17644fbe68d817"
+    },
+    {
+      "split": 1,
+      "arm": "isotropic",
+      "method": "continuous_current",
+      "covered": 79,
+      "area": 0.00918434484972377,
+      "tube": {
+        "method": "continuous_current",
+        "alpha": 0.05,
+        "quantile": 2.6842107395537953,
+        "rank": 58,
+        "scales": {
+          "0": [
+            0.018718095779584422,
+            0.01702524248826867
+          ]
+        }
+      },
+      "split_seed_digest": "36efa5b9baabed74e79924e880bef63a81b3e80a154859371c17644fbe68d817"
+    },
+    {
+      "split": 1,
+      "arm": "isotropic",
+      "method": "global_ellipse",
+      "covered": 77,
+      "area": 0.008193509133694458,
+      "tube": {
+        "centre": [
+          -7.115802353072431e-05,
+          0.0003675189340773224
+        ],
+        "covariance": [
+          [
+            0.00022272103666398933,
+            8.578736582672074e-06
+          ],
+          [
+            8.578736582672074e-06,
+            0.00018650868084853044
+          ]
+        ],
+        "quantile": 3.5788005144081665,
+        "rank": 58
+      },
+      "split_seed_digest": "36efa5b9baabed74e79924e880bef63a81b3e80a154859371c17644fbe68d817"
+    },
+    {
+      "split": 1,
+      "arm": "anisotropic",
+      "method": "raw_global",
+      "covered": 74,
+      "area": 0.023971247829098423,
+      "tube": {
+        "method": "raw_global",
+        "alpha": 0.05,
+        "quantile": 2.3537044812728385,
+        "rank": 58,
+        "scales": {
+          "0": [
+            0.018291240652001724,
+            0.059140312977901975
+          ]
+        }
+      },
+      "split_seed_digest": "36efa5b9baabed74e79924e880bef63a81b3e80a154859371c17644fbe68d817"
+    },
+    {
+      "split": 1,
+      "arm": "anisotropic",
+      "method": "c6_current",
+      "covered": 77,
+      "area": 0.07634581668928685,
+      "tube": {
+        "method": "c6_current",
+        "alpha": 0.05,
+        "quantile": 3.5607753573056407,
+        "rank": 58,
+        "scales": {
+          "0": [
+            0.04288750345325503,
+            0.03509985613681503
+          ]
+        }
+      },
+      "split_seed_digest": "36efa5b9baabed74e79924e880bef63a81b3e80a154859371c17644fbe68d817"
+    },
+    {
+      "split": 1,
+      "arm": "anisotropic",
+      "method": "continuous_current",
+      "covered": 77,
+      "area": 0.07010736164910515,
+      "tube": {
+        "method": "continuous_current",
+        "alpha": 0.05,
+        "quantile": 3.3174761916688644,
+        "rank": 58,
+        "scales": {
+          "0": [
+            0.04360480091418488,
+            0.036521927898963774
+          ]
+        }
+      },
+      "split_seed_digest": "36efa5b9baabed74e79924e880bef63a81b3e80a154859371c17644fbe68d817"
+    },
+    {
+      "split": 1,
+      "arm": "anisotropic",
+      "method": "global_ellipse",
+      "covered": 77,
+      "area": 0.022154484619853424,
+      "tube": {
+        "centre": [
+          0.00019890504384274788,
+          0.00019328188992081825
+        ],
+        "covariance": [
+          [
+            0.00019943037362791976,
+            0.0002941236919867826
+          ],
+          [
+            0.0002941236919867826,
+            0.0019752410057593366
+          ]
+        ],
+        "quantile": 3.5663574611950977,
+        "rank": 58
+      },
+      "split_seed_digest": "36efa5b9baabed74e79924e880bef63a81b3e80a154859371c17644fbe68d817"
+    }
+  ],
+  "source_sha256": {
+    "tools/study_asymmetric_current_noise.py": "be84ab538f70fea4b15f014f2b563501a300bcef99631ba4f8796d428b3ae052",
+    "tools/study_current_residual_c6.py": "9480689aa5607ea207da810aee872d53ff9920a7c8845009e7db5387579bf806",
+    "tools/study_consensus_regret_pwm.py": "43d3e140590afc2f6eb43abea0181a7931b0fc467f9a61d98d8ac5b981da014b",
+    "tools/run_safe_neural_horizon_pwm_study.py": "52460999dde524d00fe9a240c26ea09e64a4562d3f9ff8aa8f12c9b859299407",
+    "control/cyclic_conformal_reachability.py": "ea02aa3e702e70460ba58c95e107445b26381a4bda72b8b0e016d5fe2217de36",
+    "models/induction_motor_alpha_beta.py": "c008ef84727815c3844bd09c9f61470bc7a4b7de6047fd5bd7a3d059b7750c57",
+    "models/two_level_inverter.py": "99db8b14ba1368303b751a8a263c3873bcf737e2c6fa4b0f832d6fa6583b050d",
+    "config/env.py": "d1a6e106e0838f75bebc99783c9ffce76ff97acef60687dbb94b5bdc03c4d400"
+  },
+  "true_angle_flux_speed_used_by_policy": false,
+  "hardware_claim": false
+}

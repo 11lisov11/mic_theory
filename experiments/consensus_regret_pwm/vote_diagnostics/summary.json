@@ -1,0 +1,54 @@
+{
+  "status": "synthetic_host_only",
+  "seed_range": [
+    40400,
+    40419
+  ],
+  "steps": 2000,
+  "scenarios": [
+    "load_step",
+    "rs_error",
+    "noise_x3"
+  ],
+  "source_sha256": {
+    "tools/study_consensus_regret_pwm.py": "43d3e140590afc2f6eb43abea0181a7931b0fc467f9a61d98d8ac5b981da014b",
+    "tools/run_safe_neural_horizon_pwm_study.py": "52460999dde524d00fe9a240c26ea09e64a4562d3f9ff8aa8f12c9b859299407",
+    "models/induction_motor_alpha_beta.py": "c008ef84727815c3844bd09c9f61470bc7a4b7de6047fd5bd7a3d059b7750c57",
+    "models/two_level_inverter.py": "99db8b14ba1368303b751a8a263c3873bcf737e2c6fa4b0f832d6fa6583b050d",
+    "config/env.py": "d1a6e106e0838f75bebc99783c9ffce76ff97acef60687dbb94b5bdc03c4d400",
+    "tools/study_consensus_vote_diagnostics.py": "62dc2432a3701a9500dc1da1d27e06631f694710c83c78da2f358a9ad0053029"
+  },
+  "hardware_claim": false,
+  "scenarios_summary": [
+    {
+      "scenario": "load_step",
+      "decisions": 40000,
+      "all_models_same_vote": 32190,
+      "two_thirds_vote": 34965,
+      "no_two_thirds_vote": 5035,
+      "candidate_differs_regret": 22,
+      "candidate_differs_minimax": 2295,
+      "no_feasible": 0
+    },
+    {
+      "scenario": "rs_error",
+      "decisions": 40000,
+      "all_models_same_vote": 33771,
+      "two_thirds_vote": 36153,
+      "no_two_thirds_vote": 3847,
+      "candidate_differs_regret": 19,
+      "candidate_differs_minimax": 1790,
+      "no_feasible": 0
+    },
+    {
+      "scenario": "noise_x3",
+      "decisions": 40000,
+      "all_models_same_vote": 34380,
+      "two_thirds_vote": 36439,
+      "no_two_thirds_vote": 3561,
+      "candidate_differs_regret": 17,
+      "candidate_differs_minimax": 1612,
+      "no_feasible": 0
+    }
+  ]
+}

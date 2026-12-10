@@ -1,0 +1,28 @@
+[
+  {
+    "seed": 108200,
+    "scenario": "nominal",
+    "matched": true,
+    "metrics": {
+      "tracking_mae_rad_s": 0.9441618151960657,
+      "estimation_mae_rad_s": 0.9078182014746757,
+      "peak_current_a": 1.2540848579973676,
+      "copper_energy_j": 26.144123734477038,
+      "steady_torque_std_nm": 0.006283870210588025,
+      "flux_reference_norm_budget_wb2s": 0.00015312500000000325
+    }
+  },
+  {
+    "seed": 108201,
+    "scenario": "composite",
+    "matched": false,
+    "metrics": {
+      "tracking_mae_rad_s": 0.7144124925826719,
+      "estimation_mae_rad_s": 0.657864264077264,
+      "peak_current_a": 1.1662266279470475,
+      "copper_energy_j": 30.47441623659099,
+      "steady_torque_std_nm": 0.005138944137736246,
+      "flux_reference_norm_budget_wb2s": 0.00015312500000000325
+    }
+  }
+]

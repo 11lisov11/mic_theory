@@ -1,0 +1,367 @@
+{
+  "seed_metrics": [
+    {
+      "seed": 140200,
+      "profile": "normal",
+      "arm": "boundary_motor",
+      "mean_tracking_mae_rad_s": 1.1492429699569402
+    },
+    {
+      "seed": 140201,
+      "profile": "normal",
+      "arm": "boundary_motor",
+      "mean_tracking_mae_rad_s": 20.495249068560316
+    },
+    {
+      "seed": 140202,
+      "profile": "normal",
+      "arm": "boundary_motor",
+      "mean_tracking_mae_rad_s": 19.47836063837368
+    },
+    {
+      "seed": 140203,
+      "profile": "normal",
+      "arm": "boundary_motor",
+      "mean_tracking_mae_rad_s": 1.1236586173540075
+    },
+    {
+      "seed": 140200,
+      "profile": "normal",
+      "arm": "adaptive_motor",
+      "mean_tracking_mae_rad_s": 2.8325844540130287
+    },
+    {
+      "seed": 140201,
+      "profile": "normal",
+      "arm": "adaptive_motor",
+      "mean_tracking_mae_rad_s": 1.4159792847779344
+    },
+    {
+      "seed": 140202,
+      "profile": "normal",
+      "arm": "adaptive_motor",
+      "mean_tracking_mae_rad_s": 2.461911266639303
+    },
+    {
+      "seed": 140203,
+      "profile": "normal",
+      "arm": "adaptive_motor",
+      "mean_tracking_mae_rad_s": 2.427761533882453
+    },
+    {
+      "seed": 140200,
+      "profile": "normal",
+      "arm": "adaptive_selected",
+      "mean_tracking_mae_rad_s": 2.3994392265414213
+    },
+    {
+      "seed": 140201,
+      "profile": "normal",
+      "arm": "adaptive_selected",
+      "mean_tracking_mae_rad_s": 1.31386438726072
+    },
+    {
+      "seed": 140202,
+      "profile": "normal",
+      "arm": "adaptive_selected",
+      "mean_tracking_mae_rad_s": 2.0481638588726985
+    },
+    {
+      "seed": 140203,
+      "profile": "normal",
+      "arm": "adaptive_selected",
+      "mean_tracking_mae_rad_s": 2.111161935898028
+    },
+    {
+      "seed": 140200,
+      "profile": "low_speed",
+      "arm": "boundary_motor",
+      "mean_tracking_mae_rad_s": 1.7509743949619347
+    },
+    {
+      "seed": 140201,
+      "profile": "low_speed",
+      "arm": "boundary_motor",
+      "mean_tracking_mae_rad_s": 1.7941448827858104
+    },
+    {
+      "seed": 140202,
+      "profile": "low_speed",
+      "arm": "boundary_motor",
+      "mean_tracking_mae_rad_s": 1.5530755388534367
+    },
+    {
+      "seed": 140203,
+      "profile": "low_speed",
+      "arm": "boundary_motor",
+      "mean_tracking_mae_rad_s": 1.7523325431070547
+    },
+    {
+      "seed": 140200,
+      "profile": "low_speed",
+      "arm": "adaptive_motor",
+      "mean_tracking_mae_rad_s": 1.967869171638603
+    },
+    {
+      "seed": 140201,
+      "profile": "low_speed",
+      "arm": "adaptive_motor",
+      "mean_tracking_mae_rad_s": 1.752346962250154
+    },
+    {
+      "seed": 140202,
+      "profile": "low_speed",
+      "arm": "adaptive_motor",
+      "mean_tracking_mae_rad_s": 1.6175526655433816
+    },
+    {
+      "seed": 140203,
+      "profile": "low_speed",
+      "arm": "adaptive_motor",
+      "mean_tracking_mae_rad_s": 1.5484357192457328
+    },
+    {
+      "seed": 140200,
+      "profile": "low_speed",
+      "arm": "adaptive_selected",
+      "mean_tracking_mae_rad_s": 1.4164106571388133
+    },
+    {
+      "seed": 140201,
+      "profile": "low_speed",
+      "arm": "adaptive_selected",
+      "mean_tracking_mae_rad_s": 1.1912027861041952
+    },
+    {
+      "seed": 140202,
+      "profile": "low_speed",
+      "arm": "adaptive_selected",
+      "mean_tracking_mae_rad_s": 1.115488284374166
+    },
+    {
+      "seed": 140203,
+      "profile": "low_speed",
+      "arm": "adaptive_selected",
+      "mean_tracking_mae_rad_s": 1.0246229034663634
+    }
+  ],
+  "snapshot_sample_period_s": 0.01,
+  "snapshot_diagnostics": [
+    {
+      "profile": "low_speed",
+      "arm": "adaptive_selected",
+      "trajectories": 32,
+      "any_wrong_snapshot": 0,
+      "any_definite_snapshot": 4
+    },
+    {
+      "profile": "low_speed",
+      "arm": "adaptive_motor",
+      "trajectories": 32,
+      "any_wrong_snapshot": 0,
+      "any_definite_snapshot": 4
+    },
+    {
+      "profile": "low_speed",
+      "arm": "boundary_motor",
+      "trajectories": 32,
+      "any_wrong_snapshot": 0,
+      "any_definite_snapshot": 5
+    },
+    {
+      "profile": "normal",
+      "arm": "boundary_motor",
+      "trajectories": 32,
+      "any_wrong_snapshot": 0,
+      "any_definite_snapshot": 5
+    },
+    {
+      "profile": "normal",
+      "arm": "adaptive_selected",
+      "trajectories": 32,
+      "any_wrong_snapshot": 0,
+      "any_definite_snapshot": 4
+    },
+    {
+      "profile": "normal",
+      "arm": "adaptive_motor",
+      "trajectories": 32,
+      "any_wrong_snapshot": 0,
+      "any_definite_snapshot": 4
+    }
+  ],
+  "resistive_pair_stator_copper": [
+    {
+      "seed": 140200,
+      "profile": "low_speed",
+      "arm": "adaptive_motor",
+      "stator_copper_ratio": 1.2808708933183683,
+      "expected_ratio": 1.2808708933183481
+    },
+    {
+      "seed": 140200,
+      "profile": "low_speed",
+      "arm": "adaptive_selected",
+      "stator_copper_ratio": 1.2808708933183683,
+      "expected_ratio": 1.2808708933183481
+    },
+    {
+      "seed": 140200,
+      "profile": "low_speed",
+      "arm": "boundary_motor",
+      "stator_copper_ratio": 1.2808708933183457,
+      "expected_ratio": 1.2808708933183481
+    },
+    {
+      "seed": 140200,
+      "profile": "normal",
+      "arm": "adaptive_selected",
+      "stator_copper_ratio": 1.2808708933183632,
+      "expected_ratio": 1.2808708933183481
+    },
+    {
+      "seed": 140200,
+      "profile": "normal",
+      "arm": "adaptive_motor",
+      "stator_copper_ratio": 1.2808708933183632,
+      "expected_ratio": 1.2808708933183481
+    },
+    {
+      "seed": 140200,
+      "profile": "normal",
+      "arm": "boundary_motor",
+      "stator_copper_ratio": 1.280870893318357,
+      "expected_ratio": 1.2808708933183481
+    },
+    {
+      "seed": 140201,
+      "profile": "low_speed",
+      "arm": "boundary_motor",
+      "stator_copper_ratio": 1.3280017047051247,
+      "expected_ratio": 1.328001704705171
+    },
+    {
+      "seed": 140201,
+      "profile": "low_speed",
+      "arm": "adaptive_motor",
+      "stator_copper_ratio": 1.328001704705176,
+      "expected_ratio": 1.328001704705171
+    },
+    {
+      "seed": 140201,
+      "profile": "low_speed",
+      "arm": "adaptive_selected",
+      "stator_copper_ratio": 1.328001704705176,
+      "expected_ratio": 1.328001704705171
+    },
+    {
+      "seed": 140201,
+      "profile": "normal",
+      "arm": "boundary_motor",
+      "stator_copper_ratio": 1.3280017047051436,
+      "expected_ratio": 1.328001704705171
+    },
+    {
+      "seed": 140201,
+      "profile": "normal",
+      "arm": "adaptive_motor",
+      "stator_copper_ratio": 1.3280017047051618,
+      "expected_ratio": 1.328001704705171
+    },
+    {
+      "seed": 140201,
+      "profile": "normal",
+      "arm": "adaptive_selected",
+      "stator_copper_ratio": 1.3280017047051618,
+      "expected_ratio": 1.328001704705171
+    },
+    {
+      "seed": 140202,
+      "profile": "low_speed",
+      "arm": "boundary_motor",
+      "stator_copper_ratio": 1.2918186584024212,
+      "expected_ratio": 1.2918186584024296
+    },
+    {
+      "seed": 140202,
+      "profile": "low_speed",
+      "arm": "adaptive_motor",
+      "stator_copper_ratio": 1.291818658402427,
+      "expected_ratio": 1.2918186584024296
+    },
+    {
+      "seed": 140202,
+      "profile": "low_speed",
+      "arm": "adaptive_selected",
+      "stator_copper_ratio": 1.291818658402427,
+      "expected_ratio": 1.2918186584024296
+    },
+    {
+      "seed": 140202,
+      "profile": "normal",
+      "arm": "boundary_motor",
+      "stator_copper_ratio": 1.2918186584024078,
+      "expected_ratio": 1.2918186584024296
+    },
+    {
+      "seed": 140202,
+      "profile": "normal",
+      "arm": "adaptive_motor",
+      "stator_copper_ratio": 1.2918186584024316,
+      "expected_ratio": 1.2918186584024296
+    },
+    {
+      "seed": 140202,
+      "profile": "normal",
+      "arm": "adaptive_selected",
+      "stator_copper_ratio": 1.2918186584024316,
+      "expected_ratio": 1.2918186584024296
+    },
+    {
+      "seed": 140203,
+      "profile": "low_speed",
+      "arm": "boundary_motor",
+      "stator_copper_ratio": 1.29883220930414,
+      "expected_ratio": 1.2988322093041604
+    },
+    {
+      "seed": 140203,
+      "profile": "low_speed",
+      "arm": "adaptive_motor",
+      "stator_copper_ratio": 1.2988322093041873,
+      "expected_ratio": 1.2988322093041604
+    },
+    {
+      "seed": 140203,
+      "profile": "low_speed",
+      "arm": "adaptive_selected",
+      "stator_copper_ratio": 1.2988322093041873,
+      "expected_ratio": 1.2988322093041604
+    },
+    {
+      "seed": 140203,
+      "profile": "normal",
+      "arm": "adaptive_motor",
+      "stator_copper_ratio": 1.298832209304166,
+      "expected_ratio": 1.2988322093041604
+    },
+    {
+      "seed": 140203,
+      "profile": "normal",
+      "arm": "boundary_motor",
+      "stator_copper_ratio": 1.2988322093041627,
+      "expected_ratio": 1.2988322093041604
+    },
+    {
+      "seed": 140203,
+      "profile": "normal",
+      "arm": "adaptive_selected",
+      "stator_copper_ratio": 1.298832209304166,
+      "expected_ratio": 1.2988322093041604
+    }
+  ],
+  "stator_copper_ratio_range": [
+    1.2808708933183457,
+    1.328001704705176
+  ]
+}

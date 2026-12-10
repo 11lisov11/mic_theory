@@ -81,8 +81,13 @@ class DirectVoltageEnv:
         self.u_q_ref = float(u_q)
 
     def set_torque_command(self, torque_cmd: float) -> None:
-        # Open-loop approximation: map torque command to q-axis voltage.
-        self.set_voltage_dq(0.0, float(torque_cmd))
+        raise NotImplementedError(
+            "DirectVoltageEnv has no calibrated torque actuator; use set_iq_ref for the voltage proxy."
+        )
+
+    def set_iq_ref(self, iq_ref: float) -> None:
+        # Compatibility proxy only. This is q-axis voltage, not torque in N*m.
+        self.set_voltage_dq(0.0, float(iq_ref))
 
     def set_load_torque(self, torque: float) -> None:
         self.load_torque = float(torque)

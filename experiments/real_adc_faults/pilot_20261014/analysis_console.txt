@@ -1,0 +1,526 @@
+{
+  "diagnosis": [
+    {
+      "profile": "normal",
+      "arm": "boundary_motor",
+      "trials": 32,
+      "matrix": [
+        [
+          0,
+          0,
+          0,
+          0,
+          4,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          12,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          12,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          4,
+          0,
+          0
+        ]
+      ],
+      "defined": 4,
+      "correct": 4,
+      "wrong": 0,
+      "coverage": 0.125,
+      "accuracy": 1.0,
+      "uncertain": 28,
+      "failed": 0,
+      "structural_pair_trials": 8,
+      "structural_pair_definite": 0,
+      "max_possible_coverage_if_structural_pair_abstains": 0.75,
+      "registered_coverage_gate_feasible": false,
+      "nonstructural_trials": 24,
+      "nonstructural_defined": 4,
+      "nonstructural_coverage": 0.16666666666666666,
+      "passed": false
+    },
+    {
+      "profile": "normal",
+      "arm": "adaptive_motor",
+      "trials": 32,
+      "matrix": [
+        [
+          0,
+          0,
+          0,
+          0,
+          4,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          12,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          12,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          4,
+          0,
+          0
+        ]
+      ],
+      "defined": 4,
+      "correct": 4,
+      "wrong": 0,
+      "coverage": 0.125,
+      "accuracy": 1.0,
+      "uncertain": 28,
+      "failed": 0,
+      "structural_pair_trials": 8,
+      "structural_pair_definite": 0,
+      "max_possible_coverage_if_structural_pair_abstains": 0.75,
+      "registered_coverage_gate_feasible": false,
+      "nonstructural_trials": 24,
+      "nonstructural_defined": 4,
+      "nonstructural_coverage": 0.16666666666666666,
+      "passed": false
+    },
+    {
+      "profile": "normal",
+      "arm": "adaptive_selected",
+      "trials": 32,
+      "matrix": [
+        [
+          0,
+          0,
+          0,
+          0,
+          4,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          12,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          12,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          4,
+          0,
+          0
+        ]
+      ],
+      "defined": 4,
+      "correct": 4,
+      "wrong": 0,
+      "coverage": 0.125,
+      "accuracy": 1.0,
+      "uncertain": 28,
+      "failed": 0,
+      "structural_pair_trials": 8,
+      "structural_pair_definite": 0,
+      "max_possible_coverage_if_structural_pair_abstains": 0.75,
+      "registered_coverage_gate_feasible": false,
+      "nonstructural_trials": 24,
+      "nonstructural_defined": 4,
+      "nonstructural_coverage": 0.16666666666666666,
+      "passed": false
+    },
+    {
+      "profile": "low_speed",
+      "arm": "boundary_motor",
+      "trials": 32,
+      "matrix": [
+        [
+          0,
+          0,
+          0,
+          0,
+          4,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          12,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          12,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          4,
+          0,
+          0
+        ]
+      ],
+      "defined": 4,
+      "correct": 4,
+      "wrong": 0,
+      "coverage": 0.125,
+      "accuracy": 1.0,
+      "uncertain": 28,
+      "failed": 0,
+      "structural_pair_trials": 8,
+      "structural_pair_definite": 0,
+      "max_possible_coverage_if_structural_pair_abstains": 0.75,
+      "registered_coverage_gate_feasible": false,
+      "nonstructural_trials": 24,
+      "nonstructural_defined": 4,
+      "nonstructural_coverage": 0.16666666666666666,
+      "passed": false
+    },
+    {
+      "profile": "low_speed",
+      "arm": "adaptive_motor",
+      "trials": 32,
+      "matrix": [
+        [
+          0,
+          0,
+          0,
+          0,
+          4,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          12,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          12,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          3,
+          1,
+          0
+        ]
+      ],
+      "defined": 3,
+      "correct": 3,
+      "wrong": 0,
+      "coverage": 0.09375,
+      "accuracy": 1.0,
+      "uncertain": 29,
+      "failed": 0,
+      "structural_pair_trials": 8,
+      "structural_pair_definite": 0,
+      "max_possible_coverage_if_structural_pair_abstains": 0.75,
+      "registered_coverage_gate_feasible": false,
+      "nonstructural_trials": 24,
+      "nonstructural_defined": 3,
+      "nonstructural_coverage": 0.125,
+      "passed": false
+    },
+    {
+      "profile": "low_speed",
+      "arm": "adaptive_selected",
+      "trials": 32,
+      "matrix": [
+        [
+          0,
+          0,
+          0,
+          0,
+          4,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          12,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          0,
+          12,
+          0
+        ],
+        [
+          0,
+          0,
+          0,
+          4,
+          0,
+          0
+        ]
+      ],
+      "defined": 4,
+      "correct": 4,
+      "wrong": 0,
+      "coverage": 0.125,
+      "accuracy": 1.0,
+      "uncertain": 28,
+      "failed": 0,
+      "structural_pair_trials": 8,
+      "structural_pair_definite": 0,
+      "max_possible_coverage_if_structural_pair_abstains": 0.75,
+      "registered_coverage_gate_feasible": false,
+      "nonstructural_trials": 24,
+      "nonstructural_defined": 4,
+      "nonstructural_coverage": 0.16666666666666666,
+      "passed": false
+    }
+  ],
+  "paired": [
+    {
+      "arm": "adaptive_motor",
+      "baseline": "boundary_motor",
+      "profile": "normal",
+      "cases": [
+        "nominal",
+        "motor_Rs",
+        "motor_Rr",
+        "motor_Lm",
+        "inverter_constant",
+        "inverter_phase",
+        "mixed",
+        "inverter_resistive"
+      ],
+      "complete": true,
+      "seed_clusters": 4,
+      "ratios": {
+        "tracking_mae_rad_s": 0.2163074833721851,
+        "stator_copper_j": 0.9739655021066179,
+        "peak_current_a": 1.0103745260141412,
+        "measured_current_rmse_a": 0.9113307892246252
+      },
+      "bootstrap95": {
+        "tracking_mae_rad_s": [
+          0.09701126768005044,
+          2.3143747257966223
+        ],
+        "stator_copper_j": [
+          0.9173881176635786,
+          1.0371130836013185
+        ],
+        "peak_current_a": [
+          0.9787091309766461,
+          1.0581726926459445
+        ],
+        "measured_current_rmse_a": [
+          0.908336729356633,
+          0.91430580409656
+        ]
+      },
+      "breach_trials": {
+        "adaptive_motor": 12,
+        "boundary_motor": 9
+      },
+      "passed": false,
+      "metric_screen_passed": false,
+      "within_registered_reference_budget_confirmed": false,
+      "qualified_gain_under_registered_limits": false
+    },
+    {
+      "arm": "adaptive_selected",
+      "baseline": "adaptive_motor",
+      "profile": "normal",
+      "cases": [
+        "nominal",
+        "motor_Rs",
+        "motor_Rr",
+        "motor_Lm",
+        "inverter_constant",
+        "inverter_phase",
+        "mixed",
+        "inverter_resistive"
+      ],
+      "complete": true,
+      "seed_clusters": 4,
+      "ratios": {
+        "tracking_mae_rad_s": 0.861504227287704,
+        "stator_copper_j": 0.9991750637540483,
+        "peak_current_a": 1.0,
+        "measured_current_rmse_a": 0.9999798994782542
+      },
+      "bootstrap95": {
+        "tracking_mae_rad_s": [
+          0.840042814288295,
+          0.8955599759707688
+        ],
+        "stator_copper_j": [
+          0.998093408926827,
+          1.0009326785049613
+        ],
+        "peak_current_a": [
+          1.0,
+          1.0
+        ],
+        "measured_current_rmse_a": [
+          0.9998730194667798,
+          1.000086766039659
+        ]
+      },
+      "breach_trials": {
+        "adaptive_selected": 12,
+        "adaptive_motor": 12
+      },
+      "passed": true,
+      "metric_screen_passed": true,
+      "within_registered_reference_budget_confirmed": false,
+      "qualified_gain_under_registered_limits": false
+    },
+    {
+      "arm": "adaptive_motor",
+      "baseline": "boundary_motor",
+      "profile": "low_speed",
+      "cases": [
+        "nominal",
+        "motor_Rs",
+        "motor_Rr",
+        "motor_Lm",
+        "inverter_constant",
+        "inverter_phase",
+        "mixed",
+        "inverter_resistive"
+      ],
+      "complete": true,
+      "seed_clusters": 4,
+      "ratios": {
+        "tracking_mae_rad_s": 1.0052079434321322,
+        "stator_copper_j": 1.046007132173369,
+        "peak_current_a": 0.9931672028276229,
+        "measured_current_rmse_a": 0.9829213622573137
+      },
+      "bootstrap95": {
+        "tracking_mae_rad_s": [
+          0.9196464808261822,
+          1.0864027995256087
+        ],
+        "stator_copper_j": [
+          1.0070827909348024,
+          1.116669208914136
+        ],
+        "peak_current_a": [
+          0.9612706176705688,
+          1.014732966426803
+        ],
+        "measured_current_rmse_a": [
+          0.9801701453556669,
+          0.9845991596937866
+        ]
+      },
+      "breach_trials": {
+        "adaptive_motor": 9,
+        "boundary_motor": 8
+      },
+      "passed": false,
+      "metric_screen_passed": false,
+      "within_registered_reference_budget_confirmed": false,
+      "qualified_gain_under_registered_limits": false
+    },
+    {
+      "arm": "adaptive_selected",
+      "baseline": "adaptive_motor",
+      "profile": "low_speed",
+      "cases": [
+        "nominal",
+        "motor_Rs",
+        "motor_Rr",
+        "motor_Lm",
+        "inverter_constant",
+        "inverter_phase",
+        "mixed",
+        "inverter_resistive"
+      ],
+      "complete": true,
+      "seed_clusters": 4,
+      "ratios": {
+        "tracking_mae_rad_s": 0.6894544909617475,
+        "stator_copper_j": 1.0136767891077663,
+        "peak_current_a": 1.0,
+        "measured_current_rmse_a": 1.0000050449186582
+      },
+      "bootstrap95": {
+        "tracking_mae_rad_s": [
+          0.668920766707949,
+          0.7106148258518047
+        ],
+        "stator_copper_j": [
+          1.0063098720184132,
+          1.0217013727842257
+        ],
+        "peak_current_a": [
+          1.0,
+          1.0
+        ],
+        "measured_current_rmse_a": [
+          0.999968485623723,
+          1.0000520023677586
+        ]
+      },
+      "breach_trials": {
+        "adaptive_selected": 9,
+        "adaptive_motor": 9
+      },
+      "passed": false,
+      "metric_screen_passed": false,
+      "within_registered_reference_budget_confirmed": false,
+      "qualified_gain_under_registered_limits": false
+    }
+  ]
+}

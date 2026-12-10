@@ -2,6 +2,10 @@
 
 Simulation, estimation and supervisory control for induction motors. This repository contains the machine models, controller comparisons, experiment protocols and publication artifacts. The companion [MIC AI Drive Bench](https://github.com/11lisov11/mic_practice) documents the STM32G431 development stand and its firmware.
 
+## Research data and replication
+
+The [experiment directory](experiments/) contains protocols, summaries and small tables. For full-resolution tables, extract [mic-experiment-tables.zip](https://github.com/11lisov11/mic_theory/releases/tag/experiment-tables-2026-12-10) at the repository root. The archive preserves relative paths and includes a SHA-256 manifest. The [AIR56 rotor dataset](https://github.com/11lisov11/mic_theory/releases/tag/air56-rotor-data-2026-12-10) contains simulation outputs, CAD and figures. The [TEBTRANS replication package](https://github.com/11lisov11/mic_theory/tree/codex/tebtrans-2026-results/paper/tebtrans_2026) includes the article and its parameter-identification experiments.
+
 ## Current results
 
 | Research track | Evidence | Scope |

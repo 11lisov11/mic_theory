@@ -1,0 +1,18 @@
+{
+  "seed": 140200,
+  "scenario": "inverter_phase",
+  "profile": "low_speed",
+  "arm": "adaptive_motor",
+  "seed_already_consumed": true,
+  "new_confirmation": false,
+  "hardware_operated": false,
+  "identical_input_measurement_tape": true,
+  "identical_outcome_metrics": true,
+  "configured_current_limit_a": 1.25,
+  "max_id_reference_a": 1.461035135062169,
+  "max_reference_norm_a": 1.461035135062169,
+  "reference_over_limit_steps": 594,
+  "minimum_estimated_lm_h": 0.23955618287379993,
+  "source_level_min_lm_h": 0.23955618287379993,
+  "source_level_max_unclipped_id_a": 1.461035135062169
+}

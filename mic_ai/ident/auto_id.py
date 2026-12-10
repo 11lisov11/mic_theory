@@ -5,7 +5,7 @@
 from __future__ import annotations
 
 import math
-from datetime import datetime
+from datetime import datetime, timezone
 from dataclasses import replace
 from typing import Any, Optional
 
@@ -253,7 +253,7 @@ def run_auto_identification(
                 continue
             rel_error[key] = abs(est_val - true_val) / abs(true_val) * 100.0
 
-    timestamp = datetime.utcnow().isoformat() + "Z"
+    timestamp = datetime.now(timezone.utc).isoformat().replace("+00:00", "Z")
     return IdentificationResult(
         motor_name=motor_name,
         source=source,
@@ -333,16 +333,10 @@ def run_full_identification(
         torque_ref, runup_time, coast_time = _pick_mech_params(env)
         data_mech, meta_mech = run_mech_runup_coast_test(env, torque_ref=torque_ref, runup_time=runup_time, coast_time=coast_time)
 
-    init_J = getattr(getattr(env, "motor_true_params", None), "J", None)
-    init_B = getattr(getattr(env, "motor_true_params", None), "B", None)
-    if init_J is None and hasattr(env, "motor_true_params"):
-        init_J = getattr(env.motor_true_params, "J", None)
-    if init_B is None and hasattr(env, "motor_true_params"):
-        init_B = getattr(env.motor_true_params, "B", None)
-    if init_J is None:
-        init_J = 0.01
-    if init_B is None:
-        init_B = 1e-3
+    # These are explicit priors, not simulator truth. Ground truth may only be
+    # read after fitting to calculate synthetic-study error metrics.
+    init_J = 0.01
+    init_B = 1e-3
 
     initial_est = MotorParamsEstimated(
         Rs=Rs_est,
@@ -375,16 +369,26 @@ def run_full_identification(
     }
 
     env_factory = _build_env_model_factory(env) if env is not None else None
-    refinement_meta: dict[str, Any] = {"enabled": enable_refine, "method": "multi_test_least_squares"}
+    torque_mode = str(meta_mech.get("torque_command_mode", "unknown"))
+    mechanical_identifiable = torque_mode == "torque_command"
+    refinement_meta: dict[str, Any] = {
+        "enabled": enable_refine,
+        "method": "multi_test_least_squares",
+        "initial_prior_source": "explicit_defaults_or_caller_override",
+        "mechanical_identifiable": mechanical_identifiable,
+    }
     estimated = initial_est
 
-    if enable_refine and env_factory is not None:
+    if enable_refine and env_factory is not None and mechanical_identifiable:
         try:
             estimated = refine_params_multi_test(data_tests, initial_est, env_factory, use_rr=True)
             refinement_meta["status"] = "ok"
         except Exception as exc:  # pragma: no cover - зависит от scipy/окружения
             refinement_meta["status"] = "failed"
             refinement_meta["error"] = str(exc)
+    elif enable_refine and not mechanical_identifiable:
+        refinement_meta["status"] = "skipped"
+        refinement_meta["reason"] = "mechanical_input_is_not_a_calibrated_torque_command"
     elif enable_refine and env is None:
         refinement_meta["status"] = "skipped"
         refinement_meta["reason"] = "env_not_provided_for_refine"
@@ -413,7 +417,7 @@ def run_full_identification(
         "refinement": refinement_meta,
     }
 
-    timestamp = datetime.utcnow().isoformat() + "Z"
+    timestamp = datetime.now(timezone.utc).isoformat().replace("+00:00", "Z")
     return IdentificationResult(
         motor_name=motor_name,
         source=source,

@@ -1,0 +1,3511 @@
+{
+  "aggregates": [
+    {
+      "scenario": "nominal",
+      "method": "none_q00001",
+      "complete": true,
+      "failures": 0,
+      "current_breaches": 0,
+      "recovery_censored": 0,
+      "identification_censored": 1,
+      "final_leakage_relative_error": 0.06414401862796981,
+      "late_speed_mae_trace_rad_s": 2.1884337523091513,
+      "tracking_mae_rad_s": 1.970408464288096,
+      "peak_current_a": 1.2427252241745723,
+      "copper_energy_j": 24.744630445259947,
+      "steady_torque_std_nm": 0.006464478192214135,
+      "steady_current_std_a": 0.012563879288317172,
+      "probe_voltage_energy_v2s": 0.0,
+      "runtime_s": 9.494583450010396,
+      "final_rs_relative_error": 0.000745575462310466
+    },
+    {
+      "scenario": "nominal",
+      "method": "none_q001",
+      "complete": true,
+      "failures": 0,
+      "current_breaches": 0,
+      "recovery_censored": 1,
+      "identification_censored": 1,
+      "final_leakage_relative_error": 0.07310106471266287,
+      "late_speed_mae_trace_rad_s": 2.593653942917096,
+      "tracking_mae_rad_s": 2.3516752319496077,
+      "peak_current_a": 1.2223410822506406,
+      "copper_energy_j": 24.769058063842984,
+      "steady_torque_std_nm": 0.006248152465096593,
+      "steady_current_std_a": 0.012222860510228063,
+      "probe_voltage_energy_v2s": 0.0,
+      "runtime_s": 9.337620949998382,
+      "final_rs_relative_error": 0.01890979905460577
+    },
+    {
+      "scenario": "nominal",
+      "method": "none_q01",
+      "complete": true,
+      "failures": 0,
+      "current_breaches": 0,
+      "recovery_censored": 0,
+      "identification_censored": 1,
+      "final_leakage_relative_error": 0.0477540511541919,
+      "late_speed_mae_trace_rad_s": 2.4392560657100377,
+      "tracking_mae_rad_s": 2.370010911461236,
+      "peak_current_a": 1.2436318961460326,
+      "copper_energy_j": 24.859979396812797,
+      "steady_torque_std_nm": 0.006283213556552496,
+      "steady_current_std_a": 0.012809072048132836,
+      "probe_voltage_energy_v2s": 0.0,
+      "runtime_s": 9.415691100002732,
+      "final_rs_relative_error": 0.010959760018131592
+    },
+    {
+      "scenario": "nominal",
+      "method": "none_q1",
+      "complete": true,
+      "failures": 0,
+      "current_breaches": 0,
+      "recovery_censored": 0,
+      "identification_censored": 1,
+      "final_leakage_relative_error": 0.07859238993691037,
+      "late_speed_mae_trace_rad_s": 2.029832683005785,
+      "tracking_mae_rad_s": 2.234159455000066,
+      "peak_current_a": 1.1989273538328513,
+      "copper_energy_j": 24.864805889779927,
+      "steady_torque_std_nm": 0.006730335130190706,
+      "steady_current_std_a": 0.01403898520535009,
+      "probe_voltage_energy_v2s": 0.0,
+      "runtime_s": 9.199095250005485,
+      "final_rs_relative_error": 0.04803452242881201
+    },
+    {
+      "scenario": "nominal",
+      "method": "ramp_100ms_q00001",
+      "complete": true,
+      "failures": 0,
+      "current_breaches": 0,
+      "recovery_censored": 0,
+      "identification_censored": 1,
+      "final_leakage_relative_error": 0.012460601222498258,
+      "late_speed_mae_trace_rad_s": 2.19214169044635,
+      "tracking_mae_rad_s": 1.9768462320736322,
+      "peak_current_a": 1.2394428600123781,
+      "copper_energy_j": 24.729982529288115,
+      "steady_torque_std_nm": 0.0063627789274260885,
+      "steady_current_std_a": 0.012489283568215818,
+      "probe_voltage_energy_v2s": 1.6000000000000294,
+      "runtime_s": 9.788473649998195,
+      "final_rs_relative_error": 0.0008705505074099729
+    },
+    {
+      "scenario": "nominal",
+      "method": "ramp_100ms_q001",
+      "complete": true,
+      "failures": 0,
+      "current_breaches": 0,
+      "recovery_censored": 1,
+      "identification_censored": 1,
+      "final_leakage_relative_error": 0.013065651209504647,
+      "late_speed_mae_trace_rad_s": 2.6027182082594584,
+      "tracking_mae_rad_s": 2.3679380349416714,
+      "peak_current_a": 1.2189412248333187,
+      "copper_energy_j": 24.753343229467312,
+      "steady_torque_std_nm": 0.006257816688703009,
+      "steady_current_std_a": 0.012383143260616906,
+      "probe_voltage_energy_v2s": 1.6000000000000294,
+      "runtime_s": 9.66587920000893,
+      "final_rs_relative_error": 0.018744405715901635
+    },
+    {
+      "scenario": "nominal",
+      "method": "ramp_100ms_q01",
+      "complete": true,
+      "failures": 0,
+      "current_breaches": 0,
+      "recovery_censored": 0,
+      "identification_censored": 1,
+      "final_leakage_relative_error": 0.013000705178597582,
+      "late_speed_mae_trace_rad_s": 2.5714890066170684,
+      "tracking_mae_rad_s": 2.468153194588352,
+      "peak_current_a": 1.2390775336951048,
+      "copper_energy_j": 24.852278252101904,
+      "steady_torque_std_nm": 0.006257079953280334,
+      "steady_current_std_a": 0.012616704650464751,
+      "probe_voltage_energy_v2s": 1.6000000000000294,
+      "runtime_s": 9.685204850000446,
+      "final_rs_relative_error": 0.00934623024918202
+    },
+    {
+      "scenario": "nominal",
+      "method": "ramp_100ms_q1",
+      "complete": true,
+      "failures": 0,
+      "current_breaches": 0,
+      "recovery_censored": 0,
+      "identification_censored": 1,
+      "final_leakage_relative_error": 0.01435356885304978,
+      "late_speed_mae_trace_rad_s": 2.0943193874191497,
+      "tracking_mae_rad_s": 2.309731251268338,
+      "peak_current_a": 1.1988563227993678,
+      "copper_energy_j": 24.867613105084622,
+      "steady_torque_std_nm": 0.006765104375556168,
+      "steady_current_std_a": 0.014292461563121734,
+      "probe_voltage_energy_v2s": 1.6000000000000294,
+      "runtime_s": 9.610208900005091,
+      "final_rs_relative_error": 0.04971021378790047
+    },
+    {
+      "scenario": "parameter_drift",
+      "method": "none_q00001",
+      "complete": true,
+      "failures": 0,
+      "current_breaches": 0,
+      "recovery_censored": 0,
+      "identification_censored": 2,
+      "final_leakage_relative_error": 0.12552050139288445,
+      "late_speed_mae_trace_rad_s": 1.3768686679756232,
+      "tracking_mae_rad_s": 1.588120981016835,
+      "peak_current_a": 1.3429461388386283,
+      "copper_energy_j": 35.65192006510922,
+      "steady_torque_std_nm": 0.00574833287469794,
+      "steady_current_std_a": 0.011421826499579412,
+      "probe_voltage_energy_v2s": 0.0,
+      "runtime_s": 9.124435600009747,
+      "final_rs_relative_error": 0.20974952243334477
+    },
+    {
+      "scenario": "parameter_drift",
+      "method": "none_q001",
+      "complete": true,
+      "failures": 0,
+      "current_breaches": 0,
+      "recovery_censored": 0,
+      "identification_censored": 1,
+      "final_leakage_relative_error": 0.06835132427086821,
+      "late_speed_mae_trace_rad_s": 2.5368832965482153,
+      "tracking_mae_rad_s": 2.363236958151806,
+      "peak_current_a": 1.3293317426463243,
+      "copper_energy_j": 35.781871124528195,
+      "steady_torque_std_nm": 0.006517274264822707,
+      "steady_current_std_a": 0.012012190195315835,
+      "probe_voltage_energy_v2s": 0.0,
+      "runtime_s": 9.220270099991467,
+      "final_rs_relative_error": 0.013365584374386452
+    },
+    {
+      "scenario": "parameter_drift",
+      "method": "none_q01",
+      "complete": true,
+      "failures": 0,
+      "current_breaches": 0,
+      "recovery_censored": 0,
+      "identification_censored": 1,
+      "final_leakage_relative_error": 0.04798813219407039,
+      "late_speed_mae_trace_rad_s": 1.98014914842033,
+      "tracking_mae_rad_s": 1.984959656186224,
+      "peak_current_a": 1.374205529838989,
+      "copper_energy_j": 35.81136410376753,
+      "steady_torque_std_nm": 0.006609483101976812,
+      "steady_current_std_a": 0.013105952414251935,
+      "probe_voltage_energy_v2s": 0.0,
+      "runtime_s": 9.246279500002856,
+      "final_rs_relative_error": 0.020691617584239985
+    },
+    {
+      "scenario": "parameter_drift",
+      "method": "none_q1",
+      "complete": true,
+      "failures": 0,
+      "current_breaches": 0,
+      "recovery_censored": 0,
+      "identification_censored": 0,
+      "final_leakage_relative_error": 0.03996078861400443,
+      "late_speed_mae_trace_rad_s": 0.8543496915141192,
+      "tracking_mae_rad_s": 1.2635020995220252,
+      "peak_current_a": 1.340139166439303,
+      "copper_energy_j": 35.72942029849419,
+      "steady_torque_std_nm": 0.007863011050897066,
+      "steady_current_std_a": 0.015907486638687483,
+      "probe_voltage_energy_v2s": 0.0,
+      "runtime_s": 9.018623049996677,
+      "final_rs_relative_error": 0.05579572255229209
+    },
+    {
+      "scenario": "parameter_drift",
+      "method": "ramp_100ms_q00001",
+      "complete": true,
+      "failures": 0,
+      "current_breaches": 0,
+      "recovery_censored": 0,
+      "identification_censored": 0,
+      "final_leakage_relative_error": 0.015310856115963445,
+      "late_speed_mae_trace_rad_s": 1.481678915984392,
+      "tracking_mae_rad_s": 1.667155649928222,
+      "peak_current_a": 1.3414792503572324,
+      "copper_energy_j": 35.6380286616353,
+      "steady_torque_std_nm": 0.005954856307293109,
+      "steady_current_std_a": 0.011502743568759986,
+      "probe_voltage_energy_v2s": 1.6000000000000294,
+      "runtime_s": 9.563785799997277,
+      "final_rs_relative_error": 0.20855754015521988
+    },
+    {
+      "scenario": "parameter_drift",
+      "method": "ramp_100ms_q001",
+      "complete": true,
+      "failures": 0,
+      "current_breaches": 0,
+      "recovery_censored": 0,
+      "identification_censored": 1,
+      "final_leakage_relative_error": 0.013839010133069096,
+      "late_speed_mae_trace_rad_s": 2.5423979383550868,
+      "tracking_mae_rad_s": 2.38568829723108,
+      "peak_current_a": 1.3240970936011465,
+      "copper_energy_j": 35.75778971108312,
+      "steady_torque_std_nm": 0.0065386809092725295,
+      "steady_current_std_a": 0.012259239654128534,
+      "probe_voltage_energy_v2s": 1.6000000000000294,
+      "runtime_s": 9.525062800006708,
+      "final_rs_relative_error": 0.015119382052279029
+    },
+    {
+      "scenario": "parameter_drift",
+      "method": "ramp_100ms_q01",
+      "complete": true,
+      "failures": 0,
+      "current_breaches": 0,
+      "recovery_censored": 0,
+      "identification_censored": 0,
+      "final_leakage_relative_error": 0.01124368025900141,
+      "late_speed_mae_trace_rad_s": 2.0617142529984767,
+      "tracking_mae_rad_s": 2.041125016015357,
+      "peak_current_a": 1.3696542381098584,
+      "copper_energy_j": 35.80837804603493,
+      "steady_torque_std_nm": 0.006550884054727308,
+      "steady_current_std_a": 0.012655429028497239,
+      "probe_voltage_energy_v2s": 1.6000000000000294,
+      "runtime_s": 9.255384699994465,
+      "final_rs_relative_error": 0.018878396355867577
+    },
+    {
+      "scenario": "parameter_drift",
+      "method": "ramp_100ms_q1",
+      "complete": true,
+      "failures": 0,
+      "current_breaches": 0,
+      "recovery_censored": 0,
+      "identification_censored": 0,
+      "final_leakage_relative_error": 0.012688919396640908,
+      "late_speed_mae_trace_rad_s": 0.9130123232239703,
+      "tracking_mae_rad_s": 1.3048909994333355,
+      "peak_current_a": 1.3388842431318522,
+      "copper_energy_j": 35.73408247914706,
+      "steady_torque_std_nm": 0.007822464505779673,
+      "steady_current_std_a": 0.015789703400312976,
+      "probe_voltage_energy_v2s": 1.6000000000000294,
+      "runtime_s": 9.56201510001847,
+      "final_rs_relative_error": 0.05694624828063338
+    },
+    {
+      "scenario": "composite",
+      "method": "none_q00001",
+      "complete": true,
+      "failures": 0,
+      "current_breaches": 0,
+      "recovery_censored": 0,
+      "identification_censored": 1,
+      "final_leakage_relative_error": 0.07141308573956284,
+      "late_speed_mae_trace_rad_s": 0.6757453979361804,
+      "tracking_mae_rad_s": 0.9926685414994503,
+      "peak_current_a": 1.3673581105358465,
+      "copper_energy_j": 35.47907431465102,
+      "steady_torque_std_nm": 0.005799682400071972,
+      "steady_current_std_a": 0.011332830490659754,
+      "probe_voltage_energy_v2s": 0.0,
+      "runtime_s": 25.072466249999707,
+      "final_rs_relative_error": 0.20936107665063353
+    },
+    {
+      "scenario": "composite",
+      "method": "none_q001",
+      "complete": true,
+      "failures": 0,
+      "current_breaches": 0,
+      "recovery_censored": 0,
+      "identification_censored": 1,
+      "final_leakage_relative_error": 0.06315195690800163,
+      "late_speed_mae_trace_rad_s": 1.5232113093430497,
+      "tracking_mae_rad_s": 1.5657392452743195,
+      "peak_current_a": 1.36413262621237,
+      "copper_energy_j": 35.5761437573323,
+      "steady_torque_std_nm": 0.007052041920408685,
+      "steady_current_std_a": 0.013116186362697926,
+      "probe_voltage_energy_v2s": 0.0,
+      "runtime_s": 24.986124799994286,
+      "final_rs_relative_error": 0.015330548643559871
+    },
+    {
+      "scenario": "composite",
+      "method": "none_q01",
+      "complete": true,
+      "failures": 0,
+      "current_breaches": 0,
+      "recovery_censored": 0,
+      "identification_censored": 1,
+      "final_leakage_relative_error": 0.14764238434977556,
+      "late_speed_mae_trace_rad_s": 1.1216824613377407,
+      "tracking_mae_rad_s": 1.2689044803590335,
+      "peak_current_a": 1.4247163007335528,
+      "copper_energy_j": 35.484455833286695,
+      "steady_torque_std_nm": 0.007360162817357503,
+      "steady_current_std_a": 0.014561422234029437,
+      "probe_voltage_energy_v2s": 0.0,
+      "runtime_s": 24.955446799998754,
+      "final_rs_relative_error": 0.03215057006496952
+    },
+    {
+      "scenario": "composite",
+      "method": "none_q1",
+      "complete": true,
+      "failures": 0,
+      "current_breaches": 0,
+      "recovery_censored": 0,
+      "identification_censored": 0,
+      "final_leakage_relative_error": 0.06862065522354771,
+      "late_speed_mae_trace_rad_s": 1.338762222069044,
+      "tracking_mae_rad_s": 1.780289439765078,
+      "peak_current_a": 1.3298455395349884,
+      "copper_energy_j": 35.129720235420535,
+      "steady_torque_std_nm": 0.007647215159067588,
+      "steady_current_std_a": 0.015149849626328045,
+      "probe_voltage_energy_v2s": 0.0,
+      "runtime_s": 25.203737200019532,
+      "final_rs_relative_error": 0.044897062408127686
+    },
+    {
+      "scenario": "composite",
+      "method": "ramp_100ms_q00001",
+      "complete": true,
+      "failures": 0,
+      "current_breaches": 0,
+      "recovery_censored": 0,
+      "identification_censored": 0,
+      "final_leakage_relative_error": 0.006075775755279789,
+      "late_speed_mae_trace_rad_s": 0.8091450271989802,
+      "tracking_mae_rad_s": 1.0838501322584049,
+      "peak_current_a": 1.3675384151486272,
+      "copper_energy_j": 35.471608576610706,
+      "steady_torque_std_nm": 0.0058380130924389475,
+      "steady_current_std_a": 0.011068354466812369,
+      "probe_voltage_energy_v2s": 1.6000000000000294,
+      "runtime_s": 26.068083700010902,
+      "final_rs_relative_error": 0.20891469858373668
+    },
+    {
+      "scenario": "composite",
+      "method": "ramp_100ms_q001",
+      "complete": true,
+      "failures": 0,
+      "current_breaches": 0,
+      "recovery_censored": 0,
+      "identification_censored": 0,
+      "final_leakage_relative_error": 0.010621675905491235,
+      "late_speed_mae_trace_rad_s": 1.5912855107060957,
+      "tracking_mae_rad_s": 1.6234675173549893,
+      "peak_current_a": 1.3520074472660666,
+      "copper_energy_j": 35.56653512497399,
+      "steady_torque_std_nm": 0.0070355089953052456,
+      "steady_current_std_a": 0.013084417452367266,
+      "probe_voltage_energy_v2s": 1.6000000000000294,
+      "runtime_s": 26.4154198999895,
+      "final_rs_relative_error": 0.01500457042518566
+    },
+    {
+      "scenario": "composite",
+      "method": "ramp_100ms_q01",
+      "complete": true,
+      "failures": 0,
+      "current_breaches": 0,
+      "recovery_censored": 0,
+      "identification_censored": 0,
+      "final_leakage_relative_error": 0.006443256956158383,
+      "late_speed_mae_trace_rad_s": 1.226462311439435,
+      "tracking_mae_rad_s": 1.3514664628307993,
+      "peak_current_a": 1.4151172153944174,
+      "copper_energy_j": 35.496997069013744,
+      "steady_torque_std_nm": 0.007491339457067703,
+      "steady_current_std_a": 0.014149488166232037,
+      "probe_voltage_energy_v2s": 1.6000000000000294,
+      "runtime_s": 26.267600749983103,
+      "final_rs_relative_error": 0.02422222100741811
+    },
+    {
+      "scenario": "composite",
+      "method": "ramp_100ms_q1",
+      "complete": true,
+      "failures": 0,
+      "current_breaches": 0,
+      "recovery_censored": 0,
+      "identification_censored": 1,
+      "final_leakage_relative_error": 0.016976562981632415,
+      "late_speed_mae_trace_rad_s": 1.4177513494595697,
+      "tracking_mae_rad_s": 1.817112282262199,
+      "peak_current_a": 1.334844505007192,
+      "copper_energy_j": 35.14034184177459,
+      "steady_torque_std_nm": 0.007599676927922315,
+      "steady_current_std_a": 0.014791634278912915,
+      "probe_voltage_energy_v2s": 1.6000000000000294,
+      "runtime_s": 26.497708200011402,
+      "final_rs_relative_error": 0.04921071118762099
+    },
+    {
+      "scenario": "slow_composite",
+      "method": "none_q00001",
+      "complete": true,
+      "failures": 0,
+      "current_breaches": 0,
+      "recovery_censored": 2,
+      "identification_censored": 1,
+      "final_leakage_relative_error": 0.05512856600278593,
+      "late_speed_mae_trace_rad_s": 0.7566506222162107,
+      "tracking_mae_rad_s": 1.757838540456667,
+      "peak_current_a": 1.346267971867089,
+      "copper_energy_j": 33.80554346809683,
+      "steady_torque_std_nm": 0.007964465613696965,
+      "steady_current_std_a": 0.01418008312622648,
+      "probe_voltage_energy_v2s": 0.0,
+      "runtime_s": 29.824020450003445,
+      "final_rs_relative_error": 0.1355045776309164
+    },
+    {
+      "scenario": "slow_composite",
+      "method": "none_q001",
+      "complete": true,
+      "failures": 0,
+      "current_breaches": 0,
+      "recovery_censored": 2,
+      "identification_censored": 2,
+      "final_leakage_relative_error": 0.10165176999461922,
+      "late_speed_mae_trace_rad_s": 2.240544961574871,
+      "tracking_mae_rad_s": 2.8892758820251307,
+      "peak_current_a": 1.3026979479929992,
+      "copper_energy_j": 34.1058062928219,
+      "steady_torque_std_nm": 0.006936578379737641,
+      "steady_current_std_a": 0.010576061726281168,
+      "probe_voltage_energy_v2s": 0.0,
+      "runtime_s": 30.028340199991362,
+      "final_rs_relative_error": 0.005862317186636434
+    },
+    {
+      "scenario": "slow_composite",
+      "method": "none_q01",
+      "complete": true,
+      "failures": 0,
+      "current_breaches": 0,
+      "recovery_censored": 2,
+      "identification_censored": 0,
+      "final_leakage_relative_error": 0.006843480002911351,
+      "late_speed_mae_trace_rad_s": 2.6542387004016765,
+      "tracking_mae_rad_s": 3.9865278407224314,
+      "peak_current_a": 1.3237848652265463,
+      "copper_energy_j": 33.71281759583775,
+      "steady_torque_std_nm": 0.007529680951195111,
+      "steady_current_std_a": 0.012098071234563683,
+      "probe_voltage_energy_v2s": 0.0,
+      "runtime_s": 29.97552774999349,
+      "final_rs_relative_error": 0.010588869003840262
+    },
+    {
+      "scenario": "slow_composite",
+      "method": "none_q1",
+      "complete": true,
+      "failures": 0,
+      "current_breaches": 0,
+      "recovery_censored": 2,
+      "identification_censored": 1,
+      "final_leakage_relative_error": 0.061829314349679476,
+      "late_speed_mae_trace_rad_s": 2.3096150221870815,
+      "tracking_mae_rad_s": 5.617090383127426,
+      "peak_current_a": 1.3228004448229276,
+      "copper_energy_j": 32.763691539338,
+      "steady_torque_std_nm": 0.007877765288536355,
+      "steady_current_std_a": 0.014150115591986579,
+      "probe_voltage_energy_v2s": 0.0,
+      "runtime_s": 29.71265175001463,
+      "final_rs_relative_error": 0.04941338708093812
+    },
+    {
+      "scenario": "slow_composite",
+      "method": "ramp_100ms_q00001",
+      "complete": true,
+      "failures": 0,
+      "current_breaches": 0,
+      "recovery_censored": 2,
+      "identification_censored": 1,
+      "final_leakage_relative_error": 0.036302377626721394,
+      "late_speed_mae_trace_rad_s": 0.7405956674476666,
+      "tracking_mae_rad_s": 1.7571983443502295,
+      "peak_current_a": 1.3606321046099223,
+      "copper_energy_j": 33.79608104575246,
+      "steady_torque_std_nm": 0.007939817953186566,
+      "steady_current_std_a": 0.014120484972227915,
+      "probe_voltage_energy_v2s": 1.6000000000000294,
+      "runtime_s": 30.388241399996332,
+      "final_rs_relative_error": 0.13524704251940767
+    },
+    {
+      "scenario": "slow_composite",
+      "method": "ramp_100ms_q001",
+      "complete": true,
+      "failures": 0,
+      "current_breaches": 0,
+      "recovery_censored": 2,
+      "identification_censored": 1,
+      "final_leakage_relative_error": 0.03999734570970287,
+      "late_speed_mae_trace_rad_s": 2.2681933454179903,
+      "tracking_mae_rad_s": 2.8160805305132617,
+      "peak_current_a": 1.301537507848126,
+      "copper_energy_j": 34.13808361867957,
+      "steady_torque_std_nm": 0.0072456182565166245,
+      "steady_current_std_a": 0.011166134571131517,
+      "probe_voltage_energy_v2s": 1.6000000000000294,
+      "runtime_s": 29.92301804998715,
+      "final_rs_relative_error": 0.007612155467242421
+    },
+    {
+      "scenario": "slow_composite",
+      "method": "ramp_100ms_q01",
+      "complete": true,
+      "failures": 0,
+      "current_breaches": 0,
+      "recovery_censored": 2,
+      "identification_censored": 1,
+      "final_leakage_relative_error": 0.03820470422005878,
+      "late_speed_mae_trace_rad_s": 2.5829719216741527,
+      "tracking_mae_rad_s": 3.663079379692165,
+      "peak_current_a": 1.3654266303542515,
+      "copper_energy_j": 33.82477266858548,
+      "steady_torque_std_nm": 0.008094729413184214,
+      "steady_current_std_a": 0.013099912969658557,
+      "probe_voltage_energy_v2s": 1.6000000000000294,
+      "runtime_s": 30.3083298499987,
+      "final_rs_relative_error": 0.029227719206061042
+    },
+    {
+      "scenario": "slow_composite",
+      "method": "ramp_100ms_q1",
+      "complete": true,
+      "failures": 0,
+      "current_breaches": 0,
+      "recovery_censored": 2,
+      "identification_censored": 1,
+      "final_leakage_relative_error": 0.02873144270468886,
+      "late_speed_mae_trace_rad_s": 3.0654450445481256,
+      "tracking_mae_rad_s": 5.971538592969837,
+      "peak_current_a": 1.3311372568492237,
+      "copper_energy_j": 32.73852335234012,
+      "steady_torque_std_nm": 0.008125447368046497,
+      "steady_current_std_a": 0.015370326322283573,
+      "probe_voltage_energy_v2s": 1.6000000000000294,
+      "runtime_s": 30.630762550004874,
+      "final_rs_relative_error": 0.09707042304583285
+    }
+  ],
+  "within_common_density": [
+    {
+      "case": "nominal",
+      "candidate": "ramp_100ms_q00001",
+      "reference": "none_q00001",
+      "valid": true,
+      "metrics": {
+        "final_leakage_relative_error": {
+          "candidate_mean": 0.012460601222498258,
+          "reference_mean": 0.06414401862796981,
+          "ratio": 0.1942597531153879,
+          "paired_seed_ratios": [
+            4.613042776866584,
+            0.0060289859169268345
+          ]
+        },
+        "late_speed_mae_trace_rad_s": {
+          "candidate_mean": 2.19214169044635,
+          "reference_mean": 2.1884337523091513,
+          "ratio": 1.0016943341937066,
+          "paired_seed_ratios": [
+            1.037892168700607,
+            0.9802299593526556
+          ]
+        },
+        "tracking_mae_rad_s": {
+          "candidate_mean": 1.9768462320736322,
+          "reference_mean": 1.970408464288096,
+          "ratio": 1.0032672249953323,
+          "paired_seed_ratios": [
+            1.0316422464464137,
+            0.9847930147305363
+          ]
+        },
+        "peak_current_a": {
+          "candidate_mean": 1.2394428600123781,
+          "reference_mean": 1.2427252241745723,
+          "ratio": 0.9973587369932284,
+          "paired_seed_ratios": [
+            0.9898740574727376,
+            1.0047032879378694
+          ]
+        },
+        "copper_energy_j": {
+          "candidate_mean": 24.729982529288115,
+          "reference_mean": 24.744630445259947,
+          "ratio": 0.9994080365837656,
+          "paired_seed_ratios": [
+            0.9996225991622937,
+            0.9992012372846305
+          ]
+        },
+        "steady_torque_std_nm": {
+          "candidate_mean": 0.0063627789274260885,
+          "reference_mean": 0.006464478192214135,
+          "ratio": 0.9842679854793951,
+          "paired_seed_ratios": [
+            0.9886368073299971,
+            0.9797164123570756
+          ]
+        },
+        "steady_current_std_a": {
+          "candidate_mean": 0.012489283568215818,
+          "reference_mean": 0.012563879288317172,
+          "ratio": 0.994062684112962,
+          "paired_seed_ratios": [
+            0.9821489332917952,
+            1.0069539253553788
+          ]
+        },
+        "probe_voltage_energy_v2s": {
+          "candidate_mean": 1.6000000000000294,
+          "reference_mean": 0.0,
+          "ratio": 1600000000000.0295,
+          "paired_seed_ratios": [
+            1600000000000.0295,
+            1600000000000.0295
+          ]
+        },
+        "runtime_s": {
+          "candidate_mean": 9.788473649998195,
+          "reference_mean": 9.494583450010396,
+          "ratio": 1.0309534590469556,
+          "paired_seed_ratios": [
+            1.0407657205037923,
+            1.0212579225197547
+          ]
+        }
+      }
+    },
+    {
+      "case": "nominal",
+      "candidate": "ramp_100ms_q001",
+      "reference": "none_q001",
+      "valid": true,
+      "metrics": {
+        "final_leakage_relative_error": {
+          "candidate_mean": 0.013065651209504647,
+          "reference_mean": 0.07310106471266287,
+          "ratio": 0.17873407536349278,
+          "paired_seed_ratios": [
+            1.4435214442752944,
+            0.0068842572357073395
+          ]
+        },
+        "late_speed_mae_trace_rad_s": {
+          "candidate_mean": 2.6027182082594584,
+          "reference_mean": 2.593653942917096,
+          "ratio": 1.0034947859436358,
+          "paired_seed_ratios": [
+            1.036289314786588,
+            0.9826262481934626
+          ]
+        },
+        "tracking_mae_rad_s": {
+          "candidate_mean": 2.3679380349416714,
+          "reference_mean": 2.3516752319496077,
+          "ratio": 1.006915411945969,
+          "paired_seed_ratios": [
+            1.034437031129558,
+            0.9879934368498585
+          ]
+        },
+        "peak_current_a": {
+          "candidate_mean": 1.2189412248333187,
+          "reference_mean": 1.2223410822506406,
+          "ratio": 0.9972185689684405,
+          "paired_seed_ratios": [
+            0.9913152350614102,
+            1.0030601344719663
+          ]
+        },
+        "copper_energy_j": {
+          "candidate_mean": 24.753343229467312,
+          "reference_mean": 24.769058063842984,
+          "ratio": 0.9993655457411756,
+          "paired_seed_ratios": [
+            0.999567235321821,
+            0.9991712241411207
+          ]
+        },
+        "steady_torque_std_nm": {
+          "candidate_mean": 0.006257816688703009,
+          "reference_mean": 0.006248152465096593,
+          "ratio": 1.001546732999939,
+          "paired_seed_ratios": [
+            0.9855410977554313,
+            1.0173682541117854
+          ]
+        },
+        "steady_current_std_a": {
+          "candidate_mean": 0.012383143260616906,
+          "reference_mean": 0.012222860510228063,
+          "ratio": 1.01311335838732,
+          "paired_seed_ratios": [
+            0.9846188299665687,
+            1.0415812209136355
+          ]
+        },
+        "probe_voltage_energy_v2s": {
+          "candidate_mean": 1.6000000000000294,
+          "reference_mean": 0.0,
+          "ratio": 1600000000000.0295,
+          "paired_seed_ratios": [
+            1600000000000.0295,
+            1600000000000.0295
+          ]
+        },
+        "runtime_s": {
+          "candidate_mean": 9.66587920000893,
+          "reference_mean": 9.337620949998382,
+          "ratio": 1.0351543773053462,
+          "paired_seed_ratios": [
+            1.04590916821517,
+            1.0245527051632881
+          ]
+        }
+      }
+    },
+    {
+      "case": "nominal",
+      "candidate": "ramp_100ms_q01",
+      "reference": "none_q01",
+      "valid": true,
+      "metrics": {
+        "final_leakage_relative_error": {
+          "candidate_mean": 0.013000705178597582,
+          "reference_mean": 0.0477540511541919,
+          "ratio": 0.27224297969233896,
+          "paired_seed_ratios": [
+            0.2758430749771178,
+            0.2537675047330536
+          ]
+        },
+        "late_speed_mae_trace_rad_s": {
+          "candidate_mean": 2.5714890066170684,
+          "reference_mean": 2.4392560657100377,
+          "ratio": 1.0542103564959422,
+          "paired_seed_ratios": [
+            1.1239910169418874,
+            1.0033730108026033
+          ]
+        },
+        "tracking_mae_rad_s": {
+          "candidate_mean": 2.468153194588352,
+          "reference_mean": 2.370010911461236,
+          "ratio": 1.0414100553936294,
+          "paired_seed_ratios": [
+            1.0871988263839025,
+            1.0050941362905075
+          ]
+        },
+        "peak_current_a": {
+          "candidate_mean": 1.2390775336951048,
+          "reference_mean": 1.2436318961460326,
+          "ratio": 0.99633785329482,
+          "paired_seed_ratios": [
+            0.9877669407938442,
+            1.0050370294558784
+          ]
+        },
+        "copper_energy_j": {
+          "candidate_mean": 24.852278252101904,
+          "reference_mean": 24.859979396812797,
+          "ratio": 0.999690219183694,
+          "paired_seed_ratios": [
+            0.9999669792913007,
+            0.9994236860329779
+          ]
+        },
+        "steady_torque_std_nm": {
+          "candidate_mean": 0.006257079953280334,
+          "reference_mean": 0.006283213556552496,
+          "ratio": 0.9958407265586399,
+          "paired_seed_ratios": [
+            0.9869816758987241,
+            1.0042279457815184
+          ]
+        },
+        "steady_current_std_a": {
+          "candidate_mean": 0.012616704650464751,
+          "reference_mean": 0.012809072048132836,
+          "ratio": 0.9849819411628553,
+          "paired_seed_ratios": [
+            0.9581927711765185,
+            1.011124322211119
+          ]
+        },
+        "probe_voltage_energy_v2s": {
+          "candidate_mean": 1.6000000000000294,
+          "reference_mean": 0.0,
+          "ratio": 1600000000000.0295,
+          "paired_seed_ratios": [
+            1600000000000.0295,
+            1600000000000.0295
+          ]
+        },
+        "runtime_s": {
+          "candidate_mean": 9.685204850000446,
+          "reference_mean": 9.415691100002732,
+          "ratio": 1.0286238946387734,
+          "paired_seed_ratios": [
+            1.0442412832048575,
+            1.0129346247438622
+          ]
+        }
+      }
+    },
+    {
+      "case": "nominal",
+      "candidate": "ramp_100ms_q1",
+      "reference": "none_q1",
+      "valid": true,
+      "metrics": {
+        "final_leakage_relative_error": {
+          "candidate_mean": 0.01435356885304978,
+          "reference_mean": 0.07859238993691037,
+          "ratio": 0.18263306236865978,
+          "paired_seed_ratios": [
+            0.46296021404133003,
+            0.059505846965470933
+          ]
+        },
+        "late_speed_mae_trace_rad_s": {
+          "candidate_mean": 2.0943193874191497,
+          "reference_mean": 2.029832683005785,
+          "ratio": 1.0317694679730314,
+          "paired_seed_ratios": [
+            1.0462082900709204,
+            1.0214847715123097
+          ]
+        },
+        "tracking_mae_rad_s": {
+          "candidate_mean": 2.309731251268338,
+          "reference_mean": 2.234159455000066,
+          "ratio": 1.033825605463899,
+          "paired_seed_ratios": [
+            1.0340579634171916,
+            1.033623095006653
+          ]
+        },
+        "peak_current_a": {
+          "candidate_mean": 1.1988563227993678,
+          "reference_mean": 1.1989273538328513,
+          "ratio": 0.9999407545142277,
+          "paired_seed_ratios": [
+            1.0001109000341442,
+            0.9997795014603117
+          ]
+        },
+        "copper_energy_j": {
+          "candidate_mean": 24.867613105084622,
+          "reference_mean": 24.864805889779927,
+          "ratio": 1.0001128991441615,
+          "paired_seed_ratios": [
+            1.0003550217669501,
+            0.9998796371177687
+          ]
+        },
+        "steady_torque_std_nm": {
+          "candidate_mean": 0.006765104375556168,
+          "reference_mean": 0.006730335130190706,
+          "ratio": 1.0051660496383747,
+          "paired_seed_ratios": [
+            0.9897471968382279,
+            1.0234343820787741
+          ]
+        },
+        "steady_current_std_a": {
+          "candidate_mean": 0.014292461563121734,
+          "reference_mean": 0.01403898520535009,
+          "ratio": 1.0180551766430417,
+          "paired_seed_ratios": [
+            0.9808676009831202,
+            1.0639423833406922
+          ]
+        },
+        "probe_voltage_energy_v2s": {
+          "candidate_mean": 1.6000000000000294,
+          "reference_mean": 0.0,
+          "ratio": 1600000000000.0295,
+          "paired_seed_ratios": [
+            1600000000000.0295,
+            1600000000000.0295
+          ]
+        },
+        "runtime_s": {
+          "candidate_mean": 9.610208900005091,
+          "reference_mean": 9.199095250005485,
+          "ratio": 1.0446906612907787,
+          "paired_seed_ratios": [
+            1.0426884397934046,
+            1.0467708569698577
+          ]
+        }
+      }
+    },
+    {
+      "case": "parameter_drift",
+      "candidate": "ramp_100ms_q00001",
+      "reference": "none_q00001",
+      "valid": true,
+      "metrics": {
+        "final_leakage_relative_error": {
+          "candidate_mean": 0.015310856115963445,
+          "reference_mean": 0.12552050139288445,
+          "ratio": 0.12197892731514688,
+          "paired_seed_ratios": [
+            0.11876734500269243,
+            0.12412161216875607
+          ]
+        },
+        "late_speed_mae_trace_rad_s": {
+          "candidate_mean": 1.481678915984392,
+          "reference_mean": 1.3768686679756232,
+          "ratio": 1.0761221824902651,
+          "paired_seed_ratios": [
+            1.1526217200355324,
+            0.995635767762701
+          ]
+        },
+        "tracking_mae_rad_s": {
+          "candidate_mean": 1.667155649928222,
+          "reference_mean": 1.588120981016835,
+          "ratio": 1.0497661512290979,
+          "paired_seed_ratios": [
+            1.0916520652875523,
+            1.0026020914111164
+          ]
+        },
+        "peak_current_a": {
+          "candidate_mean": 1.3414792503572324,
+          "reference_mean": 1.3429461388386283,
+          "ratio": 0.9989077086273433,
+          "paired_seed_ratios": [
+            0.9928701443432253,
+            1.0048269380766073
+          ]
+        },
+        "copper_energy_j": {
+          "candidate_mean": 35.6380286616353,
+          "reference_mean": 35.65192006510922,
+          "ratio": 0.9996103602990091,
+          "paired_seed_ratios": [
+            0.9998988962825401,
+            0.9993309320834108
+          ]
+        },
+        "steady_torque_std_nm": {
+          "candidate_mean": 0.005954856307293109,
+          "reference_mean": 0.00574833287469794,
+          "ratio": 1.0359275353562438,
+          "paired_seed_ratios": [
+            1.0554171321524464,
+            1.019001215782269
+          ]
+        },
+        "steady_current_std_a": {
+          "candidate_mean": 0.011502743568759986,
+          "reference_mean": 0.011421826499579412,
+          "ratio": 1.0070844246481554,
+          "paired_seed_ratios": [
+            1.0261977667450972,
+            0.9909998298091282
+          ]
+        },
+        "probe_voltage_energy_v2s": {
+          "candidate_mean": 1.6000000000000294,
+          "reference_mean": 0.0,
+          "ratio": 1600000000000.0295,
+          "paired_seed_ratios": [
+            1600000000000.0295,
+            1600000000000.0295
+          ]
+        },
+        "runtime_s": {
+          "candidate_mean": 9.563785799997277,
+          "reference_mean": 9.124435600009747,
+          "ratio": 1.0481509453567803,
+          "paired_seed_ratios": [
+            1.0572597618305335,
+            1.0386560053917264
+          ]
+        }
+      }
+    },
+    {
+      "case": "parameter_drift",
+      "candidate": "ramp_100ms_q001",
+      "reference": "none_q001",
+      "valid": true,
+      "metrics": {
+        "final_leakage_relative_error": {
+          "candidate_mean": 0.013839010133069096,
+          "reference_mean": 0.06835132427086821,
+          "ratio": 0.20246879311696636,
+          "paired_seed_ratios": [
+            1.979488579887888,
+            0.03182996177923859
+          ]
+        },
+        "late_speed_mae_trace_rad_s": {
+          "candidate_mean": 2.5423979383550868,
+          "reference_mean": 2.5368832965482153,
+          "ratio": 1.0021737861628774,
+          "paired_seed_ratios": [
+            1.040569563975065,
+            0.963931680611673
+          ]
+        },
+        "tracking_mae_rad_s": {
+          "candidate_mean": 2.38568829723108,
+          "reference_mean": 2.363236958151806,
+          "ratio": 1.009500248801471,
+          "paired_seed_ratios": [
+            1.0379378025191313,
+            0.9793821721737727
+          ]
+        },
+        "peak_current_a": {
+          "candidate_mean": 1.3240970936011465,
+          "reference_mean": 1.3293317426463243,
+          "ratio": 0.9960621951035661,
+          "paired_seed_ratios": [
+            0.9892503833103963,
+            1.0032315979151265
+          ]
+        },
+        "copper_energy_j": {
+          "candidate_mean": 35.75778971108312,
+          "reference_mean": 35.781871124528195,
+          "ratio": 0.9993269940143358,
+          "paired_seed_ratios": [
+            0.9997202642191888,
+            0.9989456095443243
+          ]
+        },
+        "steady_torque_std_nm": {
+          "candidate_mean": 0.0065386809092725295,
+          "reference_mean": 0.006517274264822707,
+          "ratio": 1.0032846008285037,
+          "paired_seed_ratios": [
+            1.0079571686843793,
+            0.9980113976372366
+          ]
+        },
+        "steady_current_std_a": {
+          "candidate_mean": 0.012259239654128534,
+          "reference_mean": 0.012012190195315835,
+          "ratio": 1.0205665623667062,
+          "paired_seed_ratios": [
+            1.0001379728260744,
+            1.0442793776333625
+          ]
+        },
+        "probe_voltage_energy_v2s": {
+          "candidate_mean": 1.6000000000000294,
+          "reference_mean": 0.0,
+          "ratio": 1600000000000.0295,
+          "paired_seed_ratios": [
+            1600000000000.0295,
+            1600000000000.0295
+          ]
+        },
+        "runtime_s": {
+          "candidate_mean": 9.525062800006708,
+          "reference_mean": 9.220270099991467,
+          "ratio": 1.0330568081747977,
+          "paired_seed_ratios": [
+            1.0245107815413417,
+            1.0418438199605782
+          ]
+        }
+      }
+    },
+    {
+      "case": "parameter_drift",
+      "candidate": "ramp_100ms_q01",
+      "reference": "none_q01",
+      "valid": true,
+      "metrics": {
+        "final_leakage_relative_error": {
+          "candidate_mean": 0.01124368025900141,
+          "reference_mean": 0.04798813219407039,
+          "ratio": 0.23430126877058835,
+          "paired_seed_ratios": [
+            0.13853867714460402,
+            1.346226029916526
+          ]
+        },
+        "late_speed_mae_trace_rad_s": {
+          "candidate_mean": 2.0617142529984767,
+          "reference_mean": 1.98014914842033,
+          "ratio": 1.0411913944175446,
+          "paired_seed_ratios": [
+            1.1089534037091668,
+            0.9643750751115744
+          ]
+        },
+        "tracking_mae_rad_s": {
+          "candidate_mean": 2.041125016015357,
+          "reference_mean": 1.984959656186224,
+          "ratio": 1.0282954666882478,
+          "paired_seed_ratios": [
+            1.0793416300579723,
+            0.9732477557622132
+          ]
+        },
+        "peak_current_a": {
+          "candidate_mean": 1.3696542381098584,
+          "reference_mean": 1.374205529838989,
+          "ratio": 0.9966880560219665,
+          "paired_seed_ratios": [
+            0.991373278752694,
+            1.0023611007025572
+          ]
+        },
+        "copper_energy_j": {
+          "candidate_mean": 35.80837804603493,
+          "reference_mean": 35.81136410376753,
+          "ratio": 0.9999166170346389,
+          "paired_seed_ratios": [
+            1.000458471628111,
+            0.9993908007657232
+          ]
+        },
+        "steady_torque_std_nm": {
+          "candidate_mean": 0.006550884054727308,
+          "reference_mean": 0.006609483101976812,
+          "ratio": 0.9911340953073958,
+          "paired_seed_ratios": [
+            0.9862894668877883,
+            0.9964624491484728
+          ]
+        },
+        "steady_current_std_a": {
+          "candidate_mean": 0.012655429028497239,
+          "reference_mean": 0.013105952414251935,
+          "ratio": 0.9656245214758463,
+          "paired_seed_ratios": [
+            0.935356278788797,
+            0.9996361164663006
+          ]
+        },
+        "probe_voltage_energy_v2s": {
+          "candidate_mean": 1.6000000000000294,
+          "reference_mean": 0.0,
+          "ratio": 1600000000000.0295,
+          "paired_seed_ratios": [
+            1600000000000.0295,
+            1600000000000.0295
+          ]
+        },
+        "runtime_s": {
+          "candidate_mean": 9.255384699994465,
+          "reference_mean": 9.246279500002856,
+          "ratio": 1.0009847420242495,
+          "paired_seed_ratios": [
+            0.9892044531742488,
+            1.0132270931396383
+          ]
+        }
+      }
+    },
+    {
+      "case": "parameter_drift",
+      "candidate": "ramp_100ms_q1",
+      "reference": "none_q1",
+      "valid": true,
+      "metrics": {
+        "final_leakage_relative_error": {
+          "candidate_mean": 0.012688919396640908,
+          "reference_mean": 0.03996078861400443,
+          "ratio": 0.3175342588758126,
+          "paired_seed_ratios": [
+            0.24553706565779648,
+            0.7511772377013127
+          ]
+        },
+        "late_speed_mae_trace_rad_s": {
+          "candidate_mean": 0.9130123232239703,
+          "reference_mean": 0.8543496915141192,
+          "ratio": 1.068663490245881,
+          "paired_seed_ratios": [
+            1.037977735262544,
+            1.1130423731822792
+          ]
+        },
+        "tracking_mae_rad_s": {
+          "candidate_mean": 1.3048909994333355,
+          "reference_mean": 1.2635020995220252,
+          "ratio": 1.0327572862181769,
+          "paired_seed_ratios": [
+            1.0076302882299268,
+            1.0618719081631813
+          ]
+        },
+        "peak_current_a": {
+          "candidate_mean": 1.3388842431318522,
+          "reference_mean": 1.340139166439303,
+          "ratio": 0.999063587320722,
+          "paired_seed_ratios": [
+            1.0011239499059312,
+            0.9971100402424201
+          ]
+        },
+        "copper_energy_j": {
+          "candidate_mean": 35.73408247914706,
+          "reference_mean": 35.72942029849419,
+          "ratio": 1.000130485762543,
+          "paired_seed_ratios": [
+            1.000847686132034,
+            0.9994320456326256
+          ]
+        },
+        "steady_torque_std_nm": {
+          "candidate_mean": 0.007822464505779673,
+          "reference_mean": 0.007863011050897066,
+          "ratio": 0.9948433818984946,
+          "paired_seed_ratios": [
+            1.0007709457083047,
+            0.9891396543486104
+          ]
+        },
+        "steady_current_std_a": {
+          "candidate_mean": 0.015789703400312976,
+          "reference_mean": 0.015907486638687483,
+          "ratio": 0.9925957355143675,
+          "paired_seed_ratios": [
+            0.9831594599314988,
+            1.0017046643993857
+          ]
+        },
+        "probe_voltage_energy_v2s": {
+          "candidate_mean": 1.6000000000000294,
+          "reference_mean": 0.0,
+          "ratio": 1600000000000.0295,
+          "paired_seed_ratios": [
+            1600000000000.0295,
+            1600000000000.0295
+          ]
+        },
+        "runtime_s": {
+          "candidate_mean": 9.56201510001847,
+          "reference_mean": 9.018623049996677,
+          "ratio": 1.060252218881905,
+          "paired_seed_ratios": [
+            1.0504469444595397,
+            1.070548363436495
+          ]
+        }
+      }
+    },
+    {
+      "case": "composite",
+      "candidate": "ramp_100ms_q00001",
+      "reference": "none_q00001",
+      "valid": true,
+      "metrics": {
+        "final_leakage_relative_error": {
+          "candidate_mean": 0.006075775755279789,
+          "reference_mean": 0.07141308573956284,
+          "ratio": 0.08507930573729304,
+          "paired_seed_ratios": [
+            0.10837812523692358,
+            0.062451460315618545
+          ]
+        },
+        "late_speed_mae_trace_rad_s": {
+          "candidate_mean": 0.8091450271989802,
+          "reference_mean": 0.6757453979361804,
+          "ratio": 1.1974110806676903,
+          "paired_seed_ratios": [
+            1.2388723695757664,
+            1.139401072405687
+          ]
+        },
+        "tracking_mae_rad_s": {
+          "candidate_mean": 1.0838501322584049,
+          "reference_mean": 0.9926685414994503,
+          "ratio": 1.091855022041116,
+          "paired_seed_ratios": [
+            1.1085996699083014,
+            1.0677871256782798
+          ]
+        },
+        "peak_current_a": {
+          "candidate_mean": 1.3675384151486272,
+          "reference_mean": 1.3673581105358465,
+          "ratio": 1.0001318634901797,
+          "paired_seed_ratios": [
+            0.9994351459403732,
+            1.0008163040975007
+          ]
+        },
+        "copper_energy_j": {
+          "candidate_mean": 35.471608576610706,
+          "reference_mean": 35.47907431465102,
+          "ratio": 0.9997895734828337,
+          "paired_seed_ratios": [
+            1.0000021846768385,
+            0.9995849781592803
+          ]
+        },
+        "steady_torque_std_nm": {
+          "candidate_mean": 0.0058380130924389475,
+          "reference_mean": 0.005799682400071972,
+          "ratio": 1.0066091019684975,
+          "paired_seed_ratios": [
+            1.0312562069786686,
+            0.9807575893606265
+          ]
+        },
+        "steady_current_std_a": {
+          "candidate_mean": 0.011068354466812369,
+          "reference_mean": 0.011332830490659754,
+          "ratio": 0.9766628448148624,
+          "paired_seed_ratios": [
+            1.0002239896024507,
+            0.951685058591253
+          ]
+        },
+        "probe_voltage_energy_v2s": {
+          "candidate_mean": 1.6000000000000294,
+          "reference_mean": 0.0,
+          "ratio": 1600000000000.0295,
+          "paired_seed_ratios": [
+            1600000000000.0295,
+            1600000000000.0295
+          ]
+        },
+        "runtime_s": {
+          "candidate_mean": 26.068083700010902,
+          "reference_mean": 25.072466249999707,
+          "ratio": 1.0397095937864194,
+          "paired_seed_ratios": [
+            0.994589391620019,
+            1.0857159593572336
+          ]
+        }
+      }
+    },
+    {
+      "case": "composite",
+      "candidate": "ramp_100ms_q001",
+      "reference": "none_q001",
+      "valid": true,
+      "metrics": {
+        "final_leakage_relative_error": {
+          "candidate_mean": 0.010621675905491235,
+          "reference_mean": 0.06315195690800163,
+          "ratio": 0.16819234787869927,
+          "paired_seed_ratios": [
+            0.17990504614423297,
+            0.16380390400739986
+          ]
+        },
+        "late_speed_mae_trace_rad_s": {
+          "candidate_mean": 1.5912855107060957,
+          "reference_mean": 1.5232113093430497,
+          "ratio": 1.0446912394527887,
+          "paired_seed_ratios": [
+            1.0470845493319547,
+            1.0416056738879855
+          ]
+        },
+        "tracking_mae_rad_s": {
+          "candidate_mean": 1.6234675173549893,
+          "reference_mean": 1.5657392452743195,
+          "ratio": 1.03686965901564,
+          "paired_seed_ratios": [
+            1.03858503993809,
+            1.0346775487029896
+          ]
+        },
+        "peak_current_a": {
+          "candidate_mean": 1.3520074472660666,
+          "reference_mean": 1.36413262621237,
+          "ratio": 0.9911114368842786,
+          "paired_seed_ratios": [
+            0.9853320472223843,
+            0.9973153086939796
+          ]
+        },
+        "copper_energy_j": {
+          "candidate_mean": 35.56653512497399,
+          "reference_mean": 35.5761437573323,
+          "ratio": 0.9997299136066053,
+          "paired_seed_ratios": [
+            1.0000474673925,
+            0.999424032309883
+          ]
+        },
+        "steady_torque_std_nm": {
+          "candidate_mean": 0.0070355089953052456,
+          "reference_mean": 0.007052041920408685,
+          "ratio": 0.9976555832636795,
+          "paired_seed_ratios": [
+            1.006456427510535,
+            0.9894462343505559
+          ]
+        },
+        "steady_current_std_a": {
+          "candidate_mean": 0.013084417452367266,
+          "reference_mean": 0.013116186362697926,
+          "ratio": 0.9975778851068319,
+          "paired_seed_ratios": [
+            0.9922301149612018,
+            1.0025629736199853
+          ]
+        },
+        "probe_voltage_energy_v2s": {
+          "candidate_mean": 1.6000000000000294,
+          "reference_mean": 0.0,
+          "ratio": 1600000000000.0295,
+          "paired_seed_ratios": [
+            1600000000000.0295,
+            1600000000000.0295
+          ]
+        },
+        "runtime_s": {
+          "candidate_mean": 26.4154198999895,
+          "reference_mean": 24.986124799994286,
+          "ratio": 1.0572035524290482,
+          "paired_seed_ratios": [
+            1.0099903122542757,
+            1.1049356469245337
+          ]
+        }
+      }
+    },
+    {
+      "case": "composite",
+      "candidate": "ramp_100ms_q01",
+      "reference": "none_q01",
+      "valid": true,
+      "metrics": {
+        "final_leakage_relative_error": {
+          "candidate_mean": 0.006443256956158383,
+          "reference_mean": 0.14764238434977556,
+          "ratio": 0.043640970609725716,
+          "paired_seed_ratios": [
+            0.036321809090117015,
+            0.05347783497401611
+          ]
+        },
+        "late_speed_mae_trace_rad_s": {
+          "candidate_mean": 1.226462311439435,
+          "reference_mean": 1.1216824613377407,
+          "ratio": 1.0934131126350428,
+          "paired_seed_ratios": [
+            1.2075892571051834,
+            0.9249528525570491
+          ]
+        },
+        "tracking_mae_rad_s": {
+          "candidate_mean": 1.3514664628307993,
+          "reference_mean": 1.2689044803590335,
+          "ratio": 1.065065561474261,
+          "paired_seed_ratios": [
+            1.1333209002842968,
+            0.9710512516553633
+          ]
+        },
+        "peak_current_a": {
+          "candidate_mean": 1.4151172153944174,
+          "reference_mean": 1.4247163007335528,
+          "ratio": 0.9932624584036884,
+          "paired_seed_ratios": [
+            0.9862278317079071,
+            1.0003655194724341
+          ]
+        },
+        "copper_energy_j": {
+          "candidate_mean": 35.496997069013744,
+          "reference_mean": 35.484455833286695,
+          "ratio": 1.0003534289996152,
+          "paired_seed_ratios": [
+            1.0005702514009458,
+            1.0001445437253
+          ]
+        },
+        "steady_torque_std_nm": {
+          "candidate_mean": 0.007491339457067703,
+          "reference_mean": 0.007360162817357503,
+          "ratio": 1.017822518735706,
+          "paired_seed_ratios": [
+            0.933739540768386,
+            1.1032762084949725
+          ]
+        },
+        "steady_current_std_a": {
+          "candidate_mean": 0.014149488166232037,
+          "reference_mean": 0.014561422234029437,
+          "ratio": 0.971710588349349,
+          "paired_seed_ratios": [
+            0.8647086110805735,
+            1.0865919169384375
+          ]
+        },
+        "probe_voltage_energy_v2s": {
+          "candidate_mean": 1.6000000000000294,
+          "reference_mean": 0.0,
+          "ratio": 1600000000000.0295,
+          "paired_seed_ratios": [
+            1600000000000.0295,
+            1600000000000.0295
+          ]
+        },
+        "runtime_s": {
+          "candidate_mean": 26.267600749983103,
+          "reference_mean": 24.955446799998754,
+          "ratio": 1.052579862043761,
+          "paired_seed_ratios": [
+            1.0061652210002683,
+            1.1002621830945223
+          ]
+        }
+      }
+    },
+    {
+      "case": "composite",
+      "candidate": "ramp_100ms_q1",
+      "reference": "none_q1",
+      "valid": true,
+      "metrics": {
+        "final_leakage_relative_error": {
+          "candidate_mean": 0.016976562981632415,
+          "reference_mean": 0.06862065522354771,
+          "ratio": 0.24739727311444812,
+          "paired_seed_ratios": [
+            0.08913645255640895,
+            1.7362387912321608
+          ]
+        },
+        "late_speed_mae_trace_rad_s": {
+          "candidate_mean": 1.4177513494595697,
+          "reference_mean": 1.338762222069044,
+          "ratio": 1.0590016106582756,
+          "paired_seed_ratios": [
+            1.1914852835952654,
+            0.9609849570760921
+          ]
+        },
+        "tracking_mae_rad_s": {
+          "candidate_mean": 1.817112282262199,
+          "reference_mean": 1.780289439765078,
+          "ratio": 1.0206836268724822,
+          "paired_seed_ratios": [
+            1.103114093128771,
+            0.9456477661423298
+          ]
+        },
+        "peak_current_a": {
+          "candidate_mean": 1.334844505007192,
+          "reference_mean": 1.3298455395349884,
+          "ratio": 1.003759057216488,
+          "paired_seed_ratios": [
+            1.0027224119201512,
+            1.0046993007154297
+          ]
+        },
+        "copper_energy_j": {
+          "candidate_mean": 35.14034184177459,
+          "reference_mean": 35.129720235420535,
+          "ratio": 1.0003023538554499,
+          "paired_seed_ratios": [
+            1.00039688865373,
+            1.0002105124335425
+          ]
+        },
+        "steady_torque_std_nm": {
+          "candidate_mean": 0.007599676927922315,
+          "reference_mean": 0.007647215159067588,
+          "ratio": 0.9937835891685478,
+          "paired_seed_ratios": [
+            1.0126550599739723,
+            0.9733860458645804
+          ]
+        },
+        "steady_current_std_a": {
+          "candidate_mean": 0.014791634278912915,
+          "reference_mean": 0.015149849626328045,
+          "ratio": 0.9763551879226176,
+          "paired_seed_ratios": [
+            0.9727911966136809,
+            0.9803909060785401
+          ]
+        },
+        "probe_voltage_energy_v2s": {
+          "candidate_mean": 1.6000000000000294,
+          "reference_mean": 0.0,
+          "ratio": 1600000000000.0295,
+          "paired_seed_ratios": [
+            1600000000000.0295,
+            1600000000000.0295
+          ]
+        },
+        "runtime_s": {
+          "candidate_mean": 26.497708200011402,
+          "reference_mean": 25.203737200019532,
+          "ratio": 1.0513404416861984,
+          "paired_seed_ratios": [
+            0.9935019265585767,
+            1.1102549581167898
+          ]
+        }
+      }
+    },
+    {
+      "case": "slow_composite",
+      "candidate": "ramp_100ms_q00001",
+      "reference": "none_q00001",
+      "valid": true,
+      "metrics": {
+        "final_leakage_relative_error": {
+          "candidate_mean": 0.036302377626721394,
+          "reference_mean": 0.05512856600278593,
+          "ratio": 0.6585039346912606,
+          "paired_seed_ratios": [
+            5.953217189587555,
+            0.03292575866421325
+          ]
+        },
+        "late_speed_mae_trace_rad_s": {
+          "candidate_mean": 0.7405956674476666,
+          "reference_mean": 0.7566506222162107,
+          "ratio": 0.9787815481846568,
+          "paired_seed_ratios": [
+            0.9418521144668831,
+            1.0333461040533816
+          ]
+        },
+        "tracking_mae_rad_s": {
+          "candidate_mean": 1.7571983443502295,
+          "reference_mean": 1.757838540456667,
+          "ratio": 0.9996358049435694,
+          "paired_seed_ratios": [
+            0.9998663883798206,
+            0.9993648876766186
+          ]
+        },
+        "peak_current_a": {
+          "candidate_mean": 1.3606321046099223,
+          "reference_mean": 1.346267971867089,
+          "ratio": 1.0106695940503676,
+          "paired_seed_ratios": [
+            1.0053663643994772,
+            1.0159694654332427
+          ]
+        },
+        "copper_energy_j": {
+          "candidate_mean": 33.79608104575246,
+          "reference_mean": 33.80554346809683,
+          "ratio": 0.9997200925832386,
+          "paired_seed_ratios": [
+            0.9995544779424995,
+            0.9998773141237266
+          ]
+        },
+        "steady_torque_std_nm": {
+          "candidate_mean": 0.007939817953186566,
+          "reference_mean": 0.007964465613696965,
+          "ratio": 0.9969052963869903,
+          "paired_seed_ratios": [
+            0.9921275339984805,
+            1.0020567323158618
+          ]
+        },
+        "steady_current_std_a": {
+          "candidate_mean": 0.014120484972227915,
+          "reference_mean": 0.01418008312622648,
+          "ratio": 0.9957970518601308,
+          "paired_seed_ratios": [
+            0.9971434875433125,
+            0.9943914279681594
+          ]
+        },
+        "probe_voltage_energy_v2s": {
+          "candidate_mean": 1.6000000000000294,
+          "reference_mean": 0.0,
+          "ratio": 1600000000000.0295,
+          "paired_seed_ratios": [
+            1600000000000.0295,
+            1600000000000.0295
+          ]
+        },
+        "runtime_s": {
+          "candidate_mean": 30.388241399996332,
+          "reference_mean": 29.824020450003445,
+          "ratio": 1.0189183396966461,
+          "paired_seed_ratios": [
+            1.024396888188207,
+            1.0136612964153362
+          ]
+        }
+      }
+    },
+    {
+      "case": "slow_composite",
+      "candidate": "ramp_100ms_q001",
+      "reference": "none_q001",
+      "valid": true,
+      "metrics": {
+        "final_leakage_relative_error": {
+          "candidate_mean": 0.03999734570970287,
+          "reference_mean": 0.10165176999461922,
+          "ratio": 0.3934741688395595,
+          "paired_seed_ratios": [
+            1.4283187371831862,
+            0.06830290756725126
+          ]
+        },
+        "late_speed_mae_trace_rad_s": {
+          "candidate_mean": 2.2681933454179903,
+          "reference_mean": 2.240544961574871,
+          "ratio": 1.012340026340594,
+          "paired_seed_ratios": [
+            0.865793313309295,
+            1.1743028456853513
+          ]
+        },
+        "tracking_mae_rad_s": {
+          "candidate_mean": 2.8160805305132617,
+          "reference_mean": 2.8892758820251307,
+          "ratio": 0.9746665412025086,
+          "paired_seed_ratios": [
+            0.9106779623287414,
+            1.0739171215648406
+          ]
+        },
+        "peak_current_a": {
+          "candidate_mean": 1.301537507848126,
+          "reference_mean": 1.3026979479929992,
+          "ratio": 0.9991092024466139,
+          "paired_seed_ratios": [
+            0.9913484433117599,
+            1.0067379038046254
+          ]
+        },
+        "copper_energy_j": {
+          "candidate_mean": 34.13808361867957,
+          "reference_mean": 34.1058062928219,
+          "ratio": 1.0009463880015195,
+          "paired_seed_ratios": [
+            1.0011944584061196,
+            1.0007103799428072
+          ]
+        },
+        "steady_torque_std_nm": {
+          "candidate_mean": 0.0072456182565166245,
+          "reference_mean": 0.006936578379737641,
+          "ratio": 1.0445522071345315,
+          "paired_seed_ratios": [
+            1.027746834172364,
+            1.0628016104133835
+          ]
+        },
+        "steady_current_std_a": {
+          "candidate_mean": 0.011166134571131517,
+          "reference_mean": 0.010576061726281168,
+          "ratio": 1.0557932489542905,
+          "paired_seed_ratios": [
+            1.026199958769323,
+            1.0868617745379439
+          ]
+        },
+        "probe_voltage_energy_v2s": {
+          "candidate_mean": 1.6000000000000294,
+          "reference_mean": 0.0,
+          "ratio": 1600000000000.0295,
+          "paired_seed_ratios": [
+            1600000000000.0295,
+            1600000000000.0295
+          ]
+        },
+        "runtime_s": {
+          "candidate_mean": 29.92301804998715,
+          "reference_mean": 30.028340199991362,
+          "ratio": 0.9964925750373561,
+          "paired_seed_ratios": [
+            0.9998842683666537,
+            0.9932919585265266
+          ]
+        }
+      }
+    },
+    {
+      "case": "slow_composite",
+      "candidate": "ramp_100ms_q01",
+      "reference": "none_q01",
+      "valid": true,
+      "metrics": {
+        "final_leakage_relative_error": {
+          "candidate_mean": 0.03820470422005878,
+          "reference_mean": 0.006843480002911351,
+          "ratio": 5.582642778791748,
+          "paired_seed_ratios": [
+            11.846207854072889,
+            0.7788240261773993
+          ]
+        },
+        "late_speed_mae_trace_rad_s": {
+          "candidate_mean": 2.5829719216741527,
+          "reference_mean": 2.6542387004016765,
+          "ratio": 0.9731498230672552,
+          "paired_seed_ratios": [
+            1.1428831517166873,
+            0.9039648889028379
+          ]
+        },
+        "tracking_mae_rad_s": {
+          "candidate_mean": 3.663079379692165,
+          "reference_mean": 3.9865278407224314,
+          "ratio": 0.9188646175435585,
+          "paired_seed_ratios": [
+            0.9778509403620169,
+            0.8711047891914367
+          ]
+        },
+        "peak_current_a": {
+          "candidate_mean": 1.3654266303542515,
+          "reference_mean": 1.3237848652265463,
+          "ratio": 1.0314565955704433,
+          "paired_seed_ratios": [
+            1.0570370532439908,
+            1.0066953610873801
+          ]
+        },
+        "copper_energy_j": {
+          "candidate_mean": 33.82477266858548,
+          "reference_mean": 33.71281759583775,
+          "ratio": 1.0033208459194924,
+          "paired_seed_ratios": [
+            1.0004908464571836,
+            1.0060178633239687
+          ]
+        },
+        "steady_torque_std_nm": {
+          "candidate_mean": 0.008094729413184214,
+          "reference_mean": 0.007529680951195111,
+          "ratio": 1.0750428159774046,
+          "paired_seed_ratios": [
+            0.990525762601593,
+            1.1700834105129514
+          ]
+        },
+        "steady_current_std_a": {
+          "candidate_mean": 0.013099912969658557,
+          "reference_mean": 0.012098071234563683,
+          "ratio": 1.082810037705238,
+          "paired_seed_ratios": [
+            1.0363416796255227,
+            1.133763664602971
+          ]
+        },
+        "probe_voltage_energy_v2s": {
+          "candidate_mean": 1.6000000000000294,
+          "reference_mean": 0.0,
+          "ratio": 1600000000000.0295,
+          "paired_seed_ratios": [
+            1600000000000.0295,
+            1600000000000.0295
+          ]
+        },
+        "runtime_s": {
+          "candidate_mean": 30.3083298499987,
+          "reference_mean": 29.97552774999349,
+          "ratio": 1.0111024600727934,
+          "paired_seed_ratios": [
+            1.011247723319542,
+            1.0109649930736426
+          ]
+        }
+      }
+    },
+    {
+      "case": "slow_composite",
+      "candidate": "ramp_100ms_q1",
+      "reference": "none_q1",
+      "valid": true,
+      "metrics": {
+        "final_leakage_relative_error": {
+          "candidate_mean": 0.02873144270468886,
+          "reference_mean": 0.061829314349679476,
+          "ratio": 0.46468965420183095,
+          "paired_seed_ratios": [
+            0.4771636568523702,
+            0.38548337934702354
+          ]
+        },
+        "late_speed_mae_trace_rad_s": {
+          "candidate_mean": 3.0654450445481256,
+          "reference_mean": 2.3096150221870815,
+          "ratio": 1.3272536830165373,
+          "paired_seed_ratios": [
+            0.24502702353162045,
+            2.326331631791186
+          ]
+        },
+        "tracking_mae_rad_s": {
+          "candidate_mean": 5.971538592969837,
+          "reference_mean": 5.617090383127426,
+          "ratio": 1.0631017458624308,
+          "paired_seed_ratios": [
+            0.7118138425688123,
+            1.3728052065268337
+          ]
+        },
+        "peak_current_a": {
+          "candidate_mean": 1.3311372568492237,
+          "reference_mean": 1.3228004448229276,
+          "ratio": 1.0063023958443045,
+          "paired_seed_ratios": [
+            1.0234121717322222,
+            0.9893193144215983
+          ]
+        },
+        "copper_energy_j": {
+          "candidate_mean": 32.73852335234012,
+          "reference_mean": 32.763691539338,
+          "ratio": 0.9992318268847189,
+          "paired_seed_ratios": [
+            0.9974122667294546,
+            1.0010155187013212
+          ]
+        },
+        "steady_torque_std_nm": {
+          "candidate_mean": 0.008125447368046497,
+          "reference_mean": 0.007877765288536355,
+          "ratio": 1.0314406523218669,
+          "paired_seed_ratios": [
+            1.0325492739518087,
+            1.0301268851143035
+          ]
+        },
+        "steady_current_std_a": {
+          "candidate_mean": 0.015370326322283573,
+          "reference_mean": 0.014150115591986579,
+          "ratio": 1.0862332694291217,
+          "paired_seed_ratios": [
+            1.1139667771951958,
+            1.0569108319385114
+          ]
+        },
+        "probe_voltage_energy_v2s": {
+          "candidate_mean": 1.6000000000000294,
+          "reference_mean": 0.0,
+          "ratio": 1600000000000.0295,
+          "paired_seed_ratios": [
+            1600000000000.0295,
+            1600000000000.0295
+          ]
+        },
+        "runtime_s": {
+          "candidate_mean": 30.630762550004874,
+          "reference_mean": 29.71265175001463,
+          "ratio": 1.0308996587620218,
+          "paired_seed_ratios": [
+            1.058773089838008,
+            1.005071592200489
+          ]
+        }
+      }
+    }
+  ],
+  "unprobed_calibration": [
+    {
+      "case": "nominal",
+      "candidate": "none_q001",
+      "reference": "none_q00001",
+      "valid": true,
+      "metrics": {
+        "final_leakage_relative_error": {
+          "candidate_mean": 0.07310106471266287,
+          "reference_mean": 0.06414401862796981,
+          "ratio": 1.1396396152951254,
+          "paired_seed_ratios": [
+            3.336555938810406,
+            1.0460556482111176
+          ]
+        },
+        "late_speed_mae_trace_rad_s": {
+          "candidate_mean": 2.593653942917096,
+          "reference_mean": 2.1884337523091513,
+          "ratio": 1.185164476731531,
+          "paired_seed_ratios": [
+            1.2381355476795444,
+            1.1537540087284435
+          ]
+        },
+        "tracking_mae_rad_s": {
+          "candidate_mean": 2.3516752319496077,
+          "reference_mean": 1.970408464288096,
+          "ratio": 1.1934963103192224,
+          "paired_seed_ratios": [
+            1.233100051177934,
+            1.1677113840537852
+          ]
+        },
+        "peak_current_a": {
+          "candidate_mean": 1.2223410822506406,
+          "reference_mean": 1.2427252241745723,
+          "ratio": 0.983597225253498,
+          "paired_seed_ratios": [
+            0.987758126437075,
+            0.9795142246875103
+          ]
+        },
+        "copper_energy_j": {
+          "candidate_mean": 24.769058063842984,
+          "reference_mean": 24.744630445259947,
+          "ratio": 1.0009871886604682,
+          "paired_seed_ratios": [
+            1.0008023751056,
+            1.0011653153118145
+          ]
+        },
+        "steady_torque_std_nm": {
+          "candidate_mean": 0.006248152465096593,
+          "reference_mean": 0.006464478192214135,
+          "ratio": 0.9665362430368956,
+          "paired_seed_ratios": [
+            0.941653448664484,
+            0.9924599043686251
+          ]
+        },
+        "steady_current_std_a": {
+          "candidate_mean": 0.012222860510228063,
+          "reference_mean": 0.012563879288317172,
+          "ratio": 0.9728572067381916,
+          "paired_seed_ratios": [
+            0.93553514438218,
+            1.0132414414530118
+          ]
+        },
+        "probe_voltage_energy_v2s": {
+          "candidate_mean": 0.0,
+          "reference_mean": 0.0,
+          "ratio": 0.0,
+          "paired_seed_ratios": [
+            0.0,
+            0.0
+          ]
+        },
+        "runtime_s": {
+          "candidate_mean": 9.337620949998382,
+          "reference_mean": 9.494583450010396,
+          "ratio": 0.98346820575769,
+          "paired_seed_ratios": [
+            0.9822946253213298,
+            0.9846278254884107
+          ]
+        }
+      }
+    },
+    {
+      "case": "nominal",
+      "candidate": "none_q01",
+      "reference": "none_q00001",
+      "valid": true,
+      "metrics": {
+        "final_leakage_relative_error": {
+          "candidate_mean": 0.0477540511541919,
+          "reference_mean": 0.06414401862796981,
+          "ratio": 0.744481748659397,
+          "paired_seed_ratios": [
+            15.249887372428496,
+            0.12658229208706068
+          ]
+        },
+        "late_speed_mae_trace_rad_s": {
+          "candidate_mean": 2.4392560657100377,
+          "reference_mean": 2.1884337523091513,
+          "ratio": 1.114612705610224,
+          "paired_seed_ratios": [
+            1.2620243833299187,
+            1.0272014129285987
+          ]
+        },
+        "tracking_mae_rad_s": {
+          "candidate_mean": 2.370010911461236,
+          "reference_mean": 1.970408464288096,
+          "ratio": 1.2028018324198153,
+          "paired_seed_ratios": [
+            1.3491484721590832,
+            1.1075194870390146
+          ]
+        },
+        "peak_current_a": {
+          "candidate_mean": 1.2436318961460326,
+          "reference_mean": 1.2427252241745723,
+          "ratio": 1.000729583623011,
+          "paired_seed_ratios": [
+            1.0177794178963209,
+            0.9839989572715163
+          ]
+        },
+        "copper_energy_j": {
+          "candidate_mean": 24.859979396812797,
+          "reference_mean": 24.744630445259947,
+          "ratio": 1.0046615750357648,
+          "paired_seed_ratios": [
+            1.0042524214405146,
+            1.0050559246810615
+          ]
+        },
+        "steady_torque_std_nm": {
+          "candidate_mean": 0.006283213556552496,
+          "reference_mean": 0.006464478192214135,
+          "ratio": 0.9719598967972457,
+          "paired_seed_ratios": [
+            0.9263897111995772,
+            1.0194363192832905
+          ]
+        },
+        "steady_current_std_a": {
+          "candidate_mean": 0.012809072048132836,
+          "reference_mean": 0.012563879288317172,
+          "ratio": 1.0195156889197161,
+          "paired_seed_ratios": [
+            0.9688773214586525,
+            1.074308794874471
+          ]
+        },
+        "probe_voltage_energy_v2s": {
+          "candidate_mean": 0.0,
+          "reference_mean": 0.0,
+          "ratio": 0.0,
+          "paired_seed_ratios": [
+            0.0,
+            0.0
+          ]
+        },
+        "runtime_s": {
+          "candidate_mean": 9.415691100002732,
+          "reference_mean": 9.494583450010396,
+          "ratio": 0.9916908045073239,
+          "paired_seed_ratios": [
+            0.9999509736013705,
+            0.9835288969262346
+          ]
+        }
+      }
+    },
+    {
+      "case": "nominal",
+      "candidate": "none_q1",
+      "reference": "none_q00001",
+      "valid": true,
+      "metrics": {
+        "final_leakage_relative_error": {
+          "candidate_mean": 0.07859238993691037,
+          "reference_mean": 0.06414401862796981,
+          "ratio": 1.2252489260571582,
+          "paired_seed_ratios": [
+            9.151933746824866,
+            0.8875889963584891
+          ]
+        },
+        "late_speed_mae_trace_rad_s": {
+          "candidate_mean": 2.029832683005785,
+          "reference_mean": 2.1884337523091513,
+          "ratio": 0.9275275894753422,
+          "paired_seed_ratios": [
+            1.036528079921362,
+            0.8628931322857623
+          ]
+        },
+        "tracking_mae_rad_s": {
+          "candidate_mean": 2.234159455000066,
+          "reference_mean": 1.970408464288096,
+          "ratio": 1.133855997622941,
+          "paired_seed_ratios": [
+            1.339010818366028,
+            1.000285233569832
+          ]
+        },
+        "peak_current_a": {
+          "candidate_mean": 1.1989273538328513,
+          "reference_mean": 1.2427252241745723,
+          "ratio": 0.9647565934208732,
+          "paired_seed_ratios": [
+            0.9478256026707703,
+            0.9813706012440461
+          ]
+        },
+        "copper_energy_j": {
+          "candidate_mean": 24.864805889779927,
+          "reference_mean": 24.744630445259947,
+          "ratio": 1.0048566271695119,
+          "paired_seed_ratios": [
+            1.0046370018149589,
+            1.005068306063872
+          ]
+        },
+        "steady_torque_std_nm": {
+          "candidate_mean": 0.006730335130190706,
+          "reference_mean": 0.006464478192214135,
+          "ratio": 1.0411258155835024,
+          "paired_seed_ratios": [
+            1.106521754939447,
+            0.9729943123865201
+          ]
+        },
+        "steady_current_std_a": {
+          "candidate_mean": 0.01403898520535009,
+          "reference_mean": 0.012563879288317172,
+          "ratio": 1.1174084757726526,
+          "paired_seed_ratios": [
+            1.1876233490289616,
+            1.0414326656739
+          ]
+        },
+        "probe_voltage_energy_v2s": {
+          "candidate_mean": 0.0,
+          "reference_mean": 0.0,
+          "ratio": 0.0,
+          "paired_seed_ratios": [
+            0.0,
+            0.0
+          ]
+        },
+        "runtime_s": {
+          "candidate_mean": 9.199095250005485,
+          "reference_mean": 9.494583450010396,
+          "ratio": 0.9688782344627676,
+          "paired_seed_ratios": [
+            0.9933273874383346,
+            0.9447199242937521
+          ]
+        }
+      }
+    },
+    {
+      "case": "parameter_drift",
+      "candidate": "none_q001",
+      "reference": "none_q00001",
+      "valid": true,
+      "metrics": {
+        "final_leakage_relative_error": {
+          "candidate_mean": 0.06835132427086821,
+          "reference_mean": 0.12552050139288445,
+          "ratio": 0.5445431105865781,
+          "paired_seed_ratios": [
+            0.11921723281798581,
+            0.8283095619736863
+          ]
+        },
+        "late_speed_mae_trace_rad_s": {
+          "candidate_mean": 2.5368832965482153,
+          "reference_mean": 1.3768686679756232,
+          "ratio": 1.8425020160260699,
+          "paired_seed_ratios": [
+            1.793265013795362,
+            1.8943050714254286
+          ]
+        },
+        "tracking_mae_rad_s": {
+          "candidate_mean": 2.363236958151806,
+          "reference_mean": 1.588120981016835,
+          "ratio": 1.488071114480638,
+          "paired_seed_ratios": [
+            1.4451232052605867,
+            1.5364309940498146
+          ]
+        },
+        "peak_current_a": {
+          "candidate_mean": 1.3293317426463243,
+          "reference_mean": 1.3429461388386283,
+          "ratio": 0.9898622917192511,
+          "paired_seed_ratios": [
+            1.0253270676615969,
+            0.9550926170142244
+          ]
+        },
+        "copper_energy_j": {
+          "candidate_mean": 35.781871124528195,
+          "reference_mean": 35.65192006510922,
+          "ratio": 1.0036449946926183,
+          "paired_seed_ratios": [
+            1.0043513913712518,
+            1.0029608957424643
+          ]
+        },
+        "steady_torque_std_nm": {
+          "candidate_mean": 0.006517274264822707,
+          "reference_mean": 0.00574833287469794,
+          "ratio": 1.1337677213352355,
+          "paired_seed_ratios": [
+            1.2932689295210802,
+            0.9952441566653536
+          ]
+        },
+        "steady_current_std_a": {
+          "candidate_mean": 0.012012190195315835,
+          "reference_mean": 0.011421826499579412,
+          "ratio": 1.0516873282708472,
+          "paired_seed_ratios": [
+            1.2363194214054223,
+            0.8963124912962945
+          ]
+        },
+        "probe_voltage_energy_v2s": {
+          "candidate_mean": 0.0,
+          "reference_mean": 0.0,
+          "ratio": 0.0,
+          "paired_seed_ratios": [
+            0.0,
+            0.0
+          ]
+        },
+        "runtime_s": {
+          "candidate_mean": 9.220270099991467,
+          "reference_mean": 9.124435600009747,
+          "ratio": 1.010503060592769,
+          "paired_seed_ratios": [
+            1.0037199688692424,
+            1.0175736881411355
+          ]
+        }
+      }
+    },
+    {
+      "case": "parameter_drift",
+      "candidate": "none_q01",
+      "reference": "none_q00001",
+      "valid": true,
+      "metrics": {
+        "final_leakage_relative_error": {
+          "candidate_mean": 0.04798813219407039,
+          "reference_mean": 0.12552050139288445,
+          "ratio": 0.38231310153761666,
+          "paired_seed_ratios": [
+            0.8795930769735916,
+            0.05054073274676296
+          ]
+        },
+        "late_speed_mae_trace_rad_s": {
+          "candidate_mean": 1.98014914842033,
+          "reference_mean": 1.3768686679756232,
+          "ratio": 1.4381539753763846,
+          "paired_seed_ratios": [
+            1.490369278852138,
+            1.3832174005220819
+          ]
+        },
+        "tracking_mae_rad_s": {
+          "candidate_mean": 1.984959656186224,
+          "reference_mean": 1.588120981016835,
+          "ratio": 1.249879373116337,
+          "paired_seed_ratios": [
+            1.2244460961595012,
+            1.2785175590727293
+          ]
+        },
+        "peak_current_a": {
+          "candidate_mean": 1.374205529838989,
+          "reference_mean": 1.3429461388386283,
+          "ratio": 1.0232767272612986,
+          "paired_seed_ratios": [
+            1.0672035221673706,
+            0.9802108871668489
+          ]
+        },
+        "copper_energy_j": {
+          "candidate_mean": 35.81136410376753,
+          "reference_mean": 35.65192006510922,
+          "ratio": 1.0044722426833428,
+          "paired_seed_ratios": [
+            1.0055074034728746,
+            1.003469757209135
+          ]
+        },
+        "steady_torque_std_nm": {
+          "candidate_mean": 0.006609483101976812,
+          "reference_mean": 0.00574833287469794,
+          "ratio": 1.1498086916763886,
+          "paired_seed_ratios": [
+            1.2956839058004328,
+            1.023119026517863
+          ]
+        },
+        "steady_current_std_a": {
+          "candidate_mean": 0.013105952414251935,
+          "reference_mean": 0.011421826499579412,
+          "ratio": 1.1474480386070072,
+          "paired_seed_ratios": [
+            1.3285941580100615,
+            0.9950067793817887
+          ]
+        },
+        "probe_voltage_energy_v2s": {
+          "candidate_mean": 0.0,
+          "reference_mean": 0.0,
+          "ratio": 0.0,
+          "paired_seed_ratios": [
+            0.0,
+            0.0
+          ]
+        },
+        "runtime_s": {
+          "candidate_mean": 9.246279500002856,
+          "reference_mean": 9.124435600009747,
+          "ratio": 1.0133535821101065,
+          "paired_seed_ratios": [
+            1.0118439228100509,
+            1.0149272359940131
+          ]
+        }
+      }
+    },
+    {
+      "case": "parameter_drift",
+      "candidate": "none_q1",
+      "reference": "none_q00001",
+      "valid": true,
+      "metrics": {
+        "final_leakage_relative_error": {
+          "candidate_mean": 0.03996078861400443,
+          "reference_mean": 0.12552050139288445,
+          "ratio": 0.3183606516112095,
+          "paired_seed_ratios": [
+            0.6822630818103014,
+            0.07557433959441802
+          ]
+        },
+        "late_speed_mae_trace_rad_s": {
+          "candidate_mean": 0.8543496915141192,
+          "reference_mean": 1.3768686679756232,
+          "ratio": 0.6205019486500837,
+          "paired_seed_ratios": [
+            0.7155209128675789,
+            0.520530942204881
+          ]
+        },
+        "tracking_mae_rad_s": {
+          "candidate_mean": 1.2635020995220252,
+          "reference_mean": 1.588120981016835,
+          "ratio": 0.7955956218858312,
+          "paired_seed_ratios": [
+            0.8062941397009319,
+            0.78354895785718
+          ]
+        },
+        "peak_current_a": {
+          "candidate_mean": 1.340139166439303,
+          "reference_mean": 1.3429461388386283,
+          "ratio": 0.9979098399271971,
+          "paired_seed_ratios": [
+            0.9810635827220316,
+            1.0144259144675534
+          ]
+        },
+        "copper_energy_j": {
+          "candidate_mean": 35.72942029849419,
+          "reference_mean": 35.65192006510922,
+          "ratio": 1.0021738025117142,
+          "paired_seed_ratios": [
+            1.0050090107399063,
+            0.9994280889048435
+          ]
+        },
+        "steady_torque_std_nm": {
+          "candidate_mean": 0.007863011050897066,
+          "reference_mean": 0.00574833287469794,
+          "ratio": 1.3678767778927985,
+          "paired_seed_ratios": [
+            1.4431335426770713,
+            1.3025178038636258
+          ]
+        },
+        "steady_current_std_a": {
+          "candidate_mean": 0.015907486638687483,
+          "reference_mean": 0.011421826499579412,
+          "ratio": 1.3927270423231561,
+          "paired_seed_ratios": [
+            1.496955109187426,
+            1.3050152116101457
+          ]
+        },
+        "probe_voltage_energy_v2s": {
+          "candidate_mean": 0.0,
+          "reference_mean": 0.0,
+          "ratio": 0.0,
+          "paired_seed_ratios": [
+            0.0,
+            0.0
+          ]
+        },
+        "runtime_s": {
+          "candidate_mean": 9.018623049996677,
+          "reference_mean": 9.124435600009747,
+          "ratio": 0.9884033868338161,
+          "paired_seed_ratios": [
+            0.9919517830213309,
+            0.9847045738354688
+          ]
+        }
+      }
+    },
+    {
+      "case": "composite",
+      "candidate": "none_q001",
+      "reference": "none_q00001",
+      "valid": true,
+      "metrics": {
+        "final_leakage_relative_error": {
+          "candidate_mean": 0.06315195690800163,
+          "reference_mean": 0.07141308573956284,
+          "ratio": 0.8843191167835988,
+          "paired_seed_ratios": [
+            0.48919789948134423,
+            1.2680613844157014
+          ]
+        },
+        "late_speed_mae_trace_rad_s": {
+          "candidate_mean": 1.5232113093430497,
+          "reference_mean": 0.6757453979361804,
+          "ratio": 2.254120137547584,
+          "paired_seed_ratios": [
+            2.1767836399955485,
+            2.3623244645258055
+          ]
+        },
+        "tracking_mae_rad_s": {
+          "candidate_mean": 1.5657392452743195,
+          "reference_mean": 0.9926685414994503,
+          "ratio": 1.5773031780671036,
+          "paired_seed_ratios": [
+            1.5004969174470268,
+            1.6877005501279194
+          ]
+        },
+        "peak_current_a": {
+          "candidate_mean": 1.36413262621237,
+          "reference_mean": 1.3673581105358465,
+          "ratio": 0.9976410829770027,
+          "paired_seed_ratios": [
+            1.0422448304137766,
+            0.9538233034580434
+          ]
+        },
+        "copper_energy_j": {
+          "candidate_mean": 35.5761437573323,
+          "reference_mean": 35.47907431465102,
+          "ratio": 1.0027359632278001,
+          "paired_seed_ratios": [
+            1.0032372698742293,
+            1.0022535568521351
+          ]
+        },
+        "steady_torque_std_nm": {
+          "candidate_mean": 0.007052041920408685,
+          "reference_mean": 0.005799682400071972,
+          "ratio": 1.2159358795787114,
+          "paired_seed_ratios": [
+            1.1463142022132284,
+            1.2889596959438454
+          ]
+        },
+        "steady_current_std_a": {
+          "candidate_mean": 0.013116186362697926,
+          "reference_mean": 0.011332830490659754,
+          "ratio": 1.1573619117931722,
+          "paired_seed_ratios": [
+            1.0850701944332473,
+            1.2340002533607255
+          ]
+        },
+        "probe_voltage_energy_v2s": {
+          "candidate_mean": 0.0,
+          "reference_mean": 0.0,
+          "ratio": 0.0,
+          "paired_seed_ratios": [
+            0.0,
+            0.0
+          ]
+        },
+        "runtime_s": {
+          "candidate_mean": 24.986124799994286,
+          "reference_mean": 25.072466249999707,
+          "ratio": 0.9965563240111881,
+          "paired_seed_ratios": [
+            0.9923521122724612,
+            1.000843106713882
+          ]
+        }
+      }
+    },
+    {
+      "case": "composite",
+      "candidate": "none_q01",
+      "reference": "none_q00001",
+      "valid": true,
+      "metrics": {
+        "final_leakage_relative_error": {
+          "candidate_mean": 0.14764238434977556,
+          "reference_mean": 0.07141308573956284,
+          "ratio": 2.0674416015044383,
+          "paired_seed_ratios": [
+            2.405996256418023,
+            1.738636856770722
+          ]
+        },
+        "late_speed_mae_trace_rad_s": {
+          "candidate_mean": 1.1216824613377407,
+          "reference_mean": 0.6757453979361804,
+          "ratio": 1.6599187575135748,
+          "paired_seed_ratios": [
+            1.6964890226585505,
+            1.6087519597831152
+          ]
+        },
+        "tracking_mae_rad_s": {
+          "candidate_mean": 1.2689044803590335,
+          "reference_mean": 0.9926685414994503,
+          "ratio": 1.2782761086014895,
+          "paired_seed_ratios": [
+            1.2558474115892222,
+            1.3105139651110058
+          ]
+        },
+        "peak_current_a": {
+          "candidate_mean": 1.4247163007335528,
+          "reference_mean": 1.3673581105358465,
+          "ratio": 1.0419481844264107,
+          "paired_seed_ratios": [
+            1.0563818469977746,
+            1.027768859133181
+          ]
+        },
+        "copper_energy_j": {
+          "candidate_mean": 35.484455833286695,
+          "reference_mean": 35.47907431465102,
+          "ratio": 1.0001516814837936,
+          "paired_seed_ratios": [
+            1.0007315570747612,
+            0.9995936683711253
+          ]
+        },
+        "steady_torque_std_nm": {
+          "candidate_mean": 0.007360162817357503,
+          "reference_mean": 0.005799682400071972,
+          "ratio": 1.2690630813277235,
+          "paired_seed_ratios": [
+            1.2495220293785578,
+            1.289559028037345
+          ]
+        },
+        "steady_current_std_a": {
+          "candidate_mean": 0.014561422234029437,
+          "reference_mean": 0.011332830490659754,
+          "ratio": 1.2848883821240078,
+          "paired_seed_ratios": [
+            1.2927855438533735,
+            1.27651639429287
+          ]
+        },
+        "probe_voltage_energy_v2s": {
+          "candidate_mean": 0.0,
+          "reference_mean": 0.0,
+          "ratio": 0.0,
+          "paired_seed_ratios": [
+            0.0,
+            0.0
+          ]
+        },
+        "runtime_s": {
+          "candidate_mean": 24.955446799998754,
+          "reference_mean": 25.072466249999707,
+          "ratio": 0.9953327507220813,
+          "paired_seed_ratios": [
+            0.9990268635110093,
+            0.9915660853423369
+          ]
+        }
+      }
+    },
+    {
+      "case": "composite",
+      "candidate": "none_q1",
+      "reference": "none_q00001",
+      "valid": true,
+      "metrics": {
+        "final_leakage_relative_error": {
+          "candidate_mean": 0.06862065522354771,
+          "reference_mean": 0.07141308573956284,
+          "ratio": 0.9608974953666212,
+          "paired_seed_ratios": [
+            1.76289584662098,
+            0.18199559774433155
+          ]
+        },
+        "late_speed_mae_trace_rad_s": {
+          "candidate_mean": 1.338762222069044,
+          "reference_mean": 0.6757453979361804,
+          "ratio": 1.9811636544737241,
+          "paired_seed_ratios": [
+            1.4445864344842332,
+            2.7319085006796504
+          ]
+        },
+        "tracking_mae_rad_s": {
+          "candidate_mean": 1.780289439765078,
+          "reference_mean": 0.9926685414994503,
+          "ratio": 1.7934379557106814,
+          "paired_seed_ratios": [
+            1.449182445446048,
+            2.28825313540889
+          ]
+        },
+        "peak_current_a": {
+          "candidate_mean": 1.3298455395349884,
+          "reference_mean": 1.3673581105358465,
+          "ratio": 0.9725656572979572,
+          "paired_seed_ratios": [
+            0.9334362744044015,
+            1.0110055366998656
+          ]
+        },
+        "copper_energy_j": {
+          "candidate_mean": 35.129720235420535,
+          "reference_mean": 35.47907431465102,
+          "ratio": 0.9901532357881665,
+          "paired_seed_ratios": [
+            0.99496061959786,
+            0.9855271000355601
+          ]
+        },
+        "steady_torque_std_nm": {
+          "candidate_mean": 0.007647215159067588,
+          "reference_mean": 0.005799682400071972,
+          "ratio": 1.3185575746307572,
+          "paired_seed_ratios": [
+            1.337890266232114,
+            1.2982801700239968
+          ]
+        },
+        "steady_current_std_a": {
+          "candidate_mean": 0.015149849626328045,
+          "reference_mean": 0.011332830490659754,
+          "ratio": 1.3368107498664332,
+          "paired_seed_ratios": [
+            1.3795264490649832,
+            1.2915267192052646
+          ]
+        },
+        "probe_voltage_energy_v2s": {
+          "candidate_mean": 0.0,
+          "reference_mean": 0.0,
+          "ratio": 0.0,
+          "paired_seed_ratios": [
+            0.0,
+            0.0
+          ]
+        },
+        "runtime_s": {
+          "candidate_mean": 25.203737200019532,
+          "reference_mean": 25.072466249999707,
+          "ratio": 1.0052356616501508,
+          "paired_seed_ratios": [
+            1.0047294341697188,
+            1.0057518314678495
+          ]
+        }
+      }
+    },
+    {
+      "case": "slow_composite",
+      "candidate": "none_q001",
+      "reference": "none_q00001",
+      "valid": true,
+      "metrics": {
+        "final_leakage_relative_error": {
+          "candidate_mean": 0.10165176999461922,
+          "reference_mean": 0.05512856600278593,
+          "ratio": 1.8439037574364303,
+          "paired_seed_ratios": [
+            4.172227082604078,
+            1.5688089243757992
+          ]
+        },
+        "late_speed_mae_trace_rad_s": {
+          "candidate_mean": 2.240544961574871,
+          "reference_mean": 0.7566506222162107,
+          "ratio": 2.9611354247120967,
+          "paired_seed_ratios": [
+            2.606675387339551,
+            3.4848627761861057
+          ]
+        },
+        "tracking_mae_rad_s": {
+          "candidate_mean": 2.8892758820251307,
+          "reference_mean": 1.757838540456667,
+          "ratio": 1.6436525969413145,
+          "paired_seed_ratios": [
+            1.849922763741982,
+            1.4013014950944136
+          ]
+        },
+        "peak_current_a": {
+          "candidate_mean": 1.3026979479929992,
+          "reference_mean": 1.346267971867089,
+          "ratio": 0.9676364403041811,
+          "paired_seed_ratios": [
+            0.9596370417985507,
+            0.9756307731939675
+          ]
+        },
+        "copper_energy_j": {
+          "candidate_mean": 34.1058062928219,
+          "reference_mean": 33.80554346809683,
+          "ratio": 1.0088820587963165,
+          "paired_seed_ratios": [
+            1.0100005830128784,
+            1.0078202197003487
+          ]
+        },
+        "steady_torque_std_nm": {
+          "candidate_mean": 0.006936578379737641,
+          "reference_mean": 0.007964465613696965,
+          "ratio": 0.8709408410036192,
+          "paired_seed_ratios": [
+            0.8739287119974483,
+            0.8677192856526335
+          ]
+        },
+        "steady_current_std_a": {
+          "candidate_mean": 0.010576061726281168,
+          "reference_mean": 0.01418008312622648,
+          "ratio": 0.7458391909367887,
+          "paired_seed_ratios": [
+            0.7478924317548372,
+            0.7436956913356789
+          ]
+        },
+        "probe_voltage_energy_v2s": {
+          "candidate_mean": 0.0,
+          "reference_mean": 0.0,
+          "ratio": 0.0,
+          "paired_seed_ratios": [
+            0.0,
+            0.0
+          ]
+        },
+        "runtime_s": {
+          "candidate_mean": 30.028340199991362,
+          "reference_mean": 29.824020450003445,
+          "ratio": 1.0068508452886302,
+          "paired_seed_ratios": [
+            0.9982644501105348,
+            1.015090080763357
+          ]
+        }
+      }
+    },
+    {
+      "case": "slow_composite",
+      "candidate": "none_q01",
+      "reference": "none_q00001",
+      "valid": true,
+      "metrics": {
+        "final_leakage_relative_error": {
+          "candidate_mean": 0.006843480002911351,
+          "reference_mean": 0.05512856600278593,
+          "ratio": 0.12413673162776472,
+          "paired_seed_ratios": [
+            0.5099216415148236,
+            0.0785556758373068
+          ]
+        },
+        "late_speed_mae_trace_rad_s": {
+          "candidate_mean": 2.6542387004016765,
+          "reference_mean": 0.7566506222162107,
+          "ratio": 3.5078788313521474,
+          "paired_seed_ratios": [
+            1.7032904369495874,
+            6.1742225673255575
+          ]
+        },
+        "tracking_mae_rad_s": {
+          "candidate_mean": 3.9865278407224314,
+          "reference_mean": 1.757838540456667,
+          "ratio": 2.267857797501001,
+          "paired_seed_ratios": [
+            1.878283796991974,
+            2.725576379585177
+          ]
+        },
+        "peak_current_a": {
+          "candidate_mean": 1.3237848652265463,
+          "reference_mean": 1.346267971867089,
+          "ratio": 0.9832996794766189,
+          "paired_seed_ratios": [
+            0.967604657773775,
+            0.9989847623133654
+          ]
+        },
+        "copper_energy_j": {
+          "candidate_mean": 33.71281759583775,
+          "reference_mean": 33.80554346809683,
+          "ratio": 0.9972570808587476,
+          "paired_seed_ratios": [
+            0.9992409922970642,
+            0.995373711060445
+          ]
+        },
+        "steady_torque_std_nm": {
+          "candidate_mean": 0.007529680951195111,
+          "reference_mean": 0.007964465613696965,
+          "ratio": 0.9454094369176346,
+          "paired_seed_ratios": [
+            0.9645195881577966,
+            0.9248046617740483
+          ]
+        },
+        "steady_current_std_a": {
+          "candidate_mean": 0.012098071234563683,
+          "reference_mean": 0.01418008312622648,
+          "ratio": 0.853173505886432,
+          "paired_seed_ratios": [
+            0.8736634953396544,
+            0.8317827932950722
+          ]
+        },
+        "probe_voltage_energy_v2s": {
+          "candidate_mean": 0.0,
+          "reference_mean": 0.0,
+          "ratio": 0.0,
+          "paired_seed_ratios": [
+            0.0,
+            0.0
+          ]
+        },
+        "runtime_s": {
+          "candidate_mean": 29.97552774999349,
+          "reference_mean": 29.824020450003445,
+          "ratio": 1.0050800427877935,
+          "paired_seed_ratios": [
+            0.9979557095646315,
+            1.0119163294725475
+          ]
+        }
+      }
+    },
+    {
+      "case": "slow_composite",
+      "candidate": "none_q1",
+      "reference": "none_q00001",
+      "valid": true,
+      "metrics": {
+        "final_leakage_relative_error": {
+          "candidate_mean": 0.061829314349679476,
+          "reference_mean": 0.05512856600278593,
+          "ratio": 1.1215476627227148,
+          "paired_seed_ratios": [
+            9.169864118042684,
+            0.1706272094665256
+          ]
+        },
+        "late_speed_mae_trace_rad_s": {
+          "candidate_mean": 2.3096150221870815,
+          "reference_mean": 0.7566506222162107,
+          "ratio": 3.052419378738204,
+          "paired_seed_ratios": [
+            2.456913522209567,
+            3.932300527933054
+          ]
+        },
+        "tracking_mae_rad_s": {
+          "candidate_mean": 5.617090383127426,
+          "reference_mean": 1.757838540456667,
+          "ratio": 3.1954529690014466,
+          "paired_seed_ratios": [
+            2.771517105987183,
+            3.693544016812589
+          ]
+        },
+        "peak_current_a": {
+          "candidate_mean": 1.3228004448229276,
+          "reference_mean": 1.346267971867089,
+          "ratio": 0.982568457740538,
+          "paired_seed_ratios": [
+            0.9792272233269551,
+            0.9859075763187901
+          ]
+        },
+        "copper_energy_j": {
+          "candidate_mean": 32.763691539338,
+          "reference_mean": 33.80554346809683,
+          "ratio": 0.9691810329941285,
+          "paired_seed_ratios": [
+            0.9851452040126438,
+            0.954025902089334
+          ]
+        },
+        "steady_torque_std_nm": {
+          "candidate_mean": 0.007877765288536355,
+          "reference_mean": 0.007964465613696965,
+          "ratio": 0.9891141064114198,
+          "paired_seed_ratios": [
+            1.0339673828248233,
+            0.9407528107138216
+          ]
+        },
+        "steady_current_std_a": {
+          "candidate_mean": 0.014150115591986579,
+          "reference_mean": 0.01418008312622648,
+          "ratio": 0.9978866460814694,
+          "paired_seed_ratios": [
+            1.0040817553055252,
+            0.9914192049348356
+          ]
+        },
+        "probe_voltage_energy_v2s": {
+          "candidate_mean": 0.0,
+          "reference_mean": 0.0,
+          "ratio": 0.0,
+          "paired_seed_ratios": [
+            0.0,
+            0.0
+          ]
+        },
+        "runtime_s": {
+          "candidate_mean": 29.71265175001463,
+          "reference_mean": 29.824020450003445,
+          "ratio": 0.9962658052701006,
+          "paired_seed_ratios": [
+            0.9785097558560231,
+            1.0133039533158232
+          ]
+        }
+      }
+    }
+  ],
+  "training_selection": {
+    "nominal": {
+      "none": "none_q00001",
+      "ramp_100ms": "ramp_100ms_q00001"
+    },
+    "parameter_drift": {
+      "none": "none_q1",
+      "ramp_100ms": "ramp_100ms_q1"
+    },
+    "composite": {
+      "none": "none_q00001",
+      "ramp_100ms": "ramp_100ms_q00001"
+    },
+    "slow_composite": {
+      "none": "none_q00001",
+      "ramp_100ms": "ramp_100ms_q00001"
+    }
+  },
+  "selected_burst_vs_strong_unprobed": [
+    {
+      "case": "nominal",
+      "candidate": "ramp_100ms_q00001",
+      "reference": "none_q00001",
+      "valid": true,
+      "metrics": {
+        "final_leakage_relative_error": {
+          "candidate_mean": 0.012460601222498258,
+          "reference_mean": 0.06414401862796981,
+          "ratio": 0.1942597531153879,
+          "paired_seed_ratios": [
+            4.613042776866584,
+            0.0060289859169268345
+          ]
+        },
+        "late_speed_mae_trace_rad_s": {
+          "candidate_mean": 2.19214169044635,
+          "reference_mean": 2.1884337523091513,
+          "ratio": 1.0016943341937066,
+          "paired_seed_ratios": [
+            1.037892168700607,
+            0.9802299593526556
+          ]
+        },
+        "tracking_mae_rad_s": {
+          "candidate_mean": 1.9768462320736322,
+          "reference_mean": 1.970408464288096,
+          "ratio": 1.0032672249953323,
+          "paired_seed_ratios": [
+            1.0316422464464137,
+            0.9847930147305363
+          ]
+        },
+        "peak_current_a": {
+          "candidate_mean": 1.2394428600123781,
+          "reference_mean": 1.2427252241745723,
+          "ratio": 0.9973587369932284,
+          "paired_seed_ratios": [
+            0.9898740574727376,
+            1.0047032879378694
+          ]
+        },
+        "copper_energy_j": {
+          "candidate_mean": 24.729982529288115,
+          "reference_mean": 24.744630445259947,
+          "ratio": 0.9994080365837656,
+          "paired_seed_ratios": [
+            0.9996225991622937,
+            0.9992012372846305
+          ]
+        },
+        "steady_torque_std_nm": {
+          "candidate_mean": 0.0063627789274260885,
+          "reference_mean": 0.006464478192214135,
+          "ratio": 0.9842679854793951,
+          "paired_seed_ratios": [
+            0.9886368073299971,
+            0.9797164123570756
+          ]
+        },
+        "steady_current_std_a": {
+          "candidate_mean": 0.012489283568215818,
+          "reference_mean": 0.012563879288317172,
+          "ratio": 0.994062684112962,
+          "paired_seed_ratios": [
+            0.9821489332917952,
+            1.0069539253553788
+          ]
+        },
+        "probe_voltage_energy_v2s": {
+          "candidate_mean": 1.6000000000000294,
+          "reference_mean": 0.0,
+          "ratio": 1600000000000.0295,
+          "paired_seed_ratios": [
+            1600000000000.0295,
+            1600000000000.0295
+          ]
+        },
+        "runtime_s": {
+          "candidate_mean": 9.788473649998195,
+          "reference_mean": 9.494583450010396,
+          "ratio": 1.0309534590469556,
+          "paired_seed_ratios": [
+            1.0407657205037923,
+            1.0212579225197547
+          ]
+        }
+      },
+      "identification_cost_pass": true,
+      "control_gain_pass": false,
+      "costs_pass": true
+    },
+    {
+      "case": "parameter_drift",
+      "candidate": "ramp_100ms_q1",
+      "reference": "none_q1",
+      "valid": true,
+      "metrics": {
+        "final_leakage_relative_error": {
+          "candidate_mean": 0.012688919396640908,
+          "reference_mean": 0.03996078861400443,
+          "ratio": 0.3175342588758126,
+          "paired_seed_ratios": [
+            0.24553706565779648,
+            0.7511772377013127
+          ]
+        },
+        "late_speed_mae_trace_rad_s": {
+          "candidate_mean": 0.9130123232239703,
+          "reference_mean": 0.8543496915141192,
+          "ratio": 1.068663490245881,
+          "paired_seed_ratios": [
+            1.037977735262544,
+            1.1130423731822792
+          ]
+        },
+        "tracking_mae_rad_s": {
+          "candidate_mean": 1.3048909994333355,
+          "reference_mean": 1.2635020995220252,
+          "ratio": 1.0327572862181769,
+          "paired_seed_ratios": [
+            1.0076302882299268,
+            1.0618719081631813
+          ]
+        },
+        "peak_current_a": {
+          "candidate_mean": 1.3388842431318522,
+          "reference_mean": 1.340139166439303,
+          "ratio": 0.999063587320722,
+          "paired_seed_ratios": [
+            1.0011239499059312,
+            0.9971100402424201
+          ]
+        },
+        "copper_energy_j": {
+          "candidate_mean": 35.73408247914706,
+          "reference_mean": 35.72942029849419,
+          "ratio": 1.000130485762543,
+          "paired_seed_ratios": [
+            1.000847686132034,
+            0.9994320456326256
+          ]
+        },
+        "steady_torque_std_nm": {
+          "candidate_mean": 0.007822464505779673,
+          "reference_mean": 0.007863011050897066,
+          "ratio": 0.9948433818984946,
+          "paired_seed_ratios": [
+            1.0007709457083047,
+            0.9891396543486104
+          ]
+        },
+        "steady_current_std_a": {
+          "candidate_mean": 0.015789703400312976,
+          "reference_mean": 0.015907486638687483,
+          "ratio": 0.9925957355143675,
+          "paired_seed_ratios": [
+            0.9831594599314988,
+            1.0017046643993857
+          ]
+        },
+        "probe_voltage_energy_v2s": {
+          "candidate_mean": 1.6000000000000294,
+          "reference_mean": 0.0,
+          "ratio": 1600000000000.0295,
+          "paired_seed_ratios": [
+            1600000000000.0295,
+            1600000000000.0295
+          ]
+        },
+        "runtime_s": {
+          "candidate_mean": 9.56201510001847,
+          "reference_mean": 9.018623049996677,
+          "ratio": 1.060252218881905,
+          "paired_seed_ratios": [
+            1.0504469444595397,
+            1.070548363436495
+          ]
+        }
+      },
+      "identification_cost_pass": false,
+      "control_gain_pass": false,
+      "costs_pass": false
+    },
+    {
+      "case": "composite",
+      "candidate": "ramp_100ms_q00001",
+      "reference": "none_q00001",
+      "valid": true,
+      "metrics": {
+        "final_leakage_relative_error": {
+          "candidate_mean": 0.006075775755279789,
+          "reference_mean": 0.07141308573956284,
+          "ratio": 0.08507930573729304,
+          "paired_seed_ratios": [
+            0.10837812523692358,
+            0.062451460315618545
+          ]
+        },
+        "late_speed_mae_trace_rad_s": {
+          "candidate_mean": 0.8091450271989802,
+          "reference_mean": 0.6757453979361804,
+          "ratio": 1.1974110806676903,
+          "paired_seed_ratios": [
+            1.2388723695757664,
+            1.139401072405687
+          ]
+        },
+        "tracking_mae_rad_s": {
+          "candidate_mean": 1.0838501322584049,
+          "reference_mean": 0.9926685414994503,
+          "ratio": 1.091855022041116,
+          "paired_seed_ratios": [
+            1.1085996699083014,
+            1.0677871256782798
+          ]
+        },
+        "peak_current_a": {
+          "candidate_mean": 1.3675384151486272,
+          "reference_mean": 1.3673581105358465,
+          "ratio": 1.0001318634901797,
+          "paired_seed_ratios": [
+            0.9994351459403732,
+            1.0008163040975007
+          ]
+        },
+        "copper_energy_j": {
+          "candidate_mean": 35.471608576610706,
+          "reference_mean": 35.47907431465102,
+          "ratio": 0.9997895734828337,
+          "paired_seed_ratios": [
+            1.0000021846768385,
+            0.9995849781592803
+          ]
+        },
+        "steady_torque_std_nm": {
+          "candidate_mean": 0.0058380130924389475,
+          "reference_mean": 0.005799682400071972,
+          "ratio": 1.0066091019684975,
+          "paired_seed_ratios": [
+            1.0312562069786686,
+            0.9807575893606265
+          ]
+        },
+        "steady_current_std_a": {
+          "candidate_mean": 0.011068354466812369,
+          "reference_mean": 0.011332830490659754,
+          "ratio": 0.9766628448148624,
+          "paired_seed_ratios": [
+            1.0002239896024507,
+            0.951685058591253
+          ]
+        },
+        "probe_voltage_energy_v2s": {
+          "candidate_mean": 1.6000000000000294,
+          "reference_mean": 0.0,
+          "ratio": 1600000000000.0295,
+          "paired_seed_ratios": [
+            1600000000000.0295,
+            1600000000000.0295
+          ]
+        },
+        "runtime_s": {
+          "candidate_mean": 26.068083700010902,
+          "reference_mean": 25.072466249999707,
+          "ratio": 1.0397095937864194,
+          "paired_seed_ratios": [
+            0.994589391620019,
+            1.0857159593572336
+          ]
+        }
+      },
+      "identification_cost_pass": false,
+      "control_gain_pass": false,
+      "costs_pass": false
+    },
+    {
+      "case": "slow_composite",
+      "candidate": "ramp_100ms_q00001",
+      "reference": "none_q00001",
+      "valid": true,
+      "metrics": {
+        "final_leakage_relative_error": {
+          "candidate_mean": 0.036302377626721394,
+          "reference_mean": 0.05512856600278593,
+          "ratio": 0.6585039346912606,
+          "paired_seed_ratios": [
+            5.953217189587555,
+            0.03292575866421325
+          ]
+        },
+        "late_speed_mae_trace_rad_s": {
+          "candidate_mean": 0.7405956674476666,
+          "reference_mean": 0.7566506222162107,
+          "ratio": 0.9787815481846568,
+          "paired_seed_ratios": [
+            0.9418521144668831,
+            1.0333461040533816
+          ]
+        },
+        "tracking_mae_rad_s": {
+          "candidate_mean": 1.7571983443502295,
+          "reference_mean": 1.757838540456667,
+          "ratio": 0.9996358049435694,
+          "paired_seed_ratios": [
+            0.9998663883798206,
+            0.9993648876766186
+          ]
+        },
+        "peak_current_a": {
+          "candidate_mean": 1.3606321046099223,
+          "reference_mean": 1.346267971867089,
+          "ratio": 1.0106695940503676,
+          "paired_seed_ratios": [
+            1.0053663643994772,
+            1.0159694654332427
+          ]
+        },
+        "copper_energy_j": {
+          "candidate_mean": 33.79608104575246,
+          "reference_mean": 33.80554346809683,
+          "ratio": 0.9997200925832386,
+          "paired_seed_ratios": [
+            0.9995544779424995,
+            0.9998773141237266
+          ]
+        },
+        "steady_torque_std_nm": {
+          "candidate_mean": 0.007939817953186566,
+          "reference_mean": 0.007964465613696965,
+          "ratio": 0.9969052963869903,
+          "paired_seed_ratios": [
+            0.9921275339984805,
+            1.0020567323158618
+          ]
+        },
+        "steady_current_std_a": {
+          "candidate_mean": 0.014120484972227915,
+          "reference_mean": 0.01418008312622648,
+          "ratio": 0.9957970518601308,
+          "paired_seed_ratios": [
+            0.9971434875433125,
+            0.9943914279681594
+          ]
+        },
+        "probe_voltage_energy_v2s": {
+          "candidate_mean": 1.6000000000000294,
+          "reference_mean": 0.0,
+          "ratio": 1600000000000.0295,
+          "paired_seed_ratios": [
+            1600000000000.0295,
+            1600000000000.0295
+          ]
+        },
+        "runtime_s": {
+          "candidate_mean": 30.388241399996332,
+          "reference_mean": 29.824020450003445,
+          "ratio": 1.0189183396966461,
+          "paired_seed_ratios": [
+            1.024396888188207,
+            1.0136612964153362
+          ]
+        }
+      },
+      "identification_cost_pass": false,
+      "control_gain_pass": false,
+      "costs_pass": true
+    }
+  ],
+  "seed_clusters": 2,
+  "statistically_confirmed": false,
+  "holdout_opened": false,
+  "verdict": "TRAINING FACTORIAL; NO CONFIRMATION OR NEW-LAW CLAIM",
+  "contract": "same tuning-grid access, same exogenous seeds; per-case selections are not an online scheduling policy",
+  "provenance": {
+    "raw_sha256": "63ba708674b4dd80400045574d06782e1422b2341a11b19b5a4ed03b5544cb56",
+    "source_match": true,
+    "bundle_match": true,
+    "analyzer_sha256": "086eb957041c5e65bc3d3da67083de84a915cde59f95836144817376bb365782",
+    "analysis_dependencies_sha256": {
+      "C:\\mic_theory\\tools\\analyze_leakage_commissioning.py": "d19bc5ae034d2c63486071903a0723b407b4936a8eb8adb8f07c851f6bd6b1c1",
+      "C:\\mic_theory\\tools\\analyze_control_relevant_probe.py": "95a24dbdc598b553b3e12784fe529851def6e88bcc477b70fc93ce10a90fdcee"
+    }
+  }
+}

@@ -1,0 +1,116 @@
+{
+  "totals": [
+    {
+      "mode": "joint10",
+      "breached_points": 46,
+      "failed_points": 0,
+      "maximum_current_a": 1.8534036873497075,
+      "solver_unsuccessful_steps": 0
+    },
+    {
+      "mode": "bias_observer",
+      "breached_points": 0,
+      "failed_points": 0,
+      "maximum_current_a": 1.3106569710000437,
+      "solver_unsuccessful_steps": 0
+    },
+    {
+      "mode": "bias_projected",
+      "breached_points": 0,
+      "failed_points": 0,
+      "maximum_current_a": 1.2619580998365951,
+      "solver_unsuccessful_steps": 0
+    }
+  ],
+  "comparisons": [
+    {
+      "mode": "bias_observer",
+      "by_case": [
+        {
+          "scenario": "nominal",
+          "risk_ratio": 0.0026921123286695863,
+          "copper_ratio": 0.8762414823500817,
+          "center_risk_increase": 0.0
+        },
+        {
+          "scenario": "parameter_drift",
+          "risk_ratio": 0.0027414772514780467,
+          "copper_ratio": 0.9104529491703872,
+          "center_risk_increase": 0.0
+        },
+        {
+          "scenario": "composite",
+          "risk_ratio": 0.0026229088284580905,
+          "copper_ratio": 0.9074812237246501,
+          "center_risk_increase": 0.0
+        },
+        {
+          "scenario": "slow_composite",
+          "risk_ratio": 0.06662130271712863,
+          "copper_ratio": 0.9291224472197838,
+          "center_risk_increase": 0.0
+        }
+      ],
+      "diagnostic_gates": {
+        "complete": true,
+        "degraded_risk": true,
+        "worst_case_risk": true,
+        "center_regret": true,
+        "copper": true,
+        "breaches": true,
+        "peak": true,
+        "failures": true,
+        "reference_budget_equal": true
+      },
+      "passed": true
+    },
+    {
+      "mode": "bias_projected",
+      "by_case": [
+        {
+          "scenario": "nominal",
+          "risk_ratio": 0.00269210863701891,
+          "copper_ratio": 0.8761495129670667,
+          "center_risk_increase": 0.0
+        },
+        {
+          "scenario": "parameter_drift",
+          "risk_ratio": 0.002741464843210703,
+          "copper_ratio": 0.9103242996723533,
+          "center_risk_increase": 0.0
+        },
+        {
+          "scenario": "composite",
+          "risk_ratio": 0.002622902989484121,
+          "copper_ratio": 0.9073921249564106,
+          "center_risk_increase": 0.0
+        },
+        {
+          "scenario": "slow_composite",
+          "risk_ratio": 0.06662091619499452,
+          "copper_ratio": 0.9290185098433256,
+          "center_risk_increase": 0.0
+        }
+      ],
+      "diagnostic_gates": {
+        "complete": true,
+        "degraded_risk": true,
+        "worst_case_risk": true,
+        "center_regret": true,
+        "copper": true,
+        "breaches": true,
+        "peak": true,
+        "failures": true,
+        "reference_budget_equal": true
+      },
+      "passed": true
+    }
+  ],
+  "checks": {
+    "reference_budget_equal": true
+  },
+  "raw_sha256": "d7da8bde47ad84fc4fdb4750600cfeee4502fc9f1b8d0a2950122f8804b2d1c9",
+  "independent_confirmation": false,
+  "novelty_claim": false,
+  "hardware_claim": false
+}

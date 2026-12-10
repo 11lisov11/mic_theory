@@ -1,0 +1,151 @@
+{
+  "status": "synthetic_not_hardware_evidence",
+  "candidate": "gated_ar1",
+  "baseline": "nominal_matched_switch",
+  "primary_metrics": [
+    "tracking_mae_a",
+    "switch_events"
+  ],
+  "family_size": 6,
+  "bootstrap_seed": 20261004,
+  "bootstrap_resamples": 20000,
+  "ar1_rho": -0.3992055828809358,
+  "matched_switch_penalty": 0.003,
+  "by_scenario": {
+    "load_step": {
+      "means": {
+        "nominal_fcs": {
+          "tracking_mae_a": 0.09391612529976871,
+          "prediction_mse_a2": 0.00048498412885095984,
+          "switch_events": 572.1
+        },
+        "nominal_matched_switch": {
+          "tracking_mae_a": 0.09555821220094192,
+          "prediction_mse_a2": 0.0004849229234908957,
+          "switch_events": 504.06666666666666
+        },
+        "fixed_ar1": {
+          "tracking_mae_a": 0.09496295058202016,
+          "prediction_mse_a2": 0.0005006556822316316,
+          "switch_events": 537.2666666666667
+        },
+        "gated_ar1": {
+          "tracking_mae_a": 0.0942636329032322,
+          "prediction_mse_a2": 0.00045553197051351836,
+          "switch_events": 551.3
+        }
+      },
+      "primary_effects": {
+        "tracking_mae_a": {
+          "paired_mean_candidate_minus_baseline": -0.0012945792977097097,
+          "bonferroni_family_95_ci": [
+            -0.0016715033362023712,
+            -0.0009188265585349801
+          ],
+          "unit": "whole paired seed"
+        },
+        "switch_events": {
+          "paired_mean_candidate_minus_baseline": 47.233333333333334,
+          "bonferroni_family_95_ci": [
+            39.04430555555555,
+            56.833333333333336
+          ],
+          "unit": "whole paired seed"
+        }
+      }
+    },
+    "rs_error": {
+      "means": {
+        "nominal_fcs": {
+          "tracking_mae_a": 0.11289170656857785,
+          "prediction_mse_a2": 0.00048821514781048994,
+          "switch_events": 489.8
+        },
+        "nominal_matched_switch": {
+          "tracking_mae_a": 0.113945103091647,
+          "prediction_mse_a2": 0.000488384336290433,
+          "switch_events": 430.1
+        },
+        "fixed_ar1": {
+          "tracking_mae_a": 0.1132180931241885,
+          "prediction_mse_a2": 0.0005040056533589011,
+          "switch_events": 463.6333333333333
+        },
+        "gated_ar1": {
+          "tracking_mae_a": 0.1130918286026859,
+          "prediction_mse_a2": 0.0004644640287445183,
+          "switch_events": 475.03333333333336
+        }
+      },
+      "primary_effects": {
+        "tracking_mae_a": {
+          "paired_mean_candidate_minus_baseline": -0.0008532744889610994,
+          "bonferroni_family_95_ci": [
+            -0.0011037510914186565,
+            -0.0006219133158777933
+          ],
+          "unit": "whole paired seed"
+        },
+        "switch_events": {
+          "paired_mean_candidate_minus_baseline": 44.93333333333333,
+          "bonferroni_family_95_ci": [
+            40.744305555555556,
+            48.666666666666664
+          ],
+          "unit": "whole paired seed"
+        }
+      }
+    },
+    "noise_x3": {
+      "means": {
+        "nominal_fcs": {
+          "tracking_mae_a": 0.0937866408925901,
+          "prediction_mse_a2": 0.003495137334020543,
+          "switch_events": 779.2333333333333
+        },
+        "nominal_matched_switch": {
+          "tracking_mae_a": 0.09469922392526904,
+          "prediction_mse_a2": 0.0034957042237492206,
+          "switch_events": 706.7333333333333
+        },
+        "fixed_ar1": {
+          "tracking_mae_a": 0.09534055630239077,
+          "prediction_mse_a2": 0.0027904718075547827,
+          "switch_events": 594.3333333333334
+        },
+        "gated_ar1": {
+          "tracking_mae_a": 0.0952423213625729,
+          "prediction_mse_a2": 0.002809983982281709,
+          "switch_events": 610.6666666666666
+        }
+      },
+      "primary_effects": {
+        "tracking_mae_a": {
+          "paired_mean_candidate_minus_baseline": 0.0005430974373038483,
+          "bonferroni_family_95_ci": [
+            2.0588071416396634e-05,
+            0.0011909460547316945
+          ],
+          "unit": "whole paired seed"
+        },
+        "switch_events": {
+          "paired_mean_candidate_minus_baseline": -96.06666666666666,
+          "bonferroni_family_95_ci": [
+            -116.88902777777778,
+            -76.34430555555554
+          ],
+          "unit": "whole paired seed"
+        }
+      }
+    }
+  },
+  "source_sha256": {
+    "tools/study_innovation_gated_fcs.py": "84cd5e922d4906754417162a3762b118da74b043678d9d24dc9552ef338693c5",
+    "tools/study_current_residual_c6.py": "9480689aa5607ea207da810aee872d53ff9920a7c8845009e7db5387579bf806",
+    "tools/study_consensus_regret_pwm.py": "43d3e140590afc2f6eb43abea0181a7931b0fc467f9a61d98d8ac5b981da014b",
+    "tools/run_safe_neural_horizon_pwm_study.py": "52460999dde524d00fe9a240c26ea09e64a4562d3f9ff8aa8f12c9b859299407",
+    "models/induction_motor_alpha_beta.py": "c008ef84727815c3844bd09c9f61470bc7a4b7de6047fd5bd7a3d059b7750c57",
+    "models/two_level_inverter.py": "99db8b14ba1368303b751a8a263c3873bcf737e2c6fa4b0f832d6fa6583b050d",
+    "config/env.py": "d1a6e106e0838f75bebc99783c9ffce76ff97acef60687dbb94b5bdc03c4d400"
+  }
+}

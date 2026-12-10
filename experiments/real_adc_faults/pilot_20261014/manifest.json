@@ -1,0 +1,82 @@
+{
+  "seeds": [
+    140200,
+    140201,
+    140202,
+    140203
+  ],
+  "cases": [
+    "nominal",
+    "motor_Rs",
+    "motor_Rr",
+    "motor_Lm",
+    "inverter_constant",
+    "inverter_phase",
+    "mixed",
+    "inverter_resistive"
+  ],
+  "profiles": [
+    "normal",
+    "low_speed"
+  ],
+  "arms": [
+    "boundary_motor",
+    "adaptive_motor",
+    "adaptive_selected"
+  ],
+  "models": [
+    "nominal",
+    "motor",
+    "inverter_constant",
+    "inverter_phase",
+    "inverter_resistive",
+    "mixed_constant",
+    "mixed_phase",
+    "mixed_resistive"
+  ],
+  "duration_s": 1.2,
+  "acquisition": {
+    "period": 0.0001,
+    "aperture": 2e-06,
+    "jitter": 2e-07,
+    "settling": 8e-06,
+    "floor_a": 0.01,
+    "transient_a": 0.04,
+    "decay": 5e-06,
+    "quantization": 0.002
+  },
+  "dc_bus_v": 325.0,
+  "max_physical_integration_step_s": 2.5e-05,
+  "source_sha256": {
+    "C:\\mic_theory\\control\\real_edge_adc.py": "c17c9ff3b6867d1fdc12fc1353f4dca28888ea8f4288b53b7e61e16da378d9b2",
+    "C:\\mic_theory\\control\\current_fault_bank.py": "497fb9a7838414c4a64bcfbc97dd185edfc9b5610532c0c7393a7201ed3e2f23",
+    "C:\\mic_theory\\control\\current_fault_kernels.py": "af37011df2e829d1c0c7e45eb4574007d9ce2580547887d30b6574fb1c2fffb5",
+    "C:\\mic_theory\\tests\\test_real_adc_faults.py": "3d4364caa4dc725e2738906b019c183761aa8295ac7304316594d7f4e2f6bba2",
+    "C:\\mic_theory\\models\\switched_induction_pilot.py": "888d65aeed2650af8e54640973379b40d4446f631da917fa60c8309250f357a6",
+    "C:\\mic_theory\\models\\switched_induction_kernels.py": "c1c5ea3365a418e6315a733564fd2b664e2ec1ba5bc7c039bb5d56a28e30edb4",
+    "C:\\mic_theory\\tools\\study_real_adc_faults.py": "383589d3a52db110f435ee4a4309bf97a7eeabb8f8a9e9ebf9dbbea8ed251bb4",
+    "C:\\mic_theory\\control\\current_only_induction_ekf.py": "ba16e37da2dc061068fd684a1e3c094f6577321a019849c2b1fbae7f9b2d5afc",
+    "C:\\mic_theory\\control\\current_only_speed_foc.py": "5d49f6966ed35f73f4a1ccb652c76020f45ef37ca43de68ec5552ced94f9b698",
+    "C:\\mic_theory\\control\\leakage_adaptive_induction_ekf.py": "bd4ca2e94b5ef620a1db491c94e311696f9fc277506f864c12fe7a6802604390",
+    "C:\\mic_theory\\control\\parameter_adaptive_induction_ekf.py": "36081be5d61df67ebf5a3abf60cb1bcc915945c11ac30973edaae7e5f1b99e21",
+    "C:\\mic_theory\\tools\\study_current_only_speed_loop.py": "f2635275d788919120a46d2afff186686e3384094506b72d547f45226c115ee3",
+    "C:\\mic_theory\\docs\\real_adc_fault_protocol_20261014.md": "4949416f55ede359fe7c29cc27c66e743ac659375ccc96951c9ddadef78b933b",
+    "C:\\mic_practice\\artifacts\\air56b2_fidelity_bundle.json": "5a95aab1a02643f17e4a41f7a2e957cc1de43d5f13d7487a7fbed7ec7748b115",
+    "C:\\mic_theory\\experiments\\real_adc_faults\\prerequisites_v5_20261014.json": "f798d0fb5dea7f0844c84bbcbf780594acb2716155105f9f09d8c4afb04ac24d",
+    "C:\\mic_theory\\experiments\\real_adc_faults\\unit_checks_final_20261014.xml": "0c150ab9aef2833b2db178226f747d91c7e998057db840d79acf08c6ac002194",
+    "C:\\mic_theory\\requirements-real-adc.txt": "1b225a167f116d8f5125ab29f1a55f080d16d68cd9963e4eca0ff6d954c45674"
+  },
+  "exploratory": true,
+  "worker_processes": 16,
+  "package_versions": {
+    "numpy": "2.4.5",
+    "numba": "0.68.0",
+    "llvmlite": "0.50.0",
+    "scipy": "1.17.1",
+    "matplotlib": "3.10.9",
+    "pytest": "9.0.3"
+  },
+  "holdout_opened": false,
+  "hardware_operated": false,
+  "expected_trials": 192
+}

@@ -1,0 +1,8 @@
+{
+  "passed": true,
+  "total_trials": 306,
+  "source_hash_checks": 49,
+  "groups_recomputed": 51,
+  "targeted_tests_passed": 8,
+  "figure_visually_inspected": true
+}

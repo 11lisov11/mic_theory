@@ -1,0 +1,174 @@
+{
+  "row_file_matches_results": true,
+  "unique_trajectories": 192,
+  "independently_checked_metric_groups": 48,
+  "source_hash_checks": {
+    "C:\\mic_theory\\control\\real_edge_adc.py": true,
+    "C:\\mic_theory\\control\\current_fault_bank.py": true,
+    "C:\\mic_theory\\control\\current_fault_kernels.py": true,
+    "C:\\mic_theory\\tests\\test_real_adc_faults.py": true,
+    "C:\\mic_theory\\models\\switched_induction_pilot.py": true,
+    "C:\\mic_theory\\models\\switched_induction_kernels.py": true,
+    "C:\\mic_theory\\tools\\study_real_adc_faults.py": true,
+    "C:\\mic_theory\\control\\current_only_induction_ekf.py": true,
+    "C:\\mic_theory\\control\\current_only_speed_foc.py": true,
+    "C:\\mic_theory\\control\\leakage_adaptive_induction_ekf.py": true,
+    "C:\\mic_theory\\control\\parameter_adaptive_induction_ekf.py": true,
+    "C:\\mic_theory\\tools\\study_current_only_speed_loop.py": true,
+    "C:\\mic_theory\\docs\\real_adc_fault_protocol_20261014.md": true,
+    "C:\\mic_practice\\artifacts\\air56b2_fidelity_bundle.json": true,
+    "C:\\mic_theory\\experiments\\real_adc_faults\\prerequisites_v5_20261014.json": true,
+    "C:\\mic_theory\\experiments\\real_adc_faults\\unit_checks_final_20261014.xml": true,
+    "C:\\mic_theory\\requirements-real-adc.txt": true
+  },
+  "unchanged_legacy_sources": {
+    "C:\\mic_theory\\control\\antiuchebnik_inverter_observer.py": true,
+    "C:\\mic_theory\\tools\\study_antiuchebnik_inverter.py": true,
+    "C:\\mic_theory\\tools\\study_voltage_bias_full_loop.py": true,
+    "C:\\mic_theory\\control\\voltage_bias_fixed80_foc.py": true,
+    "C:\\mic_theory\\control\\voltage_bias_induction_ekf.py": true,
+    "C:\\mic_theory\\control\\leakage_adaptive_induction_ekf.py": true,
+    "C:\\mic_theory\\control\\conditional_spectral_commissioning.py": true,
+    "C:\\mic_theory\\control\\current_only_speed_foc.py": true,
+    "C:\\mic_theory\\control\\timestamped_current_observer.py": true,
+    "C:\\mic_theory\\tools\\study_current_observer_stress.py": true,
+    "C:\\mic_theory\\docs\\antiuchebnik_simulation_protocol_20261013.md": true,
+    "C:\\mic_practice\\artifacts\\air56b2_fidelity_bundle.json": true,
+    "C:\\mic_practice\\research\\mic_ai_theory\\snh_pwm\\source\\models\\induction_motor_current_flux_rk4.py": true,
+    "C:\\mic_theory\\tools\\study_antiuchebnik_adc_flux.py": true,
+    "C:\\mic_theory\\control\\antiuchebnik_pilot.py": true,
+    "C:\\mic_theory\\control\\current_only_induction_ekf.py": true,
+    "C:\\mic_theory\\control\\parameter_adaptive_induction_ekf.py": true,
+    "C:\\mic_theory\\control\\predictive_current_voltage_projection.py": true,
+    "C:\\mic_theory\\models\\energy_saturated_induction.py": true,
+    "C:\\mic_theory\\tools\\study_current_only_speed_loop.py": true,
+    "C:\\mic_theory\\docs\\antiuchebnik_adc_flux_protocol_20261013.md": true,
+    "C:\\mic_theory\\tests\\test_antiuchebnik_pilot.py": true,
+    "C:\\mic_theory\\tools\\antiuchebnik_prerequisites.py": true,
+    "C:\\mic_theory\\experiments\\antiuchebnik\\prerequisites_20261013.json": true
+  },
+  "identical_resistive_pair_tapes": [
+    {
+      "seed": 140200,
+      "profile": "low_speed",
+      "arm": "adaptive_motor"
+    },
+    {
+      "seed": 140200,
+      "profile": "low_speed",
+      "arm": "adaptive_selected"
+    },
+    {
+      "seed": 140200,
+      "profile": "low_speed",
+      "arm": "boundary_motor"
+    },
+    {
+      "seed": 140200,
+      "profile": "normal",
+      "arm": "adaptive_selected"
+    },
+    {
+      "seed": 140200,
+      "profile": "normal",
+      "arm": "adaptive_motor"
+    },
+    {
+      "seed": 140200,
+      "profile": "normal",
+      "arm": "boundary_motor"
+    },
+    {
+      "seed": 140201,
+      "profile": "low_speed",
+      "arm": "boundary_motor"
+    },
+    {
+      "seed": 140201,
+      "profile": "low_speed",
+      "arm": "adaptive_motor"
+    },
+    {
+      "seed": 140201,
+      "profile": "low_speed",
+      "arm": "adaptive_selected"
+    },
+    {
+      "seed": 140201,
+      "profile": "normal",
+      "arm": "boundary_motor"
+    },
+    {
+      "seed": 140201,
+      "profile": "normal",
+      "arm": "adaptive_motor"
+    },
+    {
+      "seed": 140201,
+      "profile": "normal",
+      "arm": "adaptive_selected"
+    },
+    {
+      "seed": 140202,
+      "profile": "low_speed",
+      "arm": "boundary_motor"
+    },
+    {
+      "seed": 140202,
+      "profile": "low_speed",
+      "arm": "adaptive_motor"
+    },
+    {
+      "seed": 140202,
+      "profile": "low_speed",
+      "arm": "adaptive_selected"
+    },
+    {
+      "seed": 140202,
+      "profile": "normal",
+      "arm": "boundary_motor"
+    },
+    {
+      "seed": 140202,
+      "profile": "normal",
+      "arm": "adaptive_motor"
+    },
+    {
+      "seed": 140202,
+      "profile": "normal",
+      "arm": "adaptive_selected"
+    },
+    {
+      "seed": 140203,
+      "profile": "low_speed",
+      "arm": "boundary_motor"
+    },
+    {
+      "seed": 140203,
+      "profile": "low_speed",
+      "arm": "adaptive_motor"
+    },
+    {
+      "seed": 140203,
+      "profile": "low_speed",
+      "arm": "adaptive_selected"
+    },
+    {
+      "seed": 140203,
+      "profile": "normal",
+      "arm": "adaptive_motor"
+    },
+    {
+      "seed": 140203,
+      "profile": "normal",
+      "arm": "boundary_motor"
+    },
+    {
+      "seed": 140203,
+      "profile": "normal",
+      "arm": "adaptive_selected"
+    }
+  ],
+  "nonidentical_resistive_pair_tapes": [],
+  "verifier_sha256": "43d40c7eb33fd98a771b76df45b077533fb2b96fb01a6fd3ee57418eee59c191"
+}

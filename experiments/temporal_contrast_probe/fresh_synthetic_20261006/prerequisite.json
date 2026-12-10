@@ -1,0 +1,47 @@
+{
+  "checks": [
+    {
+      "arm": "unprobed",
+      "rank": 3,
+      "usable": false,
+      "noisefree_vector_error": null,
+      "passed": true
+    },
+    {
+      "arm": "single3",
+      "rank": 5,
+      "usable": true,
+      "noisefree_vector_error": 8.839634357104881e-17,
+      "passed": true
+    },
+    {
+      "arm": "fixed_plus",
+      "rank": 5,
+      "usable": true,
+      "noisefree_vector_error": 7.207984790981613e-16,
+      "passed": true
+    },
+    {
+      "arm": "fixed_minus",
+      "rank": 5,
+      "usable": true,
+      "noisefree_vector_error": 2.6500348255591723e-15,
+      "passed": true
+    },
+    {
+      "arm": "planned",
+      "rank": 5,
+      "usable": true,
+      "noisefree_vector_error": 7.207984790981613e-16,
+      "passed": true
+    }
+  ],
+  "prerequisites_passed": true,
+  "predicted_matched_rmse_ratios": [
+    0.8900103271051444,
+    0.8903360475368132
+  ],
+  "selected_is_strong_fixed_reference": true,
+  "primary_effect_target_unchanged": 0.85,
+  "interpretation": "geometry prediction precedes outcomes; preserve the registered15percent target"
+}

@@ -1,0 +1,13 @@
+{
+  "status": "frozen_before_holdout",
+  "training_seeds": [73100, 73101, 73200, 73201],
+  "test_seeds": {"offset": 74200, "count": 20},
+  "duration_s": 2.5,
+  "parameter_span": 0.05,
+  "scenarios": ["startup_load", "anisotropic_noise", "resistance_error", "low_speed", "very_low_speed", "reversal"],
+  "methods": ["full_covariance_ekf", "full_covariance_load_ff", "fixed_load_q_0001", "fixed_load_q_001", "fixed_load_q_01", "coherence_load_gate", "energy_load_gate", "energy_bounded_gate"],
+  "primary_hypothesis": "Estimated-flux-frame temporal innovation coherence can improve the tracking/noise tradeoff over fixed load process uncertainty.",
+  "comparators": "Fixed q_load spectral densities 0.0001, 0.001, 0.01, 0.1; energy-only gate ablation; PI without load feedforward.",
+  "evaluation": "Paired seed-cluster bootstrap; report all failures, tracking, estimation, peak alpha-beta current, steady torque/current standard deviation. No tuning after test.",
+  "limitations": "Linear machine; prior rather than identified AIR56B2 parameters; average inverter; no PWM switching, field weakening, hardware or absolute-angle novelty claim."
+}

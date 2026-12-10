@@ -1,0 +1,158 @@
+{
+  "method": "seed-group bootstrap max-|t| simultaneous 95% intervals",
+  "bootstrap_repeats": 10000,
+  "seed_range": [
+    38000,
+    38019
+  ],
+  "seed_count": 20,
+  "cell_count": 16,
+  "critical_max_t": 2.73144701631431,
+  "positive_effect_means_oracle_lower_speed_error": true,
+  "cells": [
+    {
+      "scenario": "load_step",
+      "controller": "deadbeat_current_baseline",
+      "mean_no_state_minus_oracle_rad_s": 0.2102754716371919,
+      "simultaneous95_low": -0.1111653334985836,
+      "simultaneous95_high": 0.5317162767729674,
+      "nominal_bootstrap95_low": 0.03775444499128712,
+      "nominal_bootstrap95_high": 0.46867692599547517
+    },
+    {
+      "scenario": "load_step",
+      "controller": "dtc_hysteresis_baseline",
+      "mean_no_state_minus_oracle_rad_s": -0.2540887423451892,
+      "simultaneous95_low": -2.983959179905171,
+      "simultaneous95_high": 2.4757816952147924,
+      "nominal_bootstrap95_low": -2.1338332675810032,
+      "nominal_bootstrap95_high": 1.7264249166623276
+    },
+    {
+      "scenario": "load_step",
+      "controller": "dtc_svm_baseline",
+      "mean_no_state_minus_oracle_rad_s": -0.6650812477949835,
+      "simultaneous95_low": -2.8995002271160906,
+      "simultaneous95_high": 1.5693377315261237,
+      "nominal_bootstrap95_low": -2.3213402881442606,
+      "nominal_bootstrap95_high": 0.8276822513125903
+    },
+    {
+      "scenario": "load_step",
+      "controller": "fcs_mpc_one_step_baseline",
+      "mean_no_state_minus_oracle_rad_s": 0.054295939687061076,
+      "simultaneous95_low": -19.72499970117572,
+      "simultaneous95_high": 19.833591580549843,
+      "nominal_bootstrap95_low": -13.279102575189533,
+      "nominal_bootstrap95_high": 14.66784858616195
+    },
+    {
+      "scenario": "load_step",
+      "controller": "foc_svm_key_baseline",
+      "mean_no_state_minus_oracle_rad_s": 1.206527940101953,
+      "simultaneous95_low": -1.0697264912410884,
+      "simultaneous95_high": 3.4827823714449946,
+      "nominal_bootstrap95_low": -0.11837761720332945,
+      "nominal_bootstrap95_high": 2.9969988539796817
+    },
+    {
+      "scenario": "load_step",
+      "controller": "protected_ai_pwm_h1_baseline",
+      "mean_no_state_minus_oracle_rad_s": 5.56894576050137,
+      "simultaneous95_low": -7.245730849430728,
+      "simultaneous95_high": 18.383622370433468,
+      "nominal_bootstrap95_low": -2.9060734759130447,
+      "nominal_bootstrap95_high": 14.940386507527
+    },
+    {
+      "scenario": "load_step",
+      "controller": "safe_neural_horizon_pwm_h2",
+      "mean_no_state_minus_oracle_rad_s": -0.96748815308055,
+      "simultaneous95_low": -15.135836612278363,
+      "simultaneous95_high": 13.200860306117262,
+      "nominal_bootstrap95_low": -11.126517119453839,
+      "nominal_bootstrap95_high": 8.849257404878175
+    },
+    {
+      "scenario": "load_step",
+      "controller": "sensorless_adaptive_foc_baseline",
+      "mean_no_state_minus_oracle_rad_s": -0.14700435425540662,
+      "simultaneous95_low": -0.29544997131775497,
+      "simultaneous95_high": 0.0014412628069417621,
+      "nominal_bootstrap95_low": -0.2640394392215176,
+      "nominal_bootstrap95_high": -0.05924835335334338
+    },
+    {
+      "scenario": "rs_error",
+      "controller": "deadbeat_current_baseline",
+      "mean_no_state_minus_oracle_rad_s": 0.9434820501136401,
+      "simultaneous95_low": -0.5922196714763537,
+      "simultaneous95_high": 2.479183771703634,
+      "nominal_bootstrap95_low": 0.16185258047971995,
+      "nominal_bootstrap95_high": 2.202146970083319
+    },
+    {
+      "scenario": "rs_error",
+      "controller": "dtc_hysteresis_baseline",
+      "mean_no_state_minus_oracle_rad_s": 1.983214693445649,
+      "simultaneous95_low": -5.033433198151377,
+      "simultaneous95_high": 8.999862585042674,
+      "nominal_bootstrap95_low": -1.5807928480167583,
+      "nominal_bootstrap95_high": 7.548558662507069
+    },
+    {
+      "scenario": "rs_error",
+      "controller": "dtc_svm_baseline",
+      "mean_no_state_minus_oracle_rad_s": 2.0813034769160668,
+      "simultaneous95_low": -0.7894184083711755,
+      "simultaneous95_high": 4.952025362203309,
+      "nominal_bootstrap95_low": -0.08760321864385225,
+      "nominal_bootstrap95_high": 3.90723145326361
+    },
+    {
+      "scenario": "rs_error",
+      "controller": "fcs_mpc_one_step_baseline",
+      "mean_no_state_minus_oracle_rad_s": -0.8705850449994958,
+      "simultaneous95_low": -17.24920448123339,
+      "simultaneous95_high": 15.508034391234402,
+      "nominal_bootstrap95_low": -11.901294081692784,
+      "nominal_bootstrap95_high": 11.350058398420996
+    },
+    {
+      "scenario": "rs_error",
+      "controller": "foc_svm_key_baseline",
+      "mean_no_state_minus_oracle_rad_s": 2.5071713662711756,
+      "simultaneous95_low": -0.16987188660988073,
+      "simultaneous95_high": 5.1842146191522325,
+      "nominal_bootstrap95_low": 0.8614301810183601,
+      "nominal_bootstrap95_high": 4.630123536511568
+    },
+    {
+      "scenario": "rs_error",
+      "controller": "protected_ai_pwm_h1_baseline",
+      "mean_no_state_minus_oracle_rad_s": 4.1519341096551114,
+      "simultaneous95_low": -6.750627356283336,
+      "simultaneous95_high": 15.05449557559356,
+      "nominal_bootstrap95_low": -3.328576513612528,
+      "nominal_bootstrap95_high": 11.919854851122746
+    },
+    {
+      "scenario": "rs_error",
+      "controller": "safe_neural_horizon_pwm_h2",
+      "mean_no_state_minus_oracle_rad_s": 1.8637073093187067,
+      "simultaneous95_low": -15.757148010611639,
+      "simultaneous95_high": 19.48456262924905,
+      "nominal_bootstrap95_low": -10.021640637265392,
+      "nominal_bootstrap95_high": 14.577934073008626
+    },
+    {
+      "scenario": "rs_error",
+      "controller": "sensorless_adaptive_foc_baseline",
+      "mean_no_state_minus_oracle_rad_s": 1.3622155310585051,
+      "simultaneous95_low": -0.817198636437845,
+      "simultaneous95_high": 3.541629698554855,
+      "nominal_bootstrap95_low": 0.19778762606556663,
+      "nominal_bootstrap95_high": 3.120350119715954
+    }
+  ]
+}

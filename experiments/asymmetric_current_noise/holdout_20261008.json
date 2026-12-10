@@ -1,0 +1,3482 @@
+{
+  "status": "host_only_asymmetric_current_noise",
+  "seed": 20261008,
+  "splits": 20,
+  "train": 100,
+  "calibration": 200,
+  "test": 300,
+  "steps": 40,
+  "burn_in": 20,
+  "noise_arms": {
+    "isotropic": [
+      0.01,
+      0.01,
+      0.0
+    ],
+    "anisotropic": [
+      0.01,
+      0.03,
+      0.4
+    ]
+  },
+  "methods": [
+    "raw_global",
+    "c6_current",
+    "continuous_current",
+    "global_ellipse"
+  ],
+  "rows": [
+    {
+      "split": 0,
+      "arm": "isotropic",
+      "method": "raw_global",
+      "covered": 288,
+      "area": 0.008844916372368906,
+      "tube": {
+        "method": "raw_global",
+        "alpha": 0.05,
+        "quantile": 2.663570264991822,
+        "rank": 191,
+        "scales": {
+          "0": [
+            0.017633142211295107,
+            0.017675663036058567
+          ]
+        }
+      },
+      "split_seed_digest": "fa90efeda74fe3a95cce473655549aeea7077b1687fea0bad2a26cf84fb99e13"
+    },
+    {
+      "split": 0,
+      "arm": "isotropic",
+      "method": "c6_current",
+      "covered": 293,
+      "area": 0.010240959429608272,
+      "tube": {
+        "method": "c6_current",
+        "alpha": 0.05,
+        "quantile": 2.8858458481532856,
+        "rank": 191,
+        "scales": {
+          "0": [
+            0.01759754576555469,
+            0.017469573135213984
+          ]
+        }
+      },
+      "split_seed_digest": "fa90efeda74fe3a95cce473655549aeea7077b1687fea0bad2a26cf84fb99e13"
+    },
+    {
+      "split": 0,
+      "arm": "isotropic",
+      "method": "continuous_current",
+      "covered": 287,
+      "area": 0.009029235212149196,
+      "tube": {
+        "method": "continuous_current",
+        "alpha": 0.05,
+        "quantile": 2.7146742411610214,
+        "rank": 191,
+        "scales": {
+          "0": [
+            0.017671148515767097,
+            0.017333679183574376
+          ]
+        }
+      },
+      "split_seed_digest": "fa90efeda74fe3a95cce473655549aeea7077b1687fea0bad2a26cf84fb99e13"
+    },
+    {
+      "split": 0,
+      "arm": "isotropic",
+      "method": "global_ellipse",
+      "covered": 289,
+      "area": 0.008701154715811359,
+      "tube": {
+        "centre": [
+          0.00036667506007586183,
+          -0.0003667551330778774
+        ],
+        "covariance": [
+          [
+            0.0001918872674918456,
+            3.401504061760006e-06
+          ],
+          [
+            3.401504061760006e-06,
+            0.00018729520902188707
+          ]
+        ],
+        "quantile": 3.8225683689702517,
+        "rank": 191
+      },
+      "split_seed_digest": "fa90efeda74fe3a95cce473655549aeea7077b1687fea0bad2a26cf84fb99e13"
+    },
+    {
+      "split": 0,
+      "arm": "anisotropic",
+      "method": "raw_global",
+      "covered": 281,
+      "area": 0.026254931371221812,
+      "tube": {
+        "method": "raw_global",
+        "alpha": 0.05,
+        "quantile": 2.6447715227524498,
+        "rank": 191,
+        "scales": {
+          "0": [
+            0.017747158707380188,
+            0.05287443539483448
+          ]
+        }
+      },
+      "split_seed_digest": "fa90efeda74fe3a95cce473655549aeea7077b1687fea0bad2a26cf84fb99e13"
+    },
+    {
+      "split": 0,
+      "arm": "anisotropic",
+      "method": "c6_current",
+      "covered": 288,
+      "area": 0.0670471900305495,
+      "tube": {
+        "method": "c6_current",
+        "alpha": 0.05,
+        "quantile": 3.456040612000119,
+        "rank": 191,
+        "scales": {
+          "0": [
+            0.038046809600303606,
+            0.03688456536876408
+          ]
+        }
+      },
+      "split_seed_digest": "fa90efeda74fe3a95cce473655549aeea7077b1687fea0bad2a26cf84fb99e13"
+    },
+    {
+      "split": 0,
+      "arm": "anisotropic",
+      "method": "continuous_current",
+      "covered": 285,
+      "area": 0.06765401025208263,
+      "tube": {
+        "method": "continuous_current",
+        "alpha": 0.05,
+        "quantile": 3.4994033384721446,
+        "rank": 191,
+        "scales": {
+          "0": [
+            0.037890583711044534,
+            0.036451403456725755
+          ]
+        }
+      },
+      "split_seed_digest": "fa90efeda74fe3a95cce473655549aeea7077b1687fea0bad2a26cf84fb99e13"
+    },
+    {
+      "split": 0,
+      "arm": "anisotropic",
+      "method": "global_ellipse",
+      "covered": 283,
+      "area": 0.022911928945661877,
+      "tube": {
+        "centre": [
+          0.0003035770500577829,
+          -0.00033999633416398795
+        ],
+        "covariance": [
+          [
+            0.00019047906321605077,
+            0.0002365853906613396
+          ],
+          [
+            0.0002365853906613396,
+            0.0016960110230672264
+          ]
+        ],
+        "quantile": 3.7565983072077573,
+        "rank": 191
+      },
+      "split_seed_digest": "fa90efeda74fe3a95cce473655549aeea7077b1687fea0bad2a26cf84fb99e13"
+    },
+    {
+      "split": 1,
+      "arm": "isotropic",
+      "method": "raw_global",
+      "covered": 288,
+      "area": 0.009095750115204354,
+      "tube": {
+        "method": "raw_global",
+        "alpha": 0.05,
+        "quantile": 2.726117424776382,
+        "rank": 191,
+        "scales": {
+          "0": [
+            0.017287950854044776,
+            0.017698884396867745
+          ]
+        }
+      },
+      "split_seed_digest": "f490c0dd738d68a215884300d41f2a130befbd76f1dfe335cda3940653e5b918"
+    },
+    {
+      "split": 1,
+      "arm": "isotropic",
+      "method": "c6_current",
+      "covered": 290,
+      "area": 0.009256763015308627,
+      "tube": {
+        "method": "c6_current",
+        "alpha": 0.05,
+        "quantile": 2.7694710059529393,
+        "rank": 191,
+        "scales": {
+          "0": [
+            0.01772992328282932,
+            0.017017613350818417
+          ]
+        }
+      },
+      "split_seed_digest": "f490c0dd738d68a215884300d41f2a130befbd76f1dfe335cda3940653e5b918"
+    },
+    {
+      "split": 1,
+      "arm": "isotropic",
+      "method": "continuous_current",
+      "covered": 287,
+      "area": 0.009151453677039718,
+      "tube": {
+        "method": "continuous_current",
+        "alpha": 0.05,
+        "quantile": 2.742501843054943,
+        "rank": 191,
+        "scales": {
+          "0": [
+            0.017638959061448616,
+            0.01724500346332922
+          ]
+        }
+      },
+      "split_seed_digest": "f490c0dd738d68a215884300d41f2a130befbd76f1dfe335cda3940653e5b918"
+    },
+    {
+      "split": 1,
+      "arm": "isotropic",
+      "method": "global_ellipse",
+      "covered": 286,
+      "area": 0.008018588588556934,
+      "tube": {
+        "centre": [
+          1.0156106328868196e-05,
+          2.000948097160744e-05
+        ],
+        "covariance": [
+          [
+            0.0001833473287185107,
+            -1.9594921700355125e-06
+          ],
+          [
+            -1.9594921700355125e-06,
+            0.0001899538501666774
+          ]
+        ],
+        "quantile": 3.698327169893963,
+        "rank": 191
+      },
+      "split_seed_digest": "f490c0dd738d68a215884300d41f2a130befbd76f1dfe335cda3940653e5b918"
+    },
+    {
+      "split": 1,
+      "arm": "anisotropic",
+      "method": "raw_global",
+      "covered": 288,
+      "area": 0.027907147317057575,
+      "tube": {
+        "method": "raw_global",
+        "alpha": 0.05,
+        "quantile": 2.7721246758298856,
+        "rank": 191,
+        "scales": {
+          "0": [
+            0.017506885529924396,
+            0.05185863056552049
+          ]
+        }
+      },
+      "split_seed_digest": "f490c0dd738d68a215884300d41f2a130befbd76f1dfe335cda3940653e5b918"
+    },
+    {
+      "split": 1,
+      "arm": "anisotropic",
+      "method": "c6_current",
+      "covered": 290,
+      "area": 0.06707921638298192,
+      "tube": {
+        "method": "c6_current",
+        "alpha": 0.05,
+        "quantile": 3.5477429501391864,
+        "rank": 191,
+        "scales": {
+          "0": [
+            0.03572643623781511,
+            0.037293573594914295
+          ]
+        }
+      },
+      "split_seed_digest": "f490c0dd738d68a215884300d41f2a130befbd76f1dfe335cda3940653e5b918"
+    },
+    {
+      "split": 1,
+      "arm": "anisotropic",
+      "method": "continuous_current",
+      "covered": 293,
+      "area": 0.06957227047345936,
+      "tube": {
+        "method": "continuous_current",
+        "alpha": 0.05,
+        "quantile": 3.605069789446602,
+        "rank": 191,
+        "scales": {
+          "0": [
+            0.03566146015152226,
+            0.0375275066877278
+          ]
+        }
+      },
+      "split_seed_digest": "f490c0dd738d68a215884300d41f2a130befbd76f1dfe335cda3940653e5b918"
+    },
+    {
+      "split": 1,
+      "arm": "anisotropic",
+      "method": "global_ellipse",
+      "covered": 290,
+      "area": 0.022926511836825925,
+      "tube": {
+        "centre": [
+          7.061647526859186e-06,
+          4.605474106506885e-05
+        ],
+        "covariance": [
+          [
+            0.0001864309210370068,
+            0.0002107402107644084
+          ],
+          [
+            0.0002107402107644084,
+            0.0016322701066801423
+          ]
+        ],
+        "quantile": 3.7835102583156517,
+        "rank": 191
+      },
+      "split_seed_digest": "f490c0dd738d68a215884300d41f2a130befbd76f1dfe335cda3940653e5b918"
+    },
+    {
+      "split": 2,
+      "arm": "isotropic",
+      "method": "raw_global",
+      "covered": 286,
+      "area": 0.008451425114480103,
+      "tube": {
+        "method": "raw_global",
+        "alpha": 0.05,
+        "quantile": 2.609483841004952,
+        "rank": 191,
+        "scales": {
+          "0": [
+            0.0173910527998971,
+            0.01784164356736572
+          ]
+        }
+      },
+      "split_seed_digest": "2f784f70b35377a51e56a38241b766c9160e08bb5d77d6d8e1b257718369dfd6"
+    },
+    {
+      "split": 2,
+      "arm": "isotropic",
+      "method": "c6_current",
+      "covered": 291,
+      "area": 0.009211149845040753,
+      "tube": {
+        "method": "c6_current",
+        "alpha": 0.05,
+        "quantile": 2.7322918128510034,
+        "rank": 191,
+        "scales": {
+          "0": [
+            0.017782060073576154,
+            0.01734673010300265
+          ]
+        }
+      },
+      "split_seed_digest": "2f784f70b35377a51e56a38241b766c9160e08bb5d77d6d8e1b257718369dfd6"
+    },
+    {
+      "split": 2,
+      "arm": "isotropic",
+      "method": "continuous_current",
+      "covered": 286,
+      "area": 0.008988828158303687,
+      "tube": {
+        "method": "continuous_current",
+        "alpha": 0.05,
+        "quantile": 2.6952867976257435,
+        "rank": 191,
+        "scales": {
+          "0": [
+            0.017782744609165586,
+            0.017395396304561817
+          ]
+        }
+      },
+      "split_seed_digest": "2f784f70b35377a51e56a38241b766c9160e08bb5d77d6d8e1b257718369dfd6"
+    },
+    {
+      "split": 2,
+      "arm": "isotropic",
+      "method": "global_ellipse",
+      "covered": 289,
+      "area": 0.007810745092778223,
+      "tube": {
+        "centre": [
+          0.0001564048346266807,
+          0.00014054617186802404
+        ],
+        "covariance": [
+          [
+            0.00019123474984873096,
+            -5.972550181357524e-06
+          ],
+          [
+            -5.972550181357524e-06,
+            0.0001958949829403213
+          ]
+        ],
+        "quantile": 3.584901257457933,
+        "rank": 191
+      },
+      "split_seed_digest": "2f784f70b35377a51e56a38241b766c9160e08bb5d77d6d8e1b257718369dfd6"
+    },
+    {
+      "split": 2,
+      "arm": "anisotropic",
+      "method": "raw_global",
+      "covered": 290,
+      "area": 0.026029774254706144,
+      "tube": {
+        "method": "raw_global",
+        "alpha": 0.05,
+        "quantile": 2.665960145151831,
+        "rank": 191,
+        "scales": {
+          "0": [
+            0.017571510416597953,
+            0.052106752948082646
+          ]
+        }
+      },
+      "split_seed_digest": "2f784f70b35377a51e56a38241b766c9160e08bb5d77d6d8e1b257718369dfd6"
+    },
+    {
+      "split": 2,
+      "arm": "anisotropic",
+      "method": "c6_current",
+      "covered": 291,
+      "area": 0.06680187247271498,
+      "tube": {
+        "method": "c6_current",
+        "alpha": 0.05,
+        "quantile": 3.5837061646547355,
+        "rank": 191,
+        "scales": {
+          "0": [
+            0.03323526138134281,
+            0.0391259376492984
+          ]
+        }
+      },
+      "split_seed_digest": "2f784f70b35377a51e56a38241b766c9160e08bb5d77d6d8e1b257718369dfd6"
+    },
+    {
+      "split": 2,
+      "arm": "anisotropic",
+      "method": "continuous_current",
+      "covered": 288,
+      "area": 0.06720986654890361,
+      "tube": {
+        "method": "continuous_current",
+        "alpha": 0.05,
+        "quantile": 3.5274232814892956,
+        "rank": 191,
+        "scales": {
+          "0": [
+            0.034180242120271535,
+            0.03950779148659215
+          ]
+        }
+      },
+      "split_seed_digest": "2f784f70b35377a51e56a38241b766c9160e08bb5d77d6d8e1b257718369dfd6"
+    },
+    {
+      "split": 2,
+      "arm": "anisotropic",
+      "method": "global_ellipse",
+      "covered": 288,
+      "area": 0.02216424719222628,
+      "tube": {
+        "centre": [
+          0.0002494929551395445,
+          -0.00010884484876530564
+        ],
+        "covariance": [
+          [
+            0.0001915489320181663,
+            0.00020749160994466758
+          ],
+          [
+            0.00020749160994466758,
+            0.001689318341250116
+          ]
+        ],
+        "quantile": 3.6496821409219087,
+        "rank": 191
+      },
+      "split_seed_digest": "2f784f70b35377a51e56a38241b766c9160e08bb5d77d6d8e1b257718369dfd6"
+    },
+    {
+      "split": 3,
+      "arm": "isotropic",
+      "method": "raw_global",
+      "covered": 280,
+      "area": 0.00836152999335134,
+      "tube": {
+        "method": "raw_global",
+        "alpha": 0.05,
+        "quantile": 2.5245146023568723,
+        "rank": 191,
+        "scales": {
+          "0": [
+            0.018098028813534794,
+            0.018123359741896553
+          ]
+        }
+      },
+      "split_seed_digest": "e31e58f6181e0f169e70a9ed49cd9be519fb63afd2fa3257ea9af916562abbc2"
+    },
+    {
+      "split": 3,
+      "arm": "isotropic",
+      "method": "c6_current",
+      "covered": 279,
+      "area": 0.008694195018828737,
+      "tube": {
+        "method": "c6_current",
+        "alpha": 0.05,
+        "quantile": 2.586271069435734,
+        "rank": 191,
+        "scales": {
+          "0": [
+            0.01823973525937429,
+            0.017815695133132713
+          ]
+        }
+      },
+      "split_seed_digest": "e31e58f6181e0f169e70a9ed49cd9be519fb63afd2fa3257ea9af916562abbc2"
+    },
+    {
+      "split": 3,
+      "arm": "isotropic",
+      "method": "continuous_current",
+      "covered": 286,
+      "area": 0.009040598460354958,
+      "tube": {
+        "method": "continuous_current",
+        "alpha": 0.05,
+        "quantile": 2.623390880740859,
+        "rank": 191,
+        "scales": {
+          "0": [
+            0.018289092614673194,
+            0.01795638964612897
+          ]
+        }
+      },
+      "split_seed_digest": "e31e58f6181e0f169e70a9ed49cd9be519fb63afd2fa3257ea9af916562abbc2"
+    },
+    {
+      "split": 3,
+      "arm": "isotropic",
+      "method": "global_ellipse",
+      "covered": 287,
+      "area": 0.008174079072139144,
+      "tube": {
+        "centre": [
+          -0.00029826201688239786,
+          -0.00013061273267888393
+        ],
+        "covariance": [
+          [
+            0.00019912939264610902,
+            9.538281450557661e-07
+          ],
+          [
+            9.538281450557661e-07,
+            0.0001948098145338009
+          ]
+        ],
+        "quantile": 3.6346322588391984,
+        "rank": 191
+      },
+      "split_seed_digest": "e31e58f6181e0f169e70a9ed49cd9be519fb63afd2fa3257ea9af916562abbc2"
+    },
+    {
+      "split": 3,
+      "arm": "anisotropic",
+      "method": "raw_global",
+      "covered": 291,
+      "area": 0.02824649221904412,
+      "tube": {
+        "method": "raw_global",
+        "alpha": 0.05,
+        "quantile": 2.715598895192218,
+        "rank": 191,
+        "scales": {
+          "0": [
+            0.017903455892360177,
+            0.0534855436087863
+          ]
+        }
+      },
+      "split_seed_digest": "e31e58f6181e0f169e70a9ed49cd9be519fb63afd2fa3257ea9af916562abbc2"
+    },
+    {
+      "split": 3,
+      "arm": "anisotropic",
+      "method": "c6_current",
+      "covered": 282,
+      "area": 0.06134768246451975,
+      "tube": {
+        "method": "c6_current",
+        "alpha": 0.05,
+        "quantile": 3.225767232207157,
+        "rank": 191,
+        "scales": {
+          "0": [
+            0.038538128341500395,
+            0.03824560180163663
+          ]
+        }
+      },
+      "split_seed_digest": "e31e58f6181e0f169e70a9ed49cd9be519fb63afd2fa3257ea9af916562abbc2"
+    },
+    {
+      "split": 3,
+      "arm": "anisotropic",
+      "method": "continuous_current",
+      "covered": 281,
+      "area": 0.058938969927479476,
+      "tube": {
+        "method": "continuous_current",
+        "alpha": 0.05,
+        "quantile": 3.1560451333087625,
+        "rank": 191,
+        "scales": {
+          "0": [
+            0.03744576975322624,
+            0.03950511924482988
+          ]
+        }
+      },
+      "split_seed_digest": "e31e58f6181e0f169e70a9ed49cd9be519fb63afd2fa3257ea9af916562abbc2"
+    },
+    {
+      "split": 3,
+      "arm": "anisotropic",
+      "method": "global_ellipse",
+      "covered": 288,
+      "area": 0.022818088786085187,
+      "tube": {
+        "centre": [
+          -0.0002874067488419286,
+          -0.0001651982313717508
+        ],
+        "covariance": [
+          [
+            0.00019746022517448818,
+            0.00023709263912228228
+          ],
+          [
+            0.00023709263912228228,
+            0.0017532742452509254
+          ]
+        ],
+        "quantile": 3.672563490330325,
+        "rank": 191
+      },
+      "split_seed_digest": "e31e58f6181e0f169e70a9ed49cd9be519fb63afd2fa3257ea9af916562abbc2"
+    },
+    {
+      "split": 4,
+      "arm": "isotropic",
+      "method": "raw_global",
+      "covered": 287,
+      "area": 0.008880864224120927,
+      "tube": {
+        "method": "raw_global",
+        "alpha": 0.05,
+        "quantile": 2.62235857366473,
+        "rank": 191,
+        "scales": {
+          "0": [
+            0.017997525048737143,
+            0.017939002946479914
+          ]
+        }
+      },
+      "split_seed_digest": "87562a64e786cf04d4a198aaf800d2e2953799182cd8465c0bf5534baddd96b4"
+    },
+    {
+      "split": 4,
+      "arm": "isotropic",
+      "method": "c6_current",
+      "covered": 283,
+      "area": 0.008811458159268669,
+      "tube": {
+        "method": "c6_current",
+        "alpha": 0.05,
+        "quantile": 2.627247625245123,
+        "rank": 191,
+        "scales": {
+          "0": [
+            0.017996798418608666,
+            0.017733339293301738
+          ]
+        }
+      },
+      "split_seed_digest": "87562a64e786cf04d4a198aaf800d2e2953799182cd8465c0bf5534baddd96b4"
+    },
+    {
+      "split": 4,
+      "arm": "isotropic",
+      "method": "continuous_current",
+      "covered": 287,
+      "area": 0.009221092087690569,
+      "tube": {
+        "method": "continuous_current",
+        "alpha": 0.05,
+        "quantile": 2.681285030511713,
+        "rank": 191,
+        "scales": {
+          "0": [
+            0.018112084341155542,
+            0.01770386009466256
+          ]
+        }
+      },
+      "split_seed_digest": "87562a64e786cf04d4a198aaf800d2e2953799182cd8465c0bf5534baddd96b4"
+    },
+    {
+      "split": 4,
+      "arm": "isotropic",
+      "method": "global_ellipse",
+      "covered": 281,
+      "area": 0.007814508997966764,
+      "tube": {
+        "centre": [
+          0.0005150767813135173,
+          -0.00015648381595218292
+        ],
+        "covariance": [
+          [
+            0.00019786458555936688,
+            -1.1813465355975663e-07
+          ],
+          [
+            -1.1813465355975663e-07,
+            0.00019920446438003415
+          ]
+        ],
+        "quantile": 3.539640582037695,
+        "rank": 191
+      },
+      "split_seed_digest": "87562a64e786cf04d4a198aaf800d2e2953799182cd8465c0bf5534baddd96b4"
+    },
+    {
+      "split": 4,
+      "arm": "anisotropic",
+      "method": "raw_global",
+      "covered": 284,
+      "area": 0.02673172744380375,
+      "tube": {
+        "method": "raw_global",
+        "alpha": 0.05,
+        "quantile": 2.6414478378479145,
+        "rank": 191,
+        "scales": {
+          "0": [
+            0.01784910697411688,
+            0.053661951572345705
+          ]
+        }
+      },
+      "split_seed_digest": "87562a64e786cf04d4a198aaf800d2e2953799182cd8465c0bf5534baddd96b4"
+    },
+    {
+      "split": 4,
+      "arm": "anisotropic",
+      "method": "c6_current",
+      "covered": 286,
+      "area": 0.06353251169440144,
+      "tube": {
+        "method": "c6_current",
+        "alpha": 0.05,
+        "quantile": 3.33678334419319,
+        "rank": 191,
+        "scales": {
+          "0": [
+            0.038536254823763244,
+            0.03701779197765508
+          ]
+        }
+      },
+      "split_seed_digest": "87562a64e786cf04d4a198aaf800d2e2953799182cd8465c0bf5534baddd96b4"
+    },
+    {
+      "split": 4,
+      "arm": "anisotropic",
+      "method": "continuous_current",
+      "covered": 284,
+      "area": 0.06093592422832636,
+      "tube": {
+        "method": "continuous_current",
+        "alpha": 0.05,
+        "quantile": 3.3274169602480743,
+        "rank": 191,
+        "scales": {
+          "0": [
+            0.03694244947093674,
+            0.037245453910040555
+          ]
+        }
+      },
+      "split_seed_digest": "87562a64e786cf04d4a198aaf800d2e2953799182cd8465c0bf5534baddd96b4"
+    },
+    {
+      "split": 4,
+      "arm": "anisotropic",
+      "method": "global_ellipse",
+      "covered": 283,
+      "area": 0.021522928238331816,
+      "tube": {
+        "centre": [
+          0.0005029209377189243,
+          -0.00015174196699938394
+        ],
+        "covariance": [
+          [
+            0.00019919388787500595,
+            0.0002320469155601006
+          ],
+          [
+            0.0002320469155601006,
+            0.0017460154481694432
+          ]
+        ],
+        "quantile": 3.5547366962276605,
+        "rank": 191
+      },
+      "split_seed_digest": "87562a64e786cf04d4a198aaf800d2e2953799182cd8465c0bf5534baddd96b4"
+    },
+    {
+      "split": 5,
+      "arm": "isotropic",
+      "method": "raw_global",
+      "covered": 282,
+      "area": 0.009072286228318079,
+      "tube": {
+        "method": "raw_global",
+        "alpha": 0.05,
+        "quantile": 2.667768629911691,
+        "rank": 191,
+        "scales": {
+          "0": [
+            0.017422594883505966,
+            0.018291427125592723
+          ]
+        }
+      },
+      "split_seed_digest": "65d9d624785147840e86ee97ebc30f779b91fb869e472257f93e51e93bf2c8dd"
+    },
+    {
+      "split": 5,
+      "arm": "isotropic",
+      "method": "c6_current",
+      "covered": 286,
+      "area": 0.008946430355336864,
+      "tube": {
+        "method": "c6_current",
+        "alpha": 0.05,
+        "quantile": 2.6545299032807246,
+        "rank": 191,
+        "scales": {
+          "0": [
+            0.017790279182548673,
+            0.017841517346962123
+          ]
+        }
+      },
+      "split_seed_digest": "65d9d624785147840e86ee97ebc30f779b91fb869e472257f93e51e93bf2c8dd"
+    },
+    {
+      "split": 5,
+      "arm": "isotropic",
+      "method": "continuous_current",
+      "covered": 283,
+      "area": 0.009068262498820761,
+      "tube": {
+        "method": "continuous_current",
+        "alpha": 0.05,
+        "quantile": 2.689171893815355,
+        "rank": 191,
+        "scales": {
+          "0": [
+            0.017591144636720922,
+            0.01782103262716536
+          ]
+        }
+      },
+      "split_seed_digest": "65d9d624785147840e86ee97ebc30f779b91fb869e472257f93e51e93bf2c8dd"
+    },
+    {
+      "split": 5,
+      "arm": "isotropic",
+      "method": "global_ellipse",
+      "covered": 290,
+      "area": 0.008415664687414759,
+      "tube": {
+        "centre": [
+          -0.00018986434118843561,
+          -0.00012268736281721227
+        ],
+        "covariance": [
+          [
+            0.00018926728713120717,
+            -1.1387150114342659e-06
+          ],
+          [
+            -1.1387150114342659e-06,
+            0.00019859680763143782
+          ]
+        ],
+        "quantile": 3.717158378972361,
+        "rank": 191
+      },
+      "split_seed_digest": "65d9d624785147840e86ee97ebc30f779b91fb869e472257f93e51e93bf2c8dd"
+    },
+    {
+      "split": 5,
+      "arm": "anisotropic",
+      "method": "raw_global",
+      "covered": 286,
+      "area": 0.02873223484996947,
+      "tube": {
+        "method": "raw_global",
+        "alpha": 0.05,
+        "quantile": 2.7763428865142648,
+        "rank": 191,
+        "scales": {
+          "0": [
+            0.017910334512067205,
+            0.05203068164092122
+          ]
+        }
+      },
+      "split_seed_digest": "65d9d624785147840e86ee97ebc30f779b91fb869e472257f93e51e93bf2c8dd"
+    },
+    {
+      "split": 5,
+      "arm": "anisotropic",
+      "method": "c6_current",
+      "covered": 287,
+      "area": 0.07176132910454049,
+      "tube": {
+        "method": "c6_current",
+        "alpha": 0.05,
+        "quantile": 3.5754578354040985,
+        "rank": 191,
+        "scales": {
+          "0": [
+            0.0399189342597054,
+            0.03515509068388185
+          ]
+        }
+      },
+      "split_seed_digest": "65d9d624785147840e86ee97ebc30f779b91fb869e472257f93e51e93bf2c8dd"
+    },
+    {
+      "split": 5,
+      "arm": "anisotropic",
+      "method": "continuous_current",
+      "covered": 283,
+      "area": 0.06402649596846462,
+      "tube": {
+        "method": "continuous_current",
+        "alpha": 0.05,
+        "quantile": 3.384118791882597,
+        "rank": 191,
+        "scales": {
+          "0": [
+            0.039591124897900176,
+            0.03530292601433989
+          ]
+        }
+      },
+      "split_seed_digest": "65d9d624785147840e86ee97ebc30f779b91fb869e472257f93e51e93bf2c8dd"
+    },
+    {
+      "split": 5,
+      "arm": "anisotropic",
+      "method": "global_ellipse",
+      "covered": 289,
+      "area": 0.023360446621340188,
+      "tube": {
+        "centre": [
+          -0.00019842649180471455,
+          -0.0001900784821120476
+        ],
+        "covariance": [
+          [
+            0.000195816520741457,
+            0.00021950544908889568
+          ],
+          [
+            0.00021950544908889568,
+            0.0016801266365401122
+          ]
+        ],
+        "quantile": 3.7459414094885597,
+        "rank": 191
+      },
+      "split_seed_digest": "65d9d624785147840e86ee97ebc30f779b91fb869e472257f93e51e93bf2c8dd"
+    },
+    {
+      "split": 6,
+      "arm": "isotropic",
+      "method": "raw_global",
+      "covered": 281,
+      "area": 0.008819167120781157,
+      "tube": {
+        "method": "raw_global",
+        "alpha": 0.05,
+        "quantile": 2.6292559066416126,
+        "rank": 191,
+        "scales": {
+          "0": [
+            0.017965281830295946,
+            0.017752839636224996
+          ]
+        }
+      },
+      "split_seed_digest": "c475e6ed6fe3b62772b71fa9b2cd8738afd95f8d6584618ed246eb74256bacb6"
+    },
+    {
+      "split": 6,
+      "arm": "isotropic",
+      "method": "c6_current",
+      "covered": 279,
+      "area": 0.008429101601703693,
+      "tube": {
+        "method": "c6_current",
+        "alpha": 0.05,
+        "quantile": 2.590567202755789,
+        "rank": 191,
+        "scales": {
+          "0": [
+            0.017491784480610596,
+            0.017951364025158584
+          ]
+        }
+      },
+      "split_seed_digest": "c475e6ed6fe3b62772b71fa9b2cd8738afd95f8d6584618ed246eb74256bacb6"
+    },
+    {
+      "split": 6,
+      "arm": "isotropic",
+      "method": "continuous_current",
+      "covered": 290,
+      "area": 0.009308823380112274,
+      "tube": {
+        "method": "continuous_current",
+        "alpha": 0.05,
+        "quantile": 2.7166678003960754,
+        "rank": 191,
+        "scales": {
+          "0": [
+            0.017673035608161494,
+            0.017842289264771105
+          ]
+        }
+      },
+      "split_seed_digest": "c475e6ed6fe3b62772b71fa9b2cd8738afd95f8d6584618ed246eb74256bacb6"
+    },
+    {
+      "split": 6,
+      "arm": "isotropic",
+      "method": "global_ellipse",
+      "covered": 288,
+      "area": 0.007944226825463375,
+      "tube": {
+        "centre": [
+          -0.00012548685057576332,
+          0.00012028358337197578
+        ],
+        "covariance": [
+          [
+            0.00019549147526374375,
+            2.6589502258231683e-06
+          ],
+          [
+            2.6589502258231683e-06,
+            0.00018766429306927809
+          ]
+        ],
+        "quantile": 3.633661264806966,
+        "rank": 191
+      },
+      "split_seed_digest": "c475e6ed6fe3b62772b71fa9b2cd8738afd95f8d6584618ed246eb74256bacb6"
+    },
+    {
+      "split": 6,
+      "arm": "anisotropic",
+      "method": "raw_global",
+      "covered": 285,
+      "area": 0.026631659944775656,
+      "tube": {
+        "method": "raw_global",
+        "alpha": 0.05,
+        "quantile": 2.6698898568967375,
+        "rank": 191,
+        "scales": {
+          "0": [
+            0.017607898090764452,
+            0.053044949289322636
+          ]
+        }
+      },
+      "split_seed_digest": "c475e6ed6fe3b62772b71fa9b2cd8738afd95f8d6584618ed246eb74256bacb6"
+    },
+    {
+      "split": 6,
+      "arm": "anisotropic",
+      "method": "c6_current",
+      "covered": 290,
+      "area": 0.06833481306147285,
+      "tube": {
+        "method": "c6_current",
+        "alpha": 0.05,
+        "quantile": 3.418583296720472,
+        "rank": 191,
+        "scales": {
+          "0": [
+            0.03823964205420144,
+            0.03822749747957392
+          ]
+        }
+      },
+      "split_seed_digest": "c475e6ed6fe3b62772b71fa9b2cd8738afd95f8d6584618ed246eb74256bacb6"
+    },
+    {
+      "split": 6,
+      "arm": "anisotropic",
+      "method": "continuous_current",
+      "covered": 288,
+      "area": 0.06733142504278787,
+      "tube": {
+        "method": "continuous_current",
+        "alpha": 0.05,
+        "quantile": 3.4131529203023017,
+        "rank": 191,
+        "scales": {
+          "0": [
+            0.03737053620757824,
+            0.03866490901543223
+          ]
+        }
+      },
+      "split_seed_digest": "c475e6ed6fe3b62772b71fa9b2cd8738afd95f8d6584618ed246eb74256bacb6"
+    },
+    {
+      "split": 6,
+      "arm": "anisotropic",
+      "method": "global_ellipse",
+      "covered": 289,
+      "area": 0.021644770758935342,
+      "tube": {
+        "centre": [
+          -0.0001413464238510988,
+          0.0001799558335308496
+        ],
+        "covariance": [
+          [
+            0.0001919764945577298,
+            0.00023903458646561796
+          ],
+          [
+            0.00023903458646561796,
+            0.0017308016329270685
+          ]
+        ],
+        "quantile": 3.62422226283567,
+        "rank": 191
+      },
+      "split_seed_digest": "c475e6ed6fe3b62772b71fa9b2cd8738afd95f8d6584618ed246eb74256bacb6"
+    },
+    {
+      "split": 7,
+      "arm": "isotropic",
+      "method": "raw_global",
+      "covered": 290,
+      "area": 0.009473228925773588,
+      "tube": {
+        "method": "raw_global",
+        "alpha": 0.05,
+        "quantile": 2.7811634767843616,
+        "rank": 191,
+        "scales": {
+          "0": [
+            0.017367013236779673,
+            0.017630306840238044
+          ]
+        }
+      },
+      "split_seed_digest": "c20c0572f4f15c1cc5c37674398eff541081a5b2ce9ff0a9008629dbc6fae7e6"
+    },
+    {
+      "split": 7,
+      "arm": "isotropic",
+      "method": "c6_current",
+      "covered": 288,
+      "area": 0.009241708152545467,
+      "tube": {
+        "method": "c6_current",
+        "alpha": 0.05,
+        "quantile": 2.768893882485347,
+        "rank": 191,
+        "scales": {
+          "0": [
+            0.0175646768374231,
+            0.017156925715110335
+          ]
+        }
+      },
+      "split_seed_digest": "c20c0572f4f15c1cc5c37674398eff541081a5b2ce9ff0a9008629dbc6fae7e6"
+    },
+    {
+      "split": 7,
+      "arm": "isotropic",
+      "method": "continuous_current",
+      "covered": 284,
+      "area": 0.008967138526904372,
+      "tube": {
+        "method": "continuous_current",
+        "alpha": 0.05,
+        "quantile": 2.7330048493819197,
+        "rank": 191,
+        "scales": {
+          "0": [
+            0.017585130548124592,
+            0.017067404687547243
+          ]
+        }
+      },
+      "split_seed_digest": "c20c0572f4f15c1cc5c37674398eff541081a5b2ce9ff0a9008629dbc6fae7e6"
+    },
+    {
+      "split": 7,
+      "arm": "isotropic",
+      "method": "global_ellipse",
+      "covered": 288,
+      "area": 0.00831057478001951,
+      "tube": {
+        "centre": [
+          2.042847282789104e-05,
+          -4.575585779716154e-05
+        ],
+        "covariance": [
+          [
+            0.00018645785590754038,
+            -2.190610985873401e-06
+          ],
+          [
+            -2.190610985873401e-06,
+            0.00019083029283666853
+          ]
+        ],
+        "quantile": 3.744969091919728,
+        "rank": 191
+      },
+      "split_seed_digest": "c20c0572f4f15c1cc5c37674398eff541081a5b2ce9ff0a9008629dbc6fae7e6"
+    },
+    {
+      "split": 7,
+      "arm": "anisotropic",
+      "method": "raw_global",
+      "covered": 289,
+      "area": 0.028961262641880498,
+      "tube": {
+        "method": "raw_global",
+        "alpha": 0.05,
+        "quantile": 2.822762857208949,
+        "rank": 191,
+        "scales": {
+          "0": [
+            0.017588344770701318,
+            0.051663490200196234
+          ]
+        }
+      },
+      "split_seed_digest": "c20c0572f4f15c1cc5c37674398eff541081a5b2ce9ff0a9008629dbc6fae7e6"
+    },
+    {
+      "split": 7,
+      "arm": "anisotropic",
+      "method": "c6_current",
+      "covered": 288,
+      "area": 0.06733557558287241,
+      "tube": {
+        "method": "c6_current",
+        "alpha": 0.05,
+        "quantile": 3.5361849486198267,
+        "rank": 191,
+        "scales": {
+          "0": [
+            0.038529965191314096,
+            0.03493944694218481
+          ]
+        }
+      },
+      "split_seed_digest": "c20c0572f4f15c1cc5c37674398eff541081a5b2ce9ff0a9008629dbc6fae7e6"
+    },
+    {
+      "split": 7,
+      "arm": "anisotropic",
+      "method": "continuous_current",
+      "covered": 293,
+      "area": 0.07233617689111287,
+      "tube": {
+        "method": "continuous_current",
+        "alpha": 0.05,
+        "quantile": 3.6762051944104064,
+        "rank": 191,
+        "scales": {
+          "0": [
+            0.03793922665054485,
+            0.03527017362896311
+          ]
+        }
+      },
+      "split_seed_digest": "c20c0572f4f15c1cc5c37674398eff541081a5b2ce9ff0a9008629dbc6fae7e6"
+    },
+    {
+      "split": 7,
+      "arm": "anisotropic",
+      "method": "global_ellipse",
+      "covered": 289,
+      "area": 0.022566564634491446,
+      "tube": {
+        "centre": [
+          -5.885641573878784e-05,
+          5.035263789844273e-05
+        ],
+        "covariance": [
+          [
+            0.0001881048912482566,
+            0.0002134129633322407
+          ],
+          [
+            0.0002134129633322407,
+            0.0016525953941129582
+          ]
+        ],
+        "quantile": 3.7343657676454667,
+        "rank": 191
+      },
+      "split_seed_digest": "c20c0572f4f15c1cc5c37674398eff541081a5b2ce9ff0a9008629dbc6fae7e6"
+    },
+    {
+      "split": 8,
+      "arm": "isotropic",
+      "method": "raw_global",
+      "covered": 293,
+      "area": 0.00949906032597557,
+      "tube": {
+        "method": "raw_global",
+        "alpha": 0.05,
+        "quantile": 2.784705158334121,
+        "rank": 191,
+        "scales": {
+          "0": [
+            0.017695092087968937,
+            0.017306505659462026
+          ]
+        }
+      },
+      "split_seed_digest": "836e8695977ea320ebd93a91e6f818b9a7cd892cc879587ea26d2d3fb7ae89de"
+    },
+    {
+      "split": 8,
+      "arm": "isotropic",
+      "method": "c6_current",
+      "covered": 293,
+      "area": 0.009664743132167076,
+      "tube": {
+        "method": "c6_current",
+        "alpha": 0.05,
+        "quantile": 2.81542541368532,
+        "rank": 191,
+        "scales": {
+          "0": [
+            0.01750201371879494,
+            0.017416234021836674
+          ]
+        }
+      },
+      "split_seed_digest": "836e8695977ea320ebd93a91e6f818b9a7cd892cc879587ea26d2d3fb7ae89de"
+    },
+    {
+      "split": 8,
+      "arm": "isotropic",
+      "method": "continuous_current",
+      "covered": 291,
+      "area": 0.009621763138776177,
+      "tube": {
+        "method": "continuous_current",
+        "alpha": 0.05,
+        "quantile": 2.7939216335458776,
+        "rank": 191,
+        "scales": {
+          "0": [
+            0.017594054351881543,
+            0.017514603094702826
+          ]
+        }
+      },
+      "split_seed_digest": "836e8695977ea320ebd93a91e6f818b9a7cd892cc879587ea26d2d3fb7ae89de"
+    },
+    {
+      "split": 8,
+      "arm": "isotropic",
+      "method": "global_ellipse",
+      "covered": 293,
+      "area": 0.008818126595694005,
+      "tube": {
+        "centre": [
+          -0.0003544689677417035,
+          -0.00016482686143530126
+        ],
+        "covariance": [
+          [
+            0.00018819198227765032,
+            2.399570186565217e-06
+          ],
+          [
+            2.399570186565217e-06,
+            0.0001842714175181421
+          ]
+        ],
+        "quantile": 3.882544872892457,
+        "rank": 191
+      },
+      "split_seed_digest": "836e8695977ea320ebd93a91e6f818b9a7cd892cc879587ea26d2d3fb7ae89de"
+    },
+    {
+      "split": 8,
+      "arm": "anisotropic",
+      "method": "raw_global",
+      "covered": 294,
+      "area": 0.027676453181311372,
+      "tube": {
+        "method": "raw_global",
+        "alpha": 0.05,
+        "quantile": 2.7483615472929652,
+        "rank": 191,
+        "scales": {
+          "0": [
+            0.01743048517111644,
+            0.05255248282265421
+          ]
+        }
+      },
+      "split_seed_digest": "836e8695977ea320ebd93a91e6f818b9a7cd892cc879587ea26d2d3fb7ae89de"
+    },
+    {
+      "split": 8,
+      "arm": "anisotropic",
+      "method": "c6_current",
+      "covered": 299,
+      "area": 0.07542307923207775,
+      "tube": {
+        "method": "c6_current",
+        "alpha": 0.05,
+        "quantile": 3.677447641613318,
+        "rank": 191,
+        "scales": {
+          "0": [
+            0.03684242185911336,
+            0.03784452864104911
+          ]
+        }
+      },
+      "split_seed_digest": "836e8695977ea320ebd93a91e6f818b9a7cd892cc879587ea26d2d3fb7ae89de"
+    },
+    {
+      "split": 8,
+      "arm": "anisotropic",
+      "method": "continuous_current",
+      "covered": 294,
+      "area": 0.07558806177760442,
+      "tube": {
+        "method": "continuous_current",
+        "alpha": 0.05,
+        "quantile": 3.698022360838959,
+        "rank": 191,
+        "scales": {
+          "0": [
+            0.036156979912211396,
+            0.038217476244433106
+          ]
+        }
+      },
+      "split_seed_digest": "836e8695977ea320ebd93a91e6f818b9a7cd892cc879587ea26d2d3fb7ae89de"
+    },
+    {
+      "split": 8,
+      "arm": "anisotropic",
+      "method": "global_ellipse",
+      "covered": 289,
+      "area": 0.022720092269130337,
+      "tube": {
+        "centre": [
+          -0.0003814214439388558,
+          -0.0002476645173179422
+        ],
+        "covariance": [
+          [
+            0.0001875889162098939,
+            0.000228293896708513
+          ],
+          [
+            0.000228293896708513,
+            0.0016627795325506298
+          ]
+        ],
+        "quantile": 3.7667772888556708,
+        "rank": 191
+      },
+      "split_seed_digest": "836e8695977ea320ebd93a91e6f818b9a7cd892cc879587ea26d2d3fb7ae89de"
+    },
+    {
+      "split": 9,
+      "arm": "isotropic",
+      "method": "raw_global",
+      "covered": 291,
+      "area": 0.009369841957241274,
+      "tube": {
+        "method": "raw_global",
+        "alpha": 0.05,
+        "quantile": 2.711241929957454,
+        "rank": 191,
+        "scales": {
+          "0": [
+            0.01774303551373605,
+            0.017960061017403307
+          ]
+        }
+      },
+      "split_seed_digest": "f6de5559083b7c9e305a7672a4ac7a3916ba01c75a292f5962e3f0a03abb6c3f"
+    },
+    {
+      "split": 9,
+      "arm": "isotropic",
+      "method": "c6_current",
+      "covered": 291,
+      "area": 0.009155390829004233,
+      "tube": {
+        "method": "c6_current",
+        "alpha": 0.05,
+        "quantile": 2.6742913663108254,
+        "rank": 191,
+        "scales": {
+          "0": [
+            0.017895027258679003,
+            0.017884099945567035
+          ]
+        }
+      },
+      "split_seed_digest": "f6de5559083b7c9e305a7672a4ac7a3916ba01c75a292f5962e3f0a03abb6c3f"
+    },
+    {
+      "split": 9,
+      "arm": "isotropic",
+      "method": "continuous_current",
+      "covered": 294,
+      "area": 0.009893284142621033,
+      "tube": {
+        "method": "continuous_current",
+        "alpha": 0.05,
+        "quantile": 2.7988336285351436,
+        "rank": 191,
+        "scales": {
+          "0": [
+            0.017966857613768927,
+            0.01757333541556081
+          ]
+        }
+      },
+      "split_seed_digest": "f6de5559083b7c9e305a7672a4ac7a3916ba01c75a292f5962e3f0a03abb6c3f"
+    },
+    {
+      "split": 9,
+      "arm": "isotropic",
+      "method": "global_ellipse",
+      "covered": 293,
+      "area": 0.008360610229492096,
+      "tube": {
+        "centre": [
+          -9.451913100121382e-05,
+          0.0003030597954102114
+        ],
+        "covariance": [
+          [
+            0.00019536137965562838,
+            3.4894849072311453e-06
+          ],
+          [
+            3.4894849072311453e-06,
+            0.00019472666689451026
+          ]
+        ],
+        "quantile": 3.6941350991390647,
+        "rank": 191
+      },
+      "split_seed_digest": "f6de5559083b7c9e305a7672a4ac7a3916ba01c75a292f5962e3f0a03abb6c3f"
+    },
+    {
+      "split": 9,
+      "arm": "anisotropic",
+      "method": "raw_global",
+      "covered": 293,
+      "area": 0.029997575804220477,
+      "tube": {
+        "method": "raw_global",
+        "alpha": 0.05,
+        "quantile": 2.7863394081413566,
+        "rank": 191,
+        "scales": {
+          "0": [
+            0.018253721398815745,
+            0.052918401335123016
+          ]
+        }
+      },
+      "split_seed_digest": "f6de5559083b7c9e305a7672a4ac7a3916ba01c75a292f5962e3f0a03abb6c3f"
+    },
+    {
+      "split": 9,
+      "arm": "anisotropic",
+      "method": "c6_current",
+      "covered": 284,
+      "area": 0.06166902722943834,
+      "tube": {
+        "method": "c6_current",
+        "alpha": 0.05,
+        "quantile": 3.2819830273044515,
+        "rank": 191,
+        "scales": {
+          "0": [
+            0.03955856998159768,
+            0.03618210763849264
+          ]
+        }
+      },
+      "split_seed_digest": "f6de5559083b7c9e305a7672a4ac7a3916ba01c75a292f5962e3f0a03abb6c3f"
+    },
+    {
+      "split": 9,
+      "arm": "anisotropic",
+      "method": "continuous_current",
+      "covered": 289,
+      "area": 0.06342132669649846,
+      "tube": {
+        "method": "continuous_current",
+        "alpha": 0.05,
+        "quantile": 3.3103505593271403,
+        "rank": 191,
+        "scales": {
+          "0": [
+            0.03937665601206412,
+            0.03674417708248031
+          ]
+        }
+      },
+      "split_seed_digest": "f6de5559083b7c9e305a7672a4ac7a3916ba01c75a292f5962e3f0a03abb6c3f"
+    },
+    {
+      "split": 9,
+      "arm": "anisotropic",
+      "method": "global_ellipse",
+      "covered": 293,
+      "area": 0.023184558579667756,
+      "tube": {
+        "centre": [
+          -0.00011286787880992173,
+          0.00038230675490726713
+        ],
+        "covariance": [
+          [
+            0.00019770766017294857,
+            0.0002401581940059558
+          ],
+          [
+            0.0002401581940059558,
+            0.0017296195168028685
+          ]
+        ],
+        "quantile": 3.720375112080152,
+        "rank": 191
+      },
+      "split_seed_digest": "f6de5559083b7c9e305a7672a4ac7a3916ba01c75a292f5962e3f0a03abb6c3f"
+    },
+    {
+      "split": 10,
+      "arm": "isotropic",
+      "method": "raw_global",
+      "covered": 275,
+      "area": 0.008135732595143148,
+      "tube": {
+        "method": "raw_global",
+        "alpha": 0.05,
+        "quantile": 2.5677329176556216,
+        "rank": 191,
+        "scales": {
+          "0": [
+            0.0175574187487613,
+            0.01757018400981321
+          ]
+        }
+      },
+      "split_seed_digest": "70a489c5a97dca8f0014ce3220e3a480d40b1395ddb3517211c984123e6e6817"
+    },
+    {
+      "split": 10,
+      "arm": "isotropic",
+      "method": "c6_current",
+      "covered": 272,
+      "area": 0.007989442308105481,
+      "tube": {
+        "method": "c6_current",
+        "alpha": 0.05,
+        "quantile": 2.5338969036356547,
+        "rank": 191,
+        "scales": {
+          "0": [
+            0.017705023489874936,
+            0.01757041764880295
+          ]
+        }
+      },
+      "split_seed_digest": "70a489c5a97dca8f0014ce3220e3a480d40b1395ddb3517211c984123e6e6817"
+    },
+    {
+      "split": 10,
+      "arm": "isotropic",
+      "method": "continuous_current",
+      "covered": 276,
+      "area": 0.008367853624357461,
+      "tube": {
+        "method": "continuous_current",
+        "alpha": 0.05,
+        "quantile": 2.636677463697598,
+        "rank": 191,
+        "scales": {
+          "0": [
+            0.01747429158484127,
+            0.017220291176955702
+          ]
+        }
+      },
+      "split_seed_digest": "70a489c5a97dca8f0014ce3220e3a480d40b1395ddb3517211c984123e6e6817"
+    },
+    {
+      "split": 10,
+      "arm": "isotropic",
+      "method": "global_ellipse",
+      "covered": 280,
+      "area": 0.007636045482377075,
+      "tube": {
+        "centre": [
+          -0.0002244699229857032,
+          -0.00013344546825781736
+        ],
+        "covariance": [
+          [
+            0.0001893619717672349,
+            3.693329688689254e-06
+          ],
+          [
+            3.693329688689254e-06,
+            0.0001894127193728608
+          ]
+        ],
+        "quantile": 3.582821234232086,
+        "rank": 191
+      },
+      "split_seed_digest": "70a489c5a97dca8f0014ce3220e3a480d40b1395ddb3517211c984123e6e6817"
+    },
+    {
+      "split": 10,
+      "arm": "anisotropic",
+      "method": "raw_global",
+      "covered": 269,
+      "area": 0.023615790872028898,
+      "tube": {
+        "method": "raw_global",
+        "alpha": 0.05,
+        "quantile": 2.5344811525574595,
+        "rank": 191,
+        "scales": {
+          "0": [
+            0.017465320031903184,
+            0.05262448067360567
+          ]
+        }
+      },
+      "split_seed_digest": "70a489c5a97dca8f0014ce3220e3a480d40b1395ddb3517211c984123e6e6817"
+    },
+    {
+      "split": 10,
+      "arm": "anisotropic",
+      "method": "c6_current",
+      "covered": 285,
+      "area": 0.060982975450678274,
+      "tube": {
+        "method": "c6_current",
+        "alpha": 0.05,
+        "quantile": 3.327439182848197,
+        "rank": 191,
+        "scales": {
+          "0": [
+            0.036353290609760516,
+            0.03787779053218432
+          ]
+        }
+      },
+      "split_seed_digest": "70a489c5a97dca8f0014ce3220e3a480d40b1395ddb3517211c984123e6e6817"
+    },
+    {
+      "split": 10,
+      "arm": "anisotropic",
+      "method": "continuous_current",
+      "covered": 292,
+      "area": 0.06799566976595485,
+      "tube": {
+        "method": "continuous_current",
+        "alpha": 0.05,
+        "quantile": 3.475128852030586,
+        "rank": 191,
+        "scales": {
+          "0": [
+            0.03637842047782576,
+            0.03869328497692457
+          ]
+        }
+      },
+      "split_seed_digest": "70a489c5a97dca8f0014ce3220e3a480d40b1395ddb3517211c984123e6e6817"
+    },
+    {
+      "split": 10,
+      "arm": "anisotropic",
+      "method": "global_ellipse",
+      "covered": 282,
+      "area": 0.021088404603150982,
+      "tube": {
+        "centre": [
+          -0.0002472025801154679,
+          -6.836087893228203e-05
+        ],
+        "covariance": [
+          [
+            0.0001928553353290359,
+            0.0002320845448303983
+          ],
+          [
+            0.0002320845448303983,
+            0.0016695398017913452
+          ]
+        ],
+        "quantile": 3.600527003445891,
+        "rank": 191
+      },
+      "split_seed_digest": "70a489c5a97dca8f0014ce3220e3a480d40b1395ddb3517211c984123e6e6817"
+    },
+    {
+      "split": 11,
+      "arm": "isotropic",
+      "method": "raw_global",
+      "covered": 287,
+      "area": 0.009151291302361543,
+      "tube": {
+        "method": "raw_global",
+        "alpha": 0.05,
+        "quantile": 2.7510925239364092,
+        "rank": 191,
+        "scales": {
+          "0": [
+            0.017845609667934012,
+            0.016938720646101156
+          ]
+        }
+      },
+      "split_seed_digest": "2de91ffeb99a655849878e525e5a8fd2d812316715c4a76a287ba45434644ef8"
+    },
+    {
+      "split": 11,
+      "arm": "isotropic",
+      "method": "c6_current",
+      "covered": 285,
+      "area": 0.00907438935520239,
+      "tube": {
+        "method": "c6_current",
+        "alpha": 0.05,
+        "quantile": 2.7663629604305706,
+        "rank": 191,
+        "scales": {
+          "0": [
+            0.017049350842666972,
+            0.017387264001320245
+          ]
+        }
+      },
+      "split_seed_digest": "2de91ffeb99a655849878e525e5a8fd2d812316715c4a76a287ba45434644ef8"
+    },
+    {
+      "split": 11,
+      "arm": "isotropic",
+      "method": "continuous_current",
+      "covered": 283,
+      "area": 0.009110652796111228,
+      "tube": {
+        "method": "continuous_current",
+        "alpha": 0.05,
+        "quantile": 2.75277023077347,
+        "rank": 191,
+        "scales": {
+          "0": [
+            0.017288348637547222,
+            0.01738585554020629
+          ]
+        }
+      },
+      "split_seed_digest": "2de91ffeb99a655849878e525e5a8fd2d812316715c4a76a287ba45434644ef8"
+    },
+    {
+      "split": 11,
+      "arm": "isotropic",
+      "method": "global_ellipse",
+      "covered": 281,
+      "area": 0.007729176644669134,
+      "tube": {
+        "centre": [
+          2.535882976089883e-05,
+          -5.4063659377890885e-05
+        ],
+        "covariance": [
+          [
+            0.00018830270806336854,
+            -1.0752584183344255e-07
+          ],
+          [
+            -1.0752584183344255e-07,
+            0.00017690198938760337
+          ]
+        ],
+        "quantile": 3.671507308938124,
+        "rank": 191
+      },
+      "split_seed_digest": "2de91ffeb99a655849878e525e5a8fd2d812316715c4a76a287ba45434644ef8"
+    },
+    {
+      "split": 11,
+      "arm": "anisotropic",
+      "method": "raw_global",
+      "covered": 285,
+      "area": 0.027168405160521384,
+      "tube": {
+        "method": "raw_global",
+        "alpha": 0.05,
+        "quantile": 2.753286284414114,
+        "rank": 191,
+        "scales": {
+          "0": [
+            0.01700279154003931,
+            0.052696428389319316
+          ]
+        }
+      },
+      "split_seed_digest": "2de91ffeb99a655849878e525e5a8fd2d812316715c4a76a287ba45434644ef8"
+    },
+    {
+      "split": 11,
+      "arm": "anisotropic",
+      "method": "c6_current",
+      "covered": 289,
+      "area": 0.061796677487754345,
+      "tube": {
+        "method": "c6_current",
+        "alpha": 0.05,
+        "quantile": 3.3424345422045314,
+        "rank": 191,
+        "scales": {
+          "0": [
+            0.03862378424583282,
+            0.03580341811866115
+          ]
+        }
+      },
+      "split_seed_digest": "2de91ffeb99a655849878e525e5a8fd2d812316715c4a76a287ba45434644ef8"
+    },
+    {
+      "split": 11,
+      "arm": "anisotropic",
+      "method": "continuous_current",
+      "covered": 286,
+      "area": 0.06017965518507199,
+      "tube": {
+        "method": "continuous_current",
+        "alpha": 0.05,
+        "quantile": 3.313403883668861,
+        "rank": 191,
+        "scales": {
+          "0": [
+            0.03736339982076929,
+            0.03667706395039548
+          ]
+        }
+      },
+      "split_seed_digest": "2de91ffeb99a655849878e525e5a8fd2d812316715c4a76a287ba45434644ef8"
+    },
+    {
+      "split": 11,
+      "arm": "anisotropic",
+      "method": "global_ellipse",
+      "covered": 278,
+      "area": 0.02130473455480342,
+      "tube": {
+        "centre": [
+          -5.084924750828061e-05,
+          0.00013298187678715604
+        ],
+        "covariance": [
+          [
+            0.0001782410904107279,
+            0.00022358265605878358
+          ],
+          [
+            0.00022358265605878358,
+            0.001673175742876568
+          ]
+        ],
+        "quantile": 3.68931230916404,
+        "rank": 191
+      },
+      "split_seed_digest": "2de91ffeb99a655849878e525e5a8fd2d812316715c4a76a287ba45434644ef8"
+    },
+    {
+      "split": 12,
+      "arm": "isotropic",
+      "method": "raw_global",
+      "covered": 280,
+      "area": 0.008421654186675261,
+      "tube": {
+        "method": "raw_global",
+        "alpha": 0.05,
+        "quantile": 2.5665031885275367,
+        "rank": 191,
+        "scales": {
+          "0": [
+            0.017907435968123706,
+            0.017849267152212057
+          ]
+        }
+      },
+      "split_seed_digest": "68f8ece5eaf2650484a77a02b5ffe56b0b7a388a415f5f20bf510704e2972008"
+    },
+    {
+      "split": 12,
+      "arm": "isotropic",
+      "method": "c6_current",
+      "covered": 278,
+      "area": 0.00836630757186087,
+      "tube": {
+        "method": "c6_current",
+        "alpha": 0.05,
+        "quantile": 2.5460886478171574,
+        "rank": 191,
+        "scales": {
+          "0": [
+            0.018375716677552233,
+            0.017558301737144216
+          ]
+        }
+      },
+      "split_seed_digest": "68f8ece5eaf2650484a77a02b5ffe56b0b7a388a415f5f20bf510704e2972008"
+    },
+    {
+      "split": 12,
+      "arm": "isotropic",
+      "method": "continuous_current",
+      "covered": 280,
+      "area": 0.008688880709337416,
+      "tube": {
+        "method": "continuous_current",
+        "alpha": 0.05,
+        "quantile": 2.5925138543759827,
+        "rank": 191,
+        "scales": {
+          "0": [
+            0.018483223332852988,
+            0.017485737745237994
+          ]
+        }
+      },
+      "split_seed_digest": "68f8ece5eaf2650484a77a02b5ffe56b0b7a388a415f5f20bf510704e2972008"
+    },
+    {
+      "split": 12,
+      "arm": "isotropic",
+      "method": "global_ellipse",
+      "covered": 280,
+      "area": 0.007330694123796579,
+      "tube": {
+        "centre": [
+          6.0884744711713265e-05,
+          -0.0002878951449749364
+        ],
+        "covariance": [
+          [
+            0.0001976400060995131,
+            -4.068697269928956e-06
+          ],
+          [
+            -4.068697269928956e-06,
+            0.00019455505750404196
+          ]
+        ],
+        "quantile": 3.449967630871406,
+        "rank": 191
+      },
+      "split_seed_digest": "68f8ece5eaf2650484a77a02b5ffe56b0b7a388a415f5f20bf510704e2972008"
+    },
+    {
+      "split": 12,
+      "arm": "anisotropic",
+      "method": "raw_global",
+      "covered": 281,
+      "area": 0.02481758177623633,
+      "tube": {
+        "method": "raw_global",
+        "alpha": 0.05,
+        "quantile": 2.5515010736413455,
+        "rank": 191,
+        "scales": {
+          "0": [
+            0.017817071464046392,
+            0.05348988171137061
+          ]
+        }
+      },
+      "split_seed_digest": "68f8ece5eaf2650484a77a02b5ffe56b0b7a388a415f5f20bf510704e2972008"
+    },
+    {
+      "split": 12,
+      "arm": "anisotropic",
+      "method": "c6_current",
+      "covered": 287,
+      "area": 0.06186204007281527,
+      "tube": {
+        "method": "c6_current",
+        "alpha": 0.05,
+        "quantile": 3.260609524906301,
+        "rank": 191,
+        "scales": {
+          "0": [
+            0.03840264498721805,
+            0.03787961213219988
+          ]
+        }
+      },
+      "split_seed_digest": "68f8ece5eaf2650484a77a02b5ffe56b0b7a388a415f5f20bf510704e2972008"
+    },
+    {
+      "split": 12,
+      "arm": "anisotropic",
+      "method": "continuous_current",
+      "covered": 286,
+      "area": 0.060565770530789834,
+      "tube": {
+        "method": "continuous_current",
+        "alpha": 0.05,
+        "quantile": 3.231839076404235,
+        "rank": 191,
+        "scales": {
+          "0": [
+            0.03860122258883766,
+            0.037554911251215226
+          ]
+        }
+      },
+      "split_seed_digest": "68f8ece5eaf2650484a77a02b5ffe56b0b7a388a415f5f20bf510704e2972008"
+    },
+    {
+      "split": 12,
+      "arm": "anisotropic",
+      "method": "global_ellipse",
+      "covered": 281,
+      "area": 0.020561753592069548,
+      "tube": {
+        "centre": [
+          0.0001269802274317396,
+          -0.00044086837550558043
+        ],
+        "covariance": [
+          [
+            0.00019081901618536281,
+            0.00022239368524268102
+          ],
+          [
+            0.00022239368524268102,
+            0.0017517190384286638
+          ]
+        ],
+        "quantile": 3.5020250302792717,
+        "rank": 191
+      },
+      "split_seed_digest": "68f8ece5eaf2650484a77a02b5ffe56b0b7a388a415f5f20bf510704e2972008"
+    },
+    {
+      "split": 13,
+      "arm": "isotropic",
+      "method": "raw_global",
+      "covered": 290,
+      "area": 0.009261228630487521,
+      "tube": {
+        "method": "raw_global",
+        "alpha": 0.05,
+        "quantile": 2.6905566202345357,
+        "rank": 191,
+        "scales": {
+          "0": [
+            0.018088497288868,
+            0.017681611891576157
+          ]
+        }
+      },
+      "split_seed_digest": "fa6be3725471fa9ca1ed8f1927e696f29ff9ffacc8c55e6994b71a2880e867fe"
+    },
+    {
+      "split": 13,
+      "arm": "isotropic",
+      "method": "c6_current",
+      "covered": 285,
+      "area": 0.0091009281657491,
+      "tube": {
+        "method": "c6_current",
+        "alpha": 0.05,
+        "quantile": 2.6642095075560115,
+        "rank": 191,
+        "scales": {
+          "0": [
+            0.01811537328029162,
+            0.017694637100814533
+          ]
+        }
+      },
+      "split_seed_digest": "fa6be3725471fa9ca1ed8f1927e696f29ff9ffacc8c55e6994b71a2880e867fe"
+    },
+    {
+      "split": 13,
+      "arm": "isotropic",
+      "method": "continuous_current",
+      "covered": 291,
+      "area": 0.00947299345589609,
+      "tube": {
+        "method": "continuous_current",
+        "alpha": 0.05,
+        "quantile": 2.713017477589065,
+        "rank": 191,
+        "scales": {
+          "0": [
+            0.01814430380726912,
+            0.01773298120581371
+          ]
+        }
+      },
+      "split_seed_digest": "fa6be3725471fa9ca1ed8f1927e696f29ff9ffacc8c55e6994b71a2880e867fe"
+    },
+    {
+      "split": 13,
+      "arm": "isotropic",
+      "method": "global_ellipse",
+      "covered": 288,
+      "area": 0.008161237517188108,
+      "tube": {
+        "centre": [
+          -8.045671534095387e-05,
+          -3.5931813001522677e-05
+        ],
+        "covariance": [
+          [
+            0.00019475596619842123,
+            -5.615411121857722e-06
+          ],
+          [
+            -5.615411121857722e-06,
+            0.00019167852256264675
+          ]
+        ],
+        "quantile": 3.6675729964019466,
+        "rank": 191
+      },
+      "split_seed_digest": "fa6be3725471fa9ca1ed8f1927e696f29ff9ffacc8c55e6994b71a2880e867fe"
+    },
+    {
+      "split": 13,
+      "arm": "anisotropic",
+      "method": "raw_global",
+      "covered": 288,
+      "area": 0.026846091068369517,
+      "tube": {
+        "method": "raw_global",
+        "alpha": 0.05,
+        "quantile": 2.6669158142740748,
+        "rank": 191,
+        "scales": {
+          "0": [
+            0.01759148134409339,
+            0.05364139237450892
+          ]
+        }
+      },
+      "split_seed_digest": "fa6be3725471fa9ca1ed8f1927e696f29ff9ffacc8c55e6994b71a2880e867fe"
+    },
+    {
+      "split": 13,
+      "arm": "anisotropic",
+      "method": "c6_current",
+      "covered": 278,
+      "area": 0.06161357435364055,
+      "tube": {
+        "method": "c6_current",
+        "alpha": 0.05,
+        "quantile": 3.315018355746975,
+        "rank": 191,
+        "scales": {
+          "0": [
+            0.03636640557785644,
+            0.03854287972464342
+          ]
+        }
+      },
+      "split_seed_digest": "fa6be3725471fa9ca1ed8f1927e696f29ff9ffacc8c55e6994b71a2880e867fe"
+    },
+    {
+      "split": 13,
+      "arm": "anisotropic",
+      "method": "continuous_current",
+      "covered": 280,
+      "area": 0.059605736128245705,
+      "tube": {
+        "method": "continuous_current",
+        "alpha": 0.05,
+        "quantile": 3.2356242863923432,
+        "rank": 191,
+        "scales": {
+          "0": [
+            0.03635165340069815,
+            0.03915504456181418
+          ]
+        }
+      },
+      "split_seed_digest": "fa6be3725471fa9ca1ed8f1927e696f29ff9ffacc8c55e6994b71a2880e867fe"
+    },
+    {
+      "split": 13,
+      "arm": "anisotropic",
+      "method": "global_ellipse",
+      "covered": 288,
+      "area": 0.02245602387011489,
+      "tube": {
+        "centre": [
+          -7.982164534900134e-05,
+          7.151129952913837e-06
+        ],
+        "covariance": [
+          [
+            0.0001886197907335726,
+            0.0002143453456644504
+          ],
+          [
+            0.0002143453456644504,
+            0.001723088540635436
+          ]
+        ],
+        "quantile": 3.6784535710787023,
+        "rank": 191
+      },
+      "split_seed_digest": "fa6be3725471fa9ca1ed8f1927e696f29ff9ffacc8c55e6994b71a2880e867fe"
+    },
+    {
+      "split": 14,
+      "arm": "isotropic",
+      "method": "raw_global",
+      "covered": 285,
+      "area": 0.0088002699345274,
+      "tube": {
+        "method": "raw_global",
+        "alpha": 0.05,
+        "quantile": 2.6041335649151276,
+        "rank": 191,
+        "scales": {
+          "0": [
+            0.01800760465779263,
+            0.018015799683912884
+          ]
+        }
+      },
+      "split_seed_digest": "c786ff13af238dfa4678005bc3d6ebda939ba82d043aaaaff14ad560249edcfe"
+    },
+    {
+      "split": 14,
+      "arm": "isotropic",
+      "method": "c6_current",
+      "covered": 292,
+      "area": 0.009281069338980907,
+      "tube": {
+        "method": "c6_current",
+        "alpha": 0.05,
+        "quantile": 2.6894618490430484,
+        "rank": 191,
+        "scales": {
+          "0": [
+            0.018090534307673097,
+            0.017731923781260563
+          ]
+        }
+      },
+      "split_seed_digest": "c786ff13af238dfa4678005bc3d6ebda939ba82d043aaaaff14ad560249edcfe"
+    },
+    {
+      "split": 14,
+      "arm": "isotropic",
+      "method": "continuous_current",
+      "covered": 282,
+      "area": 0.008822736452133028,
+      "tube": {
+        "method": "continuous_current",
+        "alpha": 0.05,
+        "quantile": 2.6200890071004483,
+        "rank": 191,
+        "scales": {
+          "0": [
+            0.018407678518265847,
+            0.017454692575906094
+          ]
+        }
+      },
+      "split_seed_digest": "c786ff13af238dfa4678005bc3d6ebda939ba82d043aaaaff14ad560249edcfe"
+    },
+    {
+      "split": 14,
+      "arm": "isotropic",
+      "method": "global_ellipse",
+      "covered": 291,
+      "area": 0.008090461621645506,
+      "tube": {
+        "centre": [
+          7.94015025442723e-05,
+          -7.028580358180577e-05
+        ],
+        "covariance": [
+          [
+            0.00019505798124725996,
+            -2.456904494328093e-06
+          ],
+          [
+            -2.456904494328093e-06,
+            0.0001912833508232349
+          ]
+        ],
+        "quantile": 3.651481104004348,
+        "rank": 191
+      },
+      "split_seed_digest": "c786ff13af238dfa4678005bc3d6ebda939ba82d043aaaaff14ad560249edcfe"
+    },
+    {
+      "split": 14,
+      "arm": "anisotropic",
+      "method": "raw_global",
+      "covered": 290,
+      "area": 0.02816458322547348,
+      "tube": {
+        "method": "raw_global",
+        "alpha": 0.05,
+        "quantile": 2.726405519634012,
+        "rank": 191,
+        "scales": {
+          "0": [
+            0.017709660047926984,
+            0.053487488783652594
+          ]
+        }
+      },
+      "split_seed_digest": "c786ff13af238dfa4678005bc3d6ebda939ba82d043aaaaff14ad560249edcfe"
+    },
+    {
+      "split": 14,
+      "arm": "anisotropic",
+      "method": "c6_current",
+      "covered": 280,
+      "area": 0.06380344917668462,
+      "tube": {
+        "method": "c6_current",
+        "alpha": 0.05,
+        "quantile": 3.315303465968814,
+        "rank": 191,
+        "scales": {
+          "0": [
+            0.039856109611009806,
+            0.036411845041557284
+          ]
+        }
+      },
+      "split_seed_digest": "c786ff13af238dfa4678005bc3d6ebda939ba82d043aaaaff14ad560249edcfe"
+    },
+    {
+      "split": 14,
+      "arm": "anisotropic",
+      "method": "continuous_current",
+      "covered": 282,
+      "area": 0.06644771534500254,
+      "tube": {
+        "method": "continuous_current",
+        "alpha": 0.05,
+        "quantile": 3.3964374952177856,
+        "rank": 191,
+        "scales": {
+          "0": [
+            0.040169588135694316,
+            0.03584886661946635
+          ]
+        }
+      },
+      "split_seed_digest": "c786ff13af238dfa4678005bc3d6ebda939ba82d043aaaaff14ad560249edcfe"
+    },
+    {
+      "split": 14,
+      "arm": "anisotropic",
+      "method": "global_ellipse",
+      "covered": 290,
+      "area": 0.021772899610631828,
+      "tube": {
+        "centre": [
+          4.917371644621459e-05,
+          0.00010995190794560255
+        ],
+        "covariance": [
+          [
+            0.0001895617796044296,
+            0.0002241594150833471
+          ],
+          [
+            0.0002241594150833471,
+            0.0017338812507256168
+          ]
+        ],
+        "quantile": 3.624132979409965,
+        "rank": 191
+      },
+      "split_seed_digest": "c786ff13af238dfa4678005bc3d6ebda939ba82d043aaaaff14ad560249edcfe"
+    },
+    {
+      "split": 15,
+      "arm": "isotropic",
+      "method": "raw_global",
+      "covered": 291,
+      "area": 0.008985130682515847,
+      "tube": {
+        "method": "raw_global",
+        "alpha": 0.05,
+        "quantile": 2.6365518136328765,
+        "rank": 191,
+        "scales": {
+          "0": [
+            0.017938813386902296,
+            0.018013498743722777
+          ]
+        }
+      },
+      "split_seed_digest": "c2b7527f795712375aa1cf1fd577a18b0fdb9d20889fadade1b67d0f195c4f62"
+    },
+    {
+      "split": 15,
+      "arm": "isotropic",
+      "method": "c6_current",
+      "covered": 288,
+      "area": 0.008850894416222832,
+      "tube": {
+        "method": "c6_current",
+        "alpha": 0.05,
+        "quantile": 2.592697777697862,
+        "rank": 191,
+        "scales": {
+          "0": [
+            0.018566575136776873,
+            0.017729299571983506
+          ]
+        }
+      },
+      "split_seed_digest": "c2b7527f795712375aa1cf1fd577a18b0fdb9d20889fadade1b67d0f195c4f62"
+    },
+    {
+      "split": 15,
+      "arm": "isotropic",
+      "method": "continuous_current",
+      "covered": 288,
+      "area": 0.008534471929852776,
+      "tube": {
+        "method": "continuous_current",
+        "alpha": 0.05,
+        "quantile": 2.539644704326054,
+        "rank": 191,
+        "scales": {
+          "0": [
+            0.01859637072534822,
+            0.017788631608009055
+          ]
+        }
+      },
+      "split_seed_digest": "c2b7527f795712375aa1cf1fd577a18b0fdb9d20889fadade1b67d0f195c4f62"
+    },
+    {
+      "split": 15,
+      "arm": "isotropic",
+      "method": "global_ellipse",
+      "covered": 288,
+      "area": 0.007975059711866366,
+      "tube": {
+        "centre": [
+          -1.8547061360833112e-05,
+          -6.871004314515875e-05
+        ],
+        "covariance": [
+          [
+            0.00020085128789502086,
+            1.5904313792350193e-06
+          ],
+          [
+            1.5904313792350193e-06,
+            0.00019240219297704848
+          ]
+        ],
+        "quantile": 3.5935855037942854,
+        "rank": 191
+      },
+      "split_seed_digest": "c2b7527f795712375aa1cf1fd577a18b0fdb9d20889fadade1b67d0f195c4f62"
+    },
+    {
+      "split": 15,
+      "arm": "anisotropic",
+      "method": "raw_global",
+      "covered": 289,
+      "area": 0.026938561873789565,
+      "tube": {
+        "method": "raw_global",
+        "alpha": 0.05,
+        "quantile": 2.641736023782035,
+        "rank": 191,
+        "scales": {
+          "0": [
+            0.018141483217447258,
+            0.05319401696048302
+          ]
+        }
+      },
+      "split_seed_digest": "c2b7527f795712375aa1cf1fd577a18b0fdb9d20889fadade1b67d0f195c4f62"
+    },
+    {
+      "split": 15,
+      "arm": "anisotropic",
+      "method": "c6_current",
+      "covered": 294,
+      "area": 0.0676641788442277,
+      "tube": {
+        "method": "c6_current",
+        "alpha": 0.05,
+        "quantile": 3.4361765660891748,
+        "rank": 191,
+        "scales": {
+          "0": [
+            0.039287976434441214,
+            0.03646600778044964
+          ]
+        }
+      },
+      "split_seed_digest": "c2b7527f795712375aa1cf1fd577a18b0fdb9d20889fadade1b67d0f195c4f62"
+    },
+    {
+      "split": 15,
+      "arm": "anisotropic",
+      "method": "continuous_current",
+      "covered": 295,
+      "area": 0.06778684717137119,
+      "tube": {
+        "method": "continuous_current",
+        "alpha": 0.05,
+        "quantile": 3.406648628093018,
+        "rank": 191,
+        "scales": {
+          "0": [
+            0.03960860840322448,
+            0.03686728671260763
+          ]
+        }
+      },
+      "split_seed_digest": "c2b7527f795712375aa1cf1fd577a18b0fdb9d20889fadade1b67d0f195c4f62"
+    },
+    {
+      "split": 15,
+      "arm": "anisotropic",
+      "method": "global_ellipse",
+      "covered": 285,
+      "area": 0.022584671165832317,
+      "tube": {
+        "centre": [
+          -3.150267007820809e-05,
+          -5.488123824537979e-05
+        ],
+        "covariance": [
+          [
+            0.0001954220017453008,
+            0.00024239935219152084
+          ],
+          [
+            0.00024239935219152084,
+            0.0017801310376591851
+          ]
+        ],
+        "quantile": 3.656475511747772,
+        "rank": 191
+      },
+      "split_seed_digest": "c2b7527f795712375aa1cf1fd577a18b0fdb9d20889fadade1b67d0f195c4f62"
+    },
+    {
+      "split": 16,
+      "arm": "isotropic",
+      "method": "raw_global",
+      "covered": 282,
+      "area": 0.008477192261851412,
+      "tube": {
+        "method": "raw_global",
+        "alpha": 0.05,
+        "quantile": 2.5940494615734977,
+        "rank": 191,
+        "scales": {
+          "0": [
+            0.017794347060185428,
+            0.01769919359397069
+          ]
+        }
+      },
+      "split_seed_digest": "062f6866d025ae9df22632c878e6fc203ecc971501b446c2ae12f8ab9d7f0c2f"
+    },
+    {
+      "split": 16,
+      "arm": "isotropic",
+      "method": "c6_current",
+      "covered": 284,
+      "area": 0.008482313860458373,
+      "tube": {
+        "method": "c6_current",
+        "alpha": 0.05,
+        "quantile": 2.590518755217704,
+        "rank": 191,
+        "scales": {
+          "0": [
+            0.018112058578032636,
+            0.017446690258023097
+          ]
+        }
+      },
+      "split_seed_digest": "062f6866d025ae9df22632c878e6fc203ecc971501b446c2ae12f8ab9d7f0c2f"
+    },
+    {
+      "split": 16,
+      "arm": "isotropic",
+      "method": "continuous_current",
+      "covered": 290,
+      "area": 0.009192569522260817,
+      "tube": {
+        "method": "continuous_current",
+        "alpha": 0.05,
+        "quantile": 2.707456469697485,
+        "rank": 191,
+        "scales": {
+          "0": [
+            0.017971967495004078,
+            0.017444492594817142
+          ]
+        }
+      },
+      "split_seed_digest": "062f6866d025ae9df22632c878e6fc203ecc971501b446c2ae12f8ab9d7f0c2f"
+    },
+    {
+      "split": 16,
+      "arm": "isotropic",
+      "method": "global_ellipse",
+      "covered": 285,
+      "area": 0.007584215785689935,
+      "tube": {
+        "centre": [
+          0.00029902238053984407,
+          -2.6852890992028567e-05
+        ],
+        "covariance": [
+          [
+            0.00019104315742748596,
+            3.870114344663149e-06
+          ],
+          [
+            3.870114344663149e-06,
+            0.00018545674270923393
+          ]
+        ],
+        "quantile": 3.581647025867326,
+        "rank": 191
+      },
+      "split_seed_digest": "062f6866d025ae9df22632c878e6fc203ecc971501b446c2ae12f8ab9d7f0c2f"
+    },
+    {
+      "split": 16,
+      "arm": "anisotropic",
+      "method": "raw_global",
+      "covered": 289,
+      "area": 0.026001749306158978,
+      "tube": {
+        "method": "raw_global",
+        "alpha": 0.05,
+        "quantile": 2.6302790652882755,
+        "rank": 191,
+        "scales": {
+          "0": [
+            0.017787257140879212,
+            0.05282383591306445
+          ]
+        }
+      },
+      "split_seed_digest": "062f6866d025ae9df22632c878e6fc203ecc971501b446c2ae12f8ab9d7f0c2f"
+    },
+    {
+      "split": 16,
+      "arm": "anisotropic",
+      "method": "c6_current",
+      "covered": 294,
+      "area": 0.06820735303358834,
+      "tube": {
+        "method": "c6_current",
+        "alpha": 0.05,
+        "quantile": 3.4919806628554237,
+        "rank": 191,
+        "scales": {
+          "0": [
+            0.03809449279022879,
+            0.03670839099278252
+          ]
+        }
+      },
+      "split_seed_digest": "062f6866d025ae9df22632c878e6fc203ecc971501b446c2ae12f8ab9d7f0c2f"
+    },
+    {
+      "split": 16,
+      "arm": "anisotropic",
+      "method": "continuous_current",
+      "covered": 297,
+      "area": 0.07421834833931729,
+      "tube": {
+        "method": "continuous_current",
+        "alpha": 0.05,
+        "quantile": 3.6923976176192865,
+        "rank": 191,
+        "scales": {
+          "0": [
+            0.03911608005175955,
+            0.0347919718727208
+          ]
+        }
+      },
+      "split_seed_digest": "062f6866d025ae9df22632c878e6fc203ecc971501b446c2ae12f8ab9d7f0c2f"
+    },
+    {
+      "split": 16,
+      "arm": "anisotropic",
+      "method": "global_ellipse",
+      "covered": 278,
+      "area": 0.020170677059375006,
+      "tube": {
+        "centre": [
+          0.00031962517631501985,
+          -0.00010196945794335217
+        ],
+        "covariance": [
+          [
+            0.00018931560350123362,
+            0.00023634877035559216
+          ],
+          [
+            0.00023634877035559216,
+            0.0016937170406211377
+          ]
+        ],
+        "quantile": 3.532331179407406,
+        "rank": 191
+      },
+      "split_seed_digest": "062f6866d025ae9df22632c878e6fc203ecc971501b446c2ae12f8ab9d7f0c2f"
+    },
+    {
+      "split": 17,
+      "arm": "isotropic",
+      "method": "raw_global",
+      "covered": 277,
+      "area": 0.0082166646643604,
+      "tube": {
+        "method": "raw_global",
+        "alpha": 0.05,
+        "quantile": 2.5789832712449625,
+        "rank": 191,
+        "scales": {
+          "0": [
+            0.017497709098184575,
+            0.017650512885197728
+          ]
+        }
+      },
+      "split_seed_digest": "1dfbf570d518acd2928b0ba71de3c7022745192d8393b1b06fe2d597d8ab7920"
+    },
+    {
+      "split": 17,
+      "arm": "isotropic",
+      "method": "c6_current",
+      "covered": 285,
+      "area": 0.008922926092452958,
+      "tube": {
+        "method": "c6_current",
+        "alpha": 0.05,
+        "quantile": 2.6962827199700405,
+        "rank": 191,
+        "scales": {
+          "0": [
+            0.01767725117890054,
+            0.01735808116403688
+          ]
+        }
+      },
+      "split_seed_digest": "1dfbf570d518acd2928b0ba71de3c7022745192d8393b1b06fe2d597d8ab7920"
+    },
+    {
+      "split": 17,
+      "arm": "isotropic",
+      "method": "continuous_current",
+      "covered": 281,
+      "area": 0.008544550374064095,
+      "tube": {
+        "method": "continuous_current",
+        "alpha": 0.05,
+        "quantile": 2.6382274572478357,
+        "rank": 191,
+        "scales": {
+          "0": [
+            0.01776843412903113,
+            0.017272515643369925
+          ]
+        }
+      },
+      "split_seed_digest": "1dfbf570d518acd2928b0ba71de3c7022745192d8393b1b06fe2d597d8ab7920"
+    },
+    {
+      "split": 17,
+      "arm": "isotropic",
+      "method": "global_ellipse",
+      "covered": 276,
+      "area": 0.007675730560993535,
+      "tube": {
+        "centre": [
+          0.0001338495215034093,
+          7.407390734384473e-05
+        ],
+        "covariance": [
+          [
+            0.00019292016453565568,
+            1.4899883685841968e-06
+          ],
+          [
+            1.4899883685841968e-06,
+            0.00018422147939087044
+          ]
+        ],
+        "quantile": 3.6000806867059216,
+        "rank": 191
+      },
+      "split_seed_digest": "1dfbf570d518acd2928b0ba71de3c7022745192d8393b1b06fe2d597d8ab7920"
+    },
+    {
+      "split": 17,
+      "arm": "anisotropic",
+      "method": "raw_global",
+      "covered": 287,
+      "area": 0.026390101911297835,
+      "tube": {
+        "method": "raw_global",
+        "alpha": 0.05,
+        "quantile": 2.6630964592065025,
+        "rank": 191,
+        "scales": {
+          "0": [
+            0.017769811383374027,
+            0.05235093752593215
+          ]
+        }
+      },
+      "split_seed_digest": "1dfbf570d518acd2928b0ba71de3c7022745192d8393b1b06fe2d597d8ab7920"
+    },
+    {
+      "split": 17,
+      "arm": "anisotropic",
+      "method": "c6_current",
+      "covered": 283,
+      "area": 0.06307157203930984,
+      "tube": {
+        "method": "c6_current",
+        "alpha": 0.05,
+        "quantile": 3.3436634368671343,
+        "rank": 191,
+        "scales": {
+          "0": [
+            0.039266126253583375,
+            0.03591786331623602
+          ]
+        }
+      },
+      "split_seed_digest": "1dfbf570d518acd2928b0ba71de3c7022745192d8393b1b06fe2d597d8ab7920"
+    },
+    {
+      "split": 17,
+      "arm": "anisotropic",
+      "method": "continuous_current",
+      "covered": 285,
+      "area": 0.05884820571203882,
+      "tube": {
+        "method": "continuous_current",
+        "alpha": 0.05,
+        "quantile": 3.232876965332771,
+        "rank": 191,
+        "scales": {
+          "0": [
+            0.0382242351839872,
+            0.03682612951218215
+          ]
+        }
+      },
+      "split_seed_digest": "1dfbf570d518acd2928b0ba71de3c7022745192d8393b1b06fe2d597d8ab7920"
+    },
+    {
+      "split": 17,
+      "arm": "anisotropic",
+      "method": "global_ellipse",
+      "covered": 279,
+      "area": 0.0213803749096351,
+      "tube": {
+        "centre": [
+          0.00023749475669924364,
+          -0.0001742465328457912
+        ],
+        "covariance": [
+          [
+            0.00018716371540773526,
+            0.00023314583745668956
+          ],
+          [
+            0.00023314583745668956,
+            0.0017060581835349807
+          ]
+        ],
+        "quantile": 3.636131719376762,
+        "rank": 191
+      },
+      "split_seed_digest": "1dfbf570d518acd2928b0ba71de3c7022745192d8393b1b06fe2d597d8ab7920"
+    },
+    {
+      "split": 18,
+      "arm": "isotropic",
+      "method": "raw_global",
+      "covered": 294,
+      "area": 0.009278509390162476,
+      "tube": {
+        "method": "raw_global",
+        "alpha": 0.05,
+        "quantile": 2.670224366911544,
+        "rank": 191,
+        "scales": {
+          "0": [
+            0.017696603457869695,
+            0.018383694379509073
+          ]
+        }
+      },
+      "split_seed_digest": "f00a7ea1fa32771795febe8964d6ce47ff2671a88d397434196166043302805a"
+    },
+    {
+      "split": 18,
+      "arm": "isotropic",
+      "method": "c6_current",
+      "covered": 283,
+      "area": 0.008602449929991318,
+      "tube": {
+        "method": "c6_current",
+        "alpha": 0.05,
+        "quantile": 2.5781326523552703,
+        "rank": 191,
+        "scales": {
+          "0": [
+            0.018464226525266015,
+            0.01752348672959733
+          ]
+        }
+      },
+      "split_seed_digest": "f00a7ea1fa32771795febe8964d6ce47ff2671a88d397434196166043302805a"
+    },
+    {
+      "split": 18,
+      "arm": "isotropic",
+      "method": "continuous_current",
+      "covered": 287,
+      "area": 0.009107529092654042,
+      "tube": {
+        "method": "continuous_current",
+        "alpha": 0.05,
+        "quantile": 2.6636203883374803,
+        "rank": 191,
+        "scales": {
+          "0": [
+            0.018514770580979587,
+            0.017333153372509055
+          ]
+        }
+      },
+      "split_seed_digest": "f00a7ea1fa32771795febe8964d6ce47ff2671a88d397434196166043302805a"
+    },
+    {
+      "split": 18,
+      "arm": "isotropic",
+      "method": "global_ellipse",
+      "covered": 287,
+      "area": 0.00796693210569126,
+      "tube": {
+        "centre": [
+          -7.067522246550847e-05,
+          -6.774775633116836e-05
+        ],
+        "covariance": [
+          [
+            0.00019122638710875777,
+            -2.641339518269693e-06
+          ],
+          [
+            -2.641339518269693e-06,
+            0.0001957974569237265
+          ]
+        ],
+        "quantile": 3.620363168370161,
+        "rank": 191
+      },
+      "split_seed_digest": "f00a7ea1fa32771795febe8964d6ce47ff2671a88d397434196166043302805a"
+    },
+    {
+      "split": 18,
+      "arm": "anisotropic",
+      "method": "raw_global",
+      "covered": 285,
+      "area": 0.026263104665725182,
+      "tube": {
+        "method": "raw_global",
+        "alpha": 0.05,
+        "quantile": 2.6241172393580063,
+        "rank": 191,
+        "scales": {
+          "0": [
+            0.01794920805181225,
+            0.0531219871927366
+          ]
+        }
+      },
+      "split_seed_digest": "f00a7ea1fa32771795febe8964d6ce47ff2671a88d397434196166043302805a"
+    },
+    {
+      "split": 18,
+      "arm": "anisotropic",
+      "method": "c6_current",
+      "covered": 282,
+      "area": 0.06185759194584108,
+      "tube": {
+        "method": "c6_current",
+        "alpha": 0.05,
+        "quantile": 3.332669672818321,
+        "rank": 191,
+        "scales": {
+          "0": [
+            0.038729798648078614,
+            0.035950359694551376
+          ]
+        }
+      },
+      "split_seed_digest": "f00a7ea1fa32771795febe8964d6ce47ff2671a88d397434196166043302805a"
+    },
+    {
+      "split": 18,
+      "arm": "anisotropic",
+      "method": "continuous_current",
+      "covered": 287,
+      "area": 0.06052039183583792,
+      "tube": {
+        "method": "continuous_current",
+        "alpha": 0.05,
+        "quantile": 3.2747327785852516,
+        "rank": 191,
+        "scales": {
+          "0": [
+            0.03840506190306249,
+            0.03673681798702027
+          ]
+        }
+      },
+      "split_seed_digest": "f00a7ea1fa32771795febe8964d6ce47ff2671a88d397434196166043302805a"
+    },
+    {
+      "split": 18,
+      "arm": "anisotropic",
+      "method": "global_ellipse",
+      "covered": 282,
+      "area": 0.021455427521551353,
+      "tube": {
+        "centre": [
+          -0.00013712870497021903,
+          9.463723943522895e-05
+        ],
+        "covariance": [
+          [
+            0.00019251184534309744,
+            0.0002181433044236671
+          ],
+          [
+            0.0002181433044236671,
+            0.0017027548218965984
+          ]
+        ],
+        "quantile": 3.59187490990279,
+        "rank": 191
+      },
+      "split_seed_digest": "f00a7ea1fa32771795febe8964d6ce47ff2671a88d397434196166043302805a"
+    },
+    {
+      "split": 19,
+      "arm": "isotropic",
+      "method": "raw_global",
+      "covered": 285,
+      "area": 0.00873891482662642,
+      "tube": {
+        "method": "raw_global",
+        "alpha": 0.05,
+        "quantile": 2.6569025984685437,
+        "rank": 191,
+        "scales": {
+          "0": [
+            0.017451460242632857,
+            0.017734317356091774
+          ]
+        }
+      },
+      "split_seed_digest": "7aaf7fa550a13ebe9308ea7a1b1303ea859f010ff766589805f82d15730c2079"
+    },
+    {
+      "split": 19,
+      "arm": "isotropic",
+      "method": "c6_current",
+      "covered": 286,
+      "area": 0.008938500371847992,
+      "tube": {
+        "method": "c6_current",
+        "alpha": 0.05,
+        "quantile": 2.676758373263995,
+        "rank": 191,
+        "scales": {
+          "0": [
+            0.017759905602244268,
+            0.017560855866703223
+          ]
+        }
+      },
+      "split_seed_digest": "7aaf7fa550a13ebe9308ea7a1b1303ea859f010ff766589805f82d15730c2079"
+    },
+    {
+      "split": 19,
+      "arm": "isotropic",
+      "method": "continuous_current",
+      "covered": 288,
+      "area": 0.00893932602996988,
+      "tube": {
+        "method": "continuous_current",
+        "alpha": 0.05,
+        "quantile": 2.6650327142117947,
+        "rank": 191,
+        "scales": {
+          "0": [
+            0.017880642479598582,
+            0.017597727035746986
+          ]
+        }
+      },
+      "split_seed_digest": "7aaf7fa550a13ebe9308ea7a1b1303ea859f010ff766589805f82d15730c2079"
+    },
+    {
+      "split": 19,
+      "arm": "isotropic",
+      "method": "global_ellipse",
+      "covered": 281,
+      "area": 0.007562440681796829,
+      "tube": {
+        "centre": [
+          6.521181802737332e-06,
+          2.9325553976792697e-05
+        ],
+        "covariance": [
+          [
+            0.00018914517378508844,
+            3.4175741241934164e-06
+          ],
+          [
+            3.4175741241934164e-06,
+            0.00019133488505598023
+          ]
+        ],
+        "quantile": 3.557490462153564,
+        "rank": 191
+      },
+      "split_seed_digest": "7aaf7fa550a13ebe9308ea7a1b1303ea859f010ff766589805f82d15730c2079"
+    },
+    {
+      "split": 19,
+      "arm": "anisotropic",
+      "method": "raw_global",
+      "covered": 285,
+      "area": 0.025460975227019837,
+      "tube": {
+        "method": "raw_global",
+        "alpha": 0.05,
+        "quantile": 2.6385974715884486,
+        "rank": 191,
+        "scales": {
+          "0": [
+            0.01762006138154063,
+            0.05188733222595144
+          ]
+        }
+      },
+      "split_seed_digest": "7aaf7fa550a13ebe9308ea7a1b1303ea859f010ff766589805f82d15730c2079"
+    },
+    {
+      "split": 19,
+      "arm": "anisotropic",
+      "method": "c6_current",
+      "covered": 283,
+      "area": 0.06291167449279532,
+      "tube": {
+        "method": "c6_current",
+        "alpha": 0.05,
+        "quantile": 3.33594040998425,
+        "rank": 191,
+        "scales": {
+          "0": [
+            0.037354324527958054,
+            0.037835005153754986
+          ]
+        }
+      },
+      "split_seed_digest": "7aaf7fa550a13ebe9308ea7a1b1303ea859f010ff766589805f82d15730c2079"
+    },
+    {
+      "split": 19,
+      "arm": "anisotropic",
+      "method": "continuous_current",
+      "covered": 286,
+      "area": 0.06518373293742108,
+      "tube": {
+        "method": "continuous_current",
+        "alpha": 0.05,
+        "quantile": 3.414843769465314,
+        "rank": 191,
+        "scales": {
+          "0": [
+            0.037243275255314484,
+            0.037522320718808046
+          ]
+        }
+      },
+      "split_seed_digest": "7aaf7fa550a13ebe9308ea7a1b1303ea859f010ff766589805f82d15730c2079"
+    },
+    {
+      "split": 19,
+      "arm": "anisotropic",
+      "method": "global_ellipse",
+      "covered": 284,
+      "area": 0.0209866019943277,
+      "tube": {
+        "centre": [
+          1.7858566292888844e-05,
+          -4.197876530825185e-05
+        ],
+        "covariance": [
+          [
+            0.0001938447044502726,
+            0.000232162697926372
+          ],
+          [
+            0.000232162697926372,
+            0.0016730067572670749
+          ]
+        ],
+        "quantile": 3.584205121567627,
+        "rank": 191
+      },
+      "split_seed_digest": "7aaf7fa550a13ebe9308ea7a1b1303ea859f010ff766589805f82d15730c2079"
+    }
+  ],
+  "source_sha256": {
+    "tools/study_asymmetric_current_noise.py": "be84ab538f70fea4b15f014f2b563501a300bcef99631ba4f8796d428b3ae052",
+    "tools/study_current_residual_c6.py": "9480689aa5607ea207da810aee872d53ff9920a7c8845009e7db5387579bf806",
+    "tools/study_consensus_regret_pwm.py": "43d3e140590afc2f6eb43abea0181a7931b0fc467f9a61d98d8ac5b981da014b",
+    "tools/run_safe_neural_horizon_pwm_study.py": "52460999dde524d00fe9a240c26ea09e64a4562d3f9ff8aa8f12c9b859299407",
+    "control/cyclic_conformal_reachability.py": "ea02aa3e702e70460ba58c95e107445b26381a4bda72b8b0e016d5fe2217de36",
+    "models/induction_motor_alpha_beta.py": "c008ef84727815c3844bd09c9f61470bc7a4b7de6047fd5bd7a3d059b7750c57",
+    "models/two_level_inverter.py": "99db8b14ba1368303b751a8a263c3873bcf737e2c6fa4b0f832d6fa6583b050d",
+    "config/env.py": "d1a6e106e0838f75bebc99783c9ffce76ff97acef60687dbb94b5bdc03c4d400"
+  },
+  "true_angle_flux_speed_used_by_policy": false,
+  "hardware_claim": false
+}

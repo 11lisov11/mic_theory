@@ -1,0 +1,138 @@
+{
+  "command_map": [
+    [
+      1.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      1.0,
+      0.0,
+      0.0
+    ]
+  ],
+  "other_task_map": [
+    0.0,
+    0.0,
+    1.0,
+    0.0
+  ],
+  "fisher_a": [
+    [
+      99.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      99.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      0.0
+    ]
+  ],
+  "fisher_b": [
+    [
+      9.0,
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      9.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      9.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      9.0
+    ]
+  ],
+  "posterior_a": [
+    [
+      0.01,
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.01,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      1.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      1.0
+    ]
+  ],
+  "posterior_b": [
+    [
+      0.1,
+      0.0,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.1,
+      0.0,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      0.1,
+      0.0
+    ],
+    [
+      0.0,
+      0.0,
+      0.0,
+      0.1
+    ]
+  ],
+  "command_risk_a": 0.02,
+  "command_risk_b": 0.2,
+  "command_risk_ratio": 0.09999999999999999,
+  "other_task_variance_a": 1.0,
+  "other_task_variance_b": 0.1,
+  "other_task_ratio": 10.0,
+  "same_task_for_all_candidates": true,
+  "psd_fisher": true,
+  "contract": "synthetic normalized local linear tasks; no motor dynamics, tracking, shaft-angle or novelty claim",
+  "source_sha256": {
+    "C:\\mic_theory\\tools\\verify_voltage_risk_counterexample.py": "441ef240f6d8f80809cefd2e63a7653f6b3e5f56f2be8ec6b879e41849b90eb3"
+  }
+}

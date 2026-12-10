@@ -84,6 +84,9 @@ class ScalarVfParams:
     u_boost: float
     f_min: float
     f_max: float
+    # The simulation uses phase-to-neutral quantities.  Keep this value in
+    # the selected motor profile instead of reading a module-wide nameplate.
+    u_phase_nom: float | None = None
 
 
 @dataclass(frozen=True)
@@ -237,6 +240,7 @@ def create_default_env() -> EnvConfig:
             u_boost=25.0,
             f_min=1.0,
             f_max=50.0,
+            u_phase_nom=NAMEPLATE_U_LL / math.sqrt(3.0),
         ),
         foc=FocParams(
             kp_id=1.0,

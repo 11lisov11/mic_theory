@@ -1,0 +1,981 @@
+{
+  "results": {
+    "stable": {
+      "arms": {
+        "geometry": {
+          "accepted": true,
+          "reason": null,
+          "score": 0.22360679774997883,
+          "span_s": 0.3,
+          "oldest_age_s": 0.3003,
+          "phase_dc_vector": [
+            0.19999999999999987,
+            -0.09999999999999995
+          ],
+          "discrepancy": null,
+          "tolerance": null,
+          "temporal_certified": false
+        },
+        "guarded": {
+          "accepted": true,
+          "reason": null,
+          "score": 0.22360679774997883,
+          "span_s": 0.5,
+          "oldest_age_s": 0.5003000000000001,
+          "phase_dc_vector": [
+            0.19999999999999987,
+            -0.09999999999999995
+          ],
+          "discrepancy": 2.2247786310271853e-16,
+          "tolerance": 0.2723606797749979,
+          "temporal_certified": false
+        }
+      },
+      "attempts": [
+        {
+          "span_s": 0.1,
+          "whole": {
+            "accepted": false,
+            "reason": "insufficient_phase_coverage",
+            "samples": 100,
+            "unique_phases": 100,
+            "max_gap_rad": 3.7950439255364685,
+            "interpolation_bound_factor": 0.724939550574308,
+            "phase_dc_vector": null,
+            "phase_dc_norm": null,
+            "paired_even_rms": null,
+            "paired_odd_rms": null
+          },
+          "early": null,
+          "late": null,
+          "discrepancy": null,
+          "tolerance": null,
+          "guarded_accepted": false
+        },
+        {
+          "span_s": 0.2,
+          "whole": {
+            "accepted": false,
+            "reason": "insufficient_phase_coverage",
+            "samples": 200,
+            "unique_phases": 200,
+            "max_gap_rad": 1.281769802664634,
+            "interpolation_bound_factor": 0.027971774819940627,
+            "phase_dc_vector": null,
+            "phase_dc_norm": null,
+            "paired_even_rms": null,
+            "paired_odd_rms": null
+          },
+          "early": null,
+          "late": null,
+          "discrepancy": null,
+          "tolerance": null,
+          "guarded_accepted": false
+        },
+        {
+          "span_s": 0.3,
+          "whole": {
+            "accepted": true,
+            "reason": null,
+            "samples": 300,
+            "unique_phases": 275,
+            "max_gap_rad": 0.025132741228720334,
+            "interpolation_bound_factor": 5.2637890139142135e-05,
+            "phase_dc_vector": [
+              0.19999999999999987,
+              -0.09999999999999995
+            ],
+            "phase_dc_norm": 0.22360679774997883,
+            "paired_even_rms": 0.22360679774997888,
+            "paired_odd_rms": 0.737893887254844
+          },
+          "early": {
+            "accepted": false,
+            "reason": "insufficient_phase_coverage",
+            "samples": 150,
+            "unique_phases": 150,
+            "max_gap_rad": 2.5384068641005513,
+            "interpolation_bound_factor": 0.21696285557552022,
+            "phase_dc_vector": null,
+            "phase_dc_norm": null,
+            "paired_even_rms": null,
+            "paired_odd_rms": null
+          },
+          "late": {
+            "accepted": false,
+            "reason": "insufficient_phase_coverage",
+            "samples": 150,
+            "unique_phases": 150,
+            "max_gap_rad": 2.5384068641005513,
+            "interpolation_bound_factor": 0.2169628555755202,
+            "phase_dc_vector": null,
+            "phase_dc_norm": null,
+            "paired_even_rms": null,
+            "paired_odd_rms": null
+          },
+          "discrepancy": null,
+          "tolerance": null,
+          "guarded_accepted": false
+        },
+        {
+          "span_s": 0.4,
+          "whole": {
+            "accepted": true,
+            "reason": null,
+            "samples": 400,
+            "unique_phases": 334,
+            "max_gap_rad": 0.025132741228720334,
+            "interpolation_bound_factor": 5.263789013913909e-05,
+            "phase_dc_vector": [
+              0.20000000000000007,
+              -0.10000000000000002
+            ],
+            "phase_dc_norm": 0.22360679774997905,
+            "paired_even_rms": 0.22360679774997888,
+            "paired_odd_rms": 0.7378938872548438
+          },
+          "early": {
+            "accepted": false,
+            "reason": "insufficient_phase_coverage",
+            "samples": 200,
+            "unique_phases": 200,
+            "max_gap_rad": 1.2817698026646358,
+            "interpolation_bound_factor": 0.02797177481994077,
+            "phase_dc_vector": null,
+            "phase_dc_norm": null,
+            "paired_even_rms": null,
+            "paired_odd_rms": null
+          },
+          "late": {
+            "accepted": false,
+            "reason": "insufficient_phase_coverage",
+            "samples": 200,
+            "unique_phases": 200,
+            "max_gap_rad": 1.281769802664634,
+            "interpolation_bound_factor": 0.027971774819940627,
+            "phase_dc_vector": null,
+            "phase_dc_norm": null,
+            "paired_even_rms": null,
+            "paired_odd_rms": null
+          },
+          "discrepancy": null,
+          "tolerance": null,
+          "guarded_accepted": false
+        },
+        {
+          "span_s": 0.5,
+          "whole": {
+            "accepted": true,
+            "reason": null,
+            "samples": 500,
+            "unique_phases": 395,
+            "max_gap_rad": 0.025132741228718558,
+            "interpolation_bound_factor": 5.263789013913653e-05,
+            "phase_dc_vector": [
+              0.2000000000000001,
+              -0.10000000000000002
+            ],
+            "phase_dc_norm": 0.22360679774997905,
+            "paired_even_rms": 0.22360679774997877,
+            "paired_odd_rms": 0.737893887254844
+          },
+          "early": {
+            "accepted": true,
+            "reason": null,
+            "samples": 250,
+            "unique_phases": 250,
+            "max_gap_rad": 0.025132741228718558,
+            "interpolation_bound_factor": 5.263789013914324e-05,
+            "phase_dc_vector": [
+              0.2000000000000001,
+              -0.09999999999999996
+            ],
+            "phase_dc_norm": 0.22360679774997905,
+            "paired_even_rms": 0.22360679774997894,
+            "paired_odd_rms": 0.7378938872548438
+          },
+          "late": {
+            "accepted": true,
+            "reason": null,
+            "samples": 250,
+            "unique_phases": 250,
+            "max_gap_rad": 0.025132741228720334,
+            "interpolation_bound_factor": 5.263789013914324e-05,
+            "phase_dc_vector": [
+              0.19999999999999987,
+              -0.09999999999999995
+            ],
+            "phase_dc_norm": 0.22360679774997883,
+            "paired_even_rms": 0.2236067977499789,
+            "paired_odd_rms": 0.737893887254844
+          },
+          "discrepancy": 2.2247786310271853e-16,
+          "tolerance": 0.2723606797749979,
+          "guarded_accepted": true
+        },
+        {
+          "span_s": 0.6,
+          "whole": {
+            "accepted": true,
+            "reason": null,
+            "samples": 600,
+            "unique_phases": 444,
+            "max_gap_rad": 0.025132741228718558,
+            "interpolation_bound_factor": 5.2637890139135806e-05,
+            "phase_dc_vector": [
+              0.20000000000000007,
+              -0.1
+            ],
+            "phase_dc_norm": 0.22360679774997905,
+            "paired_even_rms": 0.2236067977499788,
+            "paired_odd_rms": 0.7378938872548438
+          },
+          "early": {
+            "accepted": true,
+            "reason": null,
+            "samples": 300,
+            "unique_phases": 277,
+            "max_gap_rad": 0.025132741228718558,
+            "interpolation_bound_factor": 5.26378901391425e-05,
+            "phase_dc_vector": [
+              0.20000000000000004,
+              -0.09999999999999995
+            ],
+            "phase_dc_norm": 0.22360679774997896,
+            "paired_even_rms": 0.22360679774997883,
+            "paired_odd_rms": 0.7378938872548438
+          },
+          "late": {
+            "accepted": true,
+            "reason": null,
+            "samples": 300,
+            "unique_phases": 275,
+            "max_gap_rad": 0.025132741228720334,
+            "interpolation_bound_factor": 5.2637890139142135e-05,
+            "phase_dc_vector": [
+              0.19999999999999987,
+              -0.09999999999999995
+            ],
+            "phase_dc_norm": 0.22360679774997883,
+            "paired_even_rms": 0.22360679774997888,
+            "paired_odd_rms": 0.737893887254844
+          },
+          "discrepancy": 1.6653345369377348e-16,
+          "tolerance": 0.2723606797749979,
+          "guarded_accepted": true
+        }
+      ],
+      "available_at_s": 0.8003,
+      "evaluation_end_s": 0.8
+    },
+    "step": {
+      "arms": {
+        "geometry": {
+          "accepted": true,
+          "reason": null,
+          "score": 1.104536101718725,
+          "span_s": 0.3,
+          "oldest_age_s": 0.3003,
+          "phase_dc_vector": [
+            1.0999999999999988,
+            -0.09999999999999995
+          ],
+          "discrepancy": null,
+          "tolerance": null,
+          "temporal_certified": false
+        },
+        "guarded": {
+          "accepted": false,
+          "reason": "insufficient_half_phase_coverage_or_temporal_disagreement",
+          "score": null,
+          "span_s": null,
+          "oldest_age_s": null,
+          "phase_dc_vector": null,
+          "discrepancy": null,
+          "tolerance": null,
+          "temporal_certified": false
+        }
+      },
+      "attempts": [
+        {
+          "span_s": 0.1,
+          "whole": {
+            "accepted": false,
+            "reason": "insufficient_phase_coverage",
+            "samples": 100,
+            "unique_phases": 100,
+            "max_gap_rad": 3.7950439255364685,
+            "interpolation_bound_factor": 0.724939550574308,
+            "phase_dc_vector": null,
+            "phase_dc_norm": null,
+            "paired_even_rms": null,
+            "paired_odd_rms": null
+          },
+          "early": null,
+          "late": null,
+          "discrepancy": null,
+          "tolerance": null,
+          "guarded_accepted": false
+        },
+        {
+          "span_s": 0.2,
+          "whole": {
+            "accepted": false,
+            "reason": "insufficient_phase_coverage",
+            "samples": 200,
+            "unique_phases": 200,
+            "max_gap_rad": 1.281769802664634,
+            "interpolation_bound_factor": 0.027971774819940627,
+            "phase_dc_vector": null,
+            "phase_dc_norm": null,
+            "paired_even_rms": null,
+            "paired_odd_rms": null
+          },
+          "early": null,
+          "late": null,
+          "discrepancy": null,
+          "tolerance": null,
+          "guarded_accepted": false
+        },
+        {
+          "span_s": 0.3,
+          "whole": {
+            "accepted": true,
+            "reason": null,
+            "samples": 300,
+            "unique_phases": 275,
+            "max_gap_rad": 0.025132741228720334,
+            "interpolation_bound_factor": 5.2637890139142135e-05,
+            "phase_dc_vector": [
+              1.0999999999999988,
+              -0.09999999999999995
+            ],
+            "phase_dc_norm": 1.104536101718725,
+            "paired_even_rms": 1.113882584103452,
+            "paired_odd_rms": 0.7768287618804532
+          },
+          "early": {
+            "accepted": false,
+            "reason": "insufficient_phase_coverage",
+            "samples": 150,
+            "unique_phases": 150,
+            "max_gap_rad": 2.5384068641005513,
+            "interpolation_bound_factor": 0.21696285557552022,
+            "phase_dc_vector": null,
+            "phase_dc_norm": null,
+            "paired_even_rms": null,
+            "paired_odd_rms": null
+          },
+          "late": {
+            "accepted": false,
+            "reason": "insufficient_phase_coverage",
+            "samples": 150,
+            "unique_phases": 150,
+            "max_gap_rad": 2.5384068641005513,
+            "interpolation_bound_factor": 0.2169628555755202,
+            "phase_dc_vector": null,
+            "phase_dc_norm": null,
+            "paired_even_rms": null,
+            "paired_odd_rms": null
+          },
+          "discrepancy": null,
+          "tolerance": null,
+          "guarded_accepted": false
+        },
+        {
+          "span_s": 0.4,
+          "whole": {
+            "accepted": true,
+            "reason": null,
+            "samples": 400,
+            "unique_phases": 334,
+            "max_gap_rad": 0.025132741228720334,
+            "interpolation_bound_factor": 5.263789013913909e-05,
+            "phase_dc_vector": [
+              0.899999999999996,
+              -0.10000000000000002
+            ],
+            "phase_dc_norm": 0.9055385138137377,
+            "paired_even_rms": 0.9184346113995698,
+            "paired_odd_rms": 0.7462875404998758
+          },
+          "early": {
+            "accepted": false,
+            "reason": "insufficient_phase_coverage",
+            "samples": 200,
+            "unique_phases": 200,
+            "max_gap_rad": 1.2817698026646358,
+            "interpolation_bound_factor": 0.02797177481994077,
+            "phase_dc_vector": null,
+            "phase_dc_norm": null,
+            "paired_even_rms": null,
+            "paired_odd_rms": null
+          },
+          "late": {
+            "accepted": false,
+            "reason": "insufficient_phase_coverage",
+            "samples": 200,
+            "unique_phases": 200,
+            "max_gap_rad": 1.281769802664634,
+            "interpolation_bound_factor": 0.027971774819940627,
+            "phase_dc_vector": null,
+            "phase_dc_norm": null,
+            "paired_even_rms": null,
+            "paired_odd_rms": null
+          },
+          "discrepancy": null,
+          "tolerance": null,
+          "guarded_accepted": false
+        },
+        {
+          "span_s": 0.5,
+          "whole": {
+            "accepted": true,
+            "reason": null,
+            "samples": 500,
+            "unique_phases": 395,
+            "max_gap_rad": 0.025132741228718558,
+            "interpolation_bound_factor": 5.263789013913653e-05,
+            "phase_dc_vector": [
+              0.6999999999999955,
+              -0.10000000000000002
+            ],
+            "phase_dc_norm": 0.7071067811865431,
+            "paired_even_rms": 0.7570624987578546,
+            "paired_odd_rms": 0.728203944267197
+          },
+          "early": {
+            "accepted": true,
+            "reason": null,
+            "samples": 250,
+            "unique_phases": 250,
+            "max_gap_rad": 0.025132741228718558,
+            "interpolation_bound_factor": 5.263789013914324e-05,
+            "phase_dc_vector": [
+              0.2000000000000001,
+              -0.09999999999999996
+            ],
+            "phase_dc_norm": 0.22360679774997905,
+            "paired_even_rms": 0.22360679774997894,
+            "paired_odd_rms": 0.7378938872548438
+          },
+          "late": {
+            "accepted": true,
+            "reason": null,
+            "samples": 250,
+            "unique_phases": 250,
+            "max_gap_rad": 0.025132741228720334,
+            "interpolation_bound_factor": 5.263789013914324e-05,
+            "phase_dc_vector": [
+              1.2000000000000004,
+              -0.09999999999999995
+            ],
+            "phase_dc_norm": 1.20415945787923,
+            "paired_even_rms": 1.2041594578792294,
+            "paired_odd_rms": 0.737893887254844
+          },
+          "discrepancy": 1.0000000000000002,
+          "tolerance": 0.37041594578792303,
+          "guarded_accepted": false
+        },
+        {
+          "span_s": 0.6,
+          "whole": {
+            "accepted": true,
+            "reason": null,
+            "samples": 600,
+            "unique_phases": 444,
+            "max_gap_rad": 0.025132741228718558,
+            "interpolation_bound_factor": 5.2637890139135806e-05,
+            "phase_dc_vector": [
+              0.6593333333333282,
+              -0.1
+            ],
+            "phase_dc_norm": 0.6668736345398862,
+            "paired_even_rms": 0.7190484457097078,
+            "paired_odd_rms": 0.7283480311681383
+          },
+          "early": {
+            "accepted": true,
+            "reason": null,
+            "samples": 300,
+            "unique_phases": 277,
+            "max_gap_rad": 0.025132741228718558,
+            "interpolation_bound_factor": 5.26378901391425e-05,
+            "phase_dc_vector": [
+              0.20000000000000004,
+              -0.09999999999999995
+            ],
+            "phase_dc_norm": 0.22360679774997896,
+            "paired_even_rms": 0.22360679774997883,
+            "paired_odd_rms": 0.7378938872548438
+          },
+          "late": {
+            "accepted": true,
+            "reason": null,
+            "samples": 300,
+            "unique_phases": 275,
+            "max_gap_rad": 0.025132741228720334,
+            "interpolation_bound_factor": 5.2637890139142135e-05,
+            "phase_dc_vector": [
+              1.0999999999999988,
+              -0.09999999999999995
+            ],
+            "phase_dc_norm": 1.104536101718725,
+            "paired_even_rms": 1.113882584103452,
+            "paired_odd_rms": 0.7768287618804532
+          },
+          "discrepancy": 0.8999999999999987,
+          "tolerance": 0.3604536101718725,
+          "guarded_accepted": false
+        }
+      ],
+      "available_at_s": 0.8003,
+      "evaluation_end_s": 0.8
+    },
+    "temporal_alias": {
+      "arms": {
+        "geometry": {
+          "accepted": true,
+          "reason": null,
+          "score": 0.5,
+          "span_s": 0.3,
+          "oldest_age_s": 0.3003,
+          "phase_dc_vector": [
+            0.5,
+            0.0
+          ],
+          "discrepancy": null,
+          "tolerance": null,
+          "temporal_certified": false
+        },
+        "guarded": {
+          "accepted": true,
+          "reason": null,
+          "score": 0.49999999999999994,
+          "span_s": 0.5,
+          "oldest_age_s": 0.5003000000000001,
+          "phase_dc_vector": [
+            0.49999999999999994,
+            0.0
+          ],
+          "discrepancy": 2.7755575615628914e-16,
+          "tolerance": 0.3,
+          "temporal_certified": false
+        }
+      },
+      "attempts": [
+        {
+          "span_s": 0.1,
+          "whole": {
+            "accepted": false,
+            "reason": "insufficient_phase_coverage",
+            "samples": 100,
+            "unique_phases": 100,
+            "max_gap_rad": 3.7950439255364685,
+            "interpolation_bound_factor": 0.724939550574308,
+            "phase_dc_vector": null,
+            "phase_dc_norm": null,
+            "paired_even_rms": null,
+            "paired_odd_rms": null
+          },
+          "early": null,
+          "late": null,
+          "discrepancy": null,
+          "tolerance": null,
+          "guarded_accepted": false
+        },
+        {
+          "span_s": 0.2,
+          "whole": {
+            "accepted": false,
+            "reason": "insufficient_phase_coverage",
+            "samples": 200,
+            "unique_phases": 200,
+            "max_gap_rad": 1.281769802664634,
+            "interpolation_bound_factor": 0.027971774819940627,
+            "phase_dc_vector": null,
+            "phase_dc_norm": null,
+            "paired_even_rms": null,
+            "paired_odd_rms": null
+          },
+          "early": null,
+          "late": null,
+          "discrepancy": null,
+          "tolerance": null,
+          "guarded_accepted": false
+        },
+        {
+          "span_s": 0.3,
+          "whole": {
+            "accepted": true,
+            "reason": null,
+            "samples": 300,
+            "unique_phases": 275,
+            "max_gap_rad": 0.025132741228720334,
+            "interpolation_bound_factor": 5.2637890139142135e-05,
+            "phase_dc_vector": [
+              0.5,
+              0.0
+            ],
+            "phase_dc_norm": 0.5,
+            "paired_even_rms": 0.6123309903944882,
+            "paired_odd_rms": 1.3622612225613684e-16
+          },
+          "early": {
+            "accepted": false,
+            "reason": "insufficient_phase_coverage",
+            "samples": 150,
+            "unique_phases": 150,
+            "max_gap_rad": 2.5384068641005513,
+            "interpolation_bound_factor": 0.21696285557552022,
+            "phase_dc_vector": null,
+            "phase_dc_norm": null,
+            "paired_even_rms": null,
+            "paired_odd_rms": null
+          },
+          "late": {
+            "accepted": false,
+            "reason": "insufficient_phase_coverage",
+            "samples": 150,
+            "unique_phases": 150,
+            "max_gap_rad": 2.5384068641005513,
+            "interpolation_bound_factor": 0.2169628555755202,
+            "phase_dc_vector": null,
+            "phase_dc_norm": null,
+            "paired_even_rms": null,
+            "paired_odd_rms": null
+          },
+          "discrepancy": null,
+          "tolerance": null,
+          "guarded_accepted": false
+        },
+        {
+          "span_s": 0.4,
+          "whole": {
+            "accepted": true,
+            "reason": null,
+            "samples": 400,
+            "unique_phases": 334,
+            "max_gap_rad": 0.025132741228720334,
+            "interpolation_bound_factor": 5.263789013913909e-05,
+            "phase_dc_vector": [
+              0.49999999999999994,
+              0.0
+            ],
+            "phase_dc_norm": 0.49999999999999994,
+            "paired_even_rms": 0.6123309903944882,
+            "paired_odd_rms": 1.0107365876837489e-16
+          },
+          "early": {
+            "accepted": false,
+            "reason": "insufficient_phase_coverage",
+            "samples": 200,
+            "unique_phases": 200,
+            "max_gap_rad": 1.2817698026646358,
+            "interpolation_bound_factor": 0.02797177481994077,
+            "phase_dc_vector": null,
+            "phase_dc_norm": null,
+            "paired_even_rms": null,
+            "paired_odd_rms": null
+          },
+          "late": {
+            "accepted": false,
+            "reason": "insufficient_phase_coverage",
+            "samples": 200,
+            "unique_phases": 200,
+            "max_gap_rad": 1.281769802664634,
+            "interpolation_bound_factor": 0.027971774819940627,
+            "phase_dc_vector": null,
+            "phase_dc_norm": null,
+            "paired_even_rms": null,
+            "paired_odd_rms": null
+          },
+          "discrepancy": null,
+          "tolerance": null,
+          "guarded_accepted": false
+        },
+        {
+          "span_s": 0.5,
+          "whole": {
+            "accepted": true,
+            "reason": null,
+            "samples": 500,
+            "unique_phases": 395,
+            "max_gap_rad": 0.025132741228718558,
+            "interpolation_bound_factor": 5.263789013913653e-05,
+            "phase_dc_vector": [
+              0.5,
+              0.0
+            ],
+            "phase_dc_norm": 0.5,
+            "paired_even_rms": 0.6123309903944882,
+            "paired_odd_rms": 1.122918568459267e-16
+          },
+          "early": {
+            "accepted": true,
+            "reason": null,
+            "samples": 250,
+            "unique_phases": 250,
+            "max_gap_rad": 0.025132741228718558,
+            "interpolation_bound_factor": 5.263789013914324e-05,
+            "phase_dc_vector": [
+              0.49999999999999967,
+              0.0
+            ],
+            "phase_dc_norm": 0.49999999999999967,
+            "paired_even_rms": 0.6123309903944882,
+            "paired_odd_rms": 1.0576677749408737e-16
+          },
+          "late": {
+            "accepted": true,
+            "reason": null,
+            "samples": 250,
+            "unique_phases": 250,
+            "max_gap_rad": 0.025132741228720334,
+            "interpolation_bound_factor": 5.263789013914324e-05,
+            "phase_dc_vector": [
+              0.49999999999999994,
+              0.0
+            ],
+            "phase_dc_norm": 0.49999999999999994,
+            "paired_even_rms": 0.6123309903944882,
+            "paired_odd_rms": 1.2667210722625137e-16
+          },
+          "discrepancy": 2.7755575615628914e-16,
+          "tolerance": 0.3,
+          "guarded_accepted": true
+        },
+        {
+          "span_s": 0.6,
+          "whole": {
+            "accepted": true,
+            "reason": null,
+            "samples": 600,
+            "unique_phases": 444,
+            "max_gap_rad": 0.025132741228718558,
+            "interpolation_bound_factor": 5.2637890139135806e-05,
+            "phase_dc_vector": [
+              0.49999999999999994,
+              0.0
+            ],
+            "phase_dc_norm": 0.49999999999999994,
+            "paired_even_rms": 0.6123309903944882,
+            "paired_odd_rms": 1.1392364849573735e-16
+          },
+          "early": {
+            "accepted": true,
+            "reason": null,
+            "samples": 300,
+            "unique_phases": 277,
+            "max_gap_rad": 0.025132741228718558,
+            "interpolation_bound_factor": 5.26378901391425e-05,
+            "phase_dc_vector": [
+              0.4999999999999997,
+              0.0
+            ],
+            "phase_dc_norm": 0.4999999999999997,
+            "paired_even_rms": 0.6123309903944882,
+            "paired_odd_rms": 1.221068211879764e-16
+          },
+          "late": {
+            "accepted": true,
+            "reason": null,
+            "samples": 300,
+            "unique_phases": 275,
+            "max_gap_rad": 0.025132741228720334,
+            "interpolation_bound_factor": 5.2637890139142135e-05,
+            "phase_dc_vector": [
+              0.5,
+              0.0
+            ],
+            "phase_dc_norm": 0.5,
+            "paired_even_rms": 0.6123309903944882,
+            "paired_odd_rms": 1.3622612225613684e-16
+          },
+          "discrepancy": 2.7755575615628914e-16,
+          "tolerance": 0.3,
+          "guarded_accepted": true
+        }
+      ],
+      "available_at_s": 0.8003,
+      "evaluation_end_s": 0.8
+    },
+    "constant_phase": {
+      "arms": {
+        "geometry": {
+          "accepted": false,
+          "reason": "insufficient_phase_coverage",
+          "score": null,
+          "span_s": null,
+          "oldest_age_s": null,
+          "phase_dc_vector": null,
+          "discrepancy": null,
+          "tolerance": null,
+          "temporal_certified": false
+        },
+        "guarded": {
+          "accepted": false,
+          "reason": "insufficient_phase_coverage",
+          "score": null,
+          "span_s": null,
+          "oldest_age_s": null,
+          "phase_dc_vector": null,
+          "discrepancy": null,
+          "tolerance": null,
+          "temporal_certified": false
+        }
+      },
+      "attempts": [
+        {
+          "span_s": 0.1,
+          "whole": {
+            "accepted": false,
+            "reason": "insufficient_phase_coverage",
+            "samples": 100,
+            "unique_phases": 1,
+            "max_gap_rad": 6.283185307179586,
+            "interpolation_bound_factor": 3.2898681336964524,
+            "phase_dc_vector": null,
+            "phase_dc_norm": null,
+            "paired_even_rms": null,
+            "paired_odd_rms": null
+          },
+          "early": null,
+          "late": null,
+          "discrepancy": null,
+          "tolerance": null,
+          "guarded_accepted": false
+        },
+        {
+          "span_s": 0.2,
+          "whole": {
+            "accepted": false,
+            "reason": "insufficient_phase_coverage",
+            "samples": 200,
+            "unique_phases": 1,
+            "max_gap_rad": 6.283185307179586,
+            "interpolation_bound_factor": 3.2898681336964524,
+            "phase_dc_vector": null,
+            "phase_dc_norm": null,
+            "paired_even_rms": null,
+            "paired_odd_rms": null
+          },
+          "early": null,
+          "late": null,
+          "discrepancy": null,
+          "tolerance": null,
+          "guarded_accepted": false
+        },
+        {
+          "span_s": 0.3,
+          "whole": {
+            "accepted": false,
+            "reason": "insufficient_phase_coverage",
+            "samples": 300,
+            "unique_phases": 1,
+            "max_gap_rad": 6.283185307179586,
+            "interpolation_bound_factor": 3.2898681336964524,
+            "phase_dc_vector": null,
+            "phase_dc_norm": null,
+            "paired_even_rms": null,
+            "paired_odd_rms": null
+          },
+          "early": null,
+          "late": null,
+          "discrepancy": null,
+          "tolerance": null,
+          "guarded_accepted": false
+        },
+        {
+          "span_s": 0.4,
+          "whole": {
+            "accepted": false,
+            "reason": "insufficient_phase_coverage",
+            "samples": 400,
+            "unique_phases": 1,
+            "max_gap_rad": 6.283185307179586,
+            "interpolation_bound_factor": 3.2898681336964524,
+            "phase_dc_vector": null,
+            "phase_dc_norm": null,
+            "paired_even_rms": null,
+            "paired_odd_rms": null
+          },
+          "early": null,
+          "late": null,
+          "discrepancy": null,
+          "tolerance": null,
+          "guarded_accepted": false
+        },
+        {
+          "span_s": 0.5,
+          "whole": {
+            "accepted": false,
+            "reason": "insufficient_phase_coverage",
+            "samples": 500,
+            "unique_phases": 1,
+            "max_gap_rad": 6.283185307179586,
+            "interpolation_bound_factor": 3.2898681336964524,
+            "phase_dc_vector": null,
+            "phase_dc_norm": null,
+            "paired_even_rms": null,
+            "paired_odd_rms": null
+          },
+          "early": null,
+          "late": null,
+          "discrepancy": null,
+          "tolerance": null,
+          "guarded_accepted": false
+        },
+        {
+          "span_s": 0.6,
+          "whole": {
+            "accepted": false,
+            "reason": "insufficient_phase_coverage",
+            "samples": 600,
+            "unique_phases": 1,
+            "max_gap_rad": 6.283185307179586,
+            "interpolation_bound_factor": 3.2898681336964524,
+            "phase_dc_vector": null,
+            "phase_dc_norm": null,
+            "paired_even_rms": null,
+            "paired_odd_rms": null
+          },
+          "early": null,
+          "late": null,
+          "discrepancy": null,
+          "tolerance": null,
+          "guarded_accepted": false
+        }
+      ],
+      "available_at_s": 0.8003,
+      "evaluation_end_s": 0.8
+    }
+  },
+  "fixed_100ms_stable": {
+    "accepted": false,
+    "reason": "insufficient_phase_coverage",
+    "samples": 100,
+    "unique_phases": 100,
+    "max_gap_rad": 3.7950439255364685,
+    "interpolation_bound_factor": 0.724939550574308,
+    "phase_dc_vector": null,
+    "phase_dc_norm": null,
+    "paired_even_rms": null,
+    "paired_odd_rms": null
+  },
+  "stable_vector_errors": {
+    "geometry": 1.4946834900704541e-16,
+    "guarded": 1.4946834900704541e-16
+  },
+  "temporal_alias_hypothesis_phase_dc": [
+    0.5,
+    0.0
+  ],
+  "temporal_alias_instantaneous_odd_phase_dc": [
+    0.0,
+    0.0
+  ],
+  "prerequisites_passed": true,
+  "temporal_certification_claim": false
+}

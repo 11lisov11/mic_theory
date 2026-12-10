@@ -1,0 +1,11 @@
+{
+  "verified_source_count": 83,
+  "changed_sources": [],
+  "tracked_dirty_count": 64,
+  "tracked_status_sha256": "794d71203b01a764b624a7f67b4bdbc4e32da4cf5fe581d31c92e4bcfc2bf0c5",
+  "tracked_status_unchanged": true,
+  "versioned_guard_sources": {
+    "control/roundoff_isotropic_current_projection.py": "0688a0aa2125d047298decfabe6805fe868fded18d2e4d5b0924cee096a1f504",
+    "tests/test_roundoff_isotropic_current_projection.py": "effcddf05490e41fed22e78a078e7daa644eb6349a4920c9ed3151ccec9c973e"
+  }
+}

@@ -1,0 +1,26 @@
+{
+  "phase_density": "(1+0.6*cos(3*phi))/(2*pi)",
+  "residual": "[cos(3*phi),0]",
+  "uniform_phase_mean": [
+    0.0,
+    0.0
+  ],
+  "continuous_time_weighted_intercept": 0.3,
+  "exact_antipodal_defect": 2.220446049250313e-15,
+  "accepted_window": {
+    "start_s": 0.0,
+    "end_s": 0.1,
+    "available_at_s": 0.1,
+    "samples": 100,
+    "accepted": true,
+    "reason": null,
+    "phase_bins": 12,
+    "design_condition": 1.414213590784259,
+    "even_norm": 0.29999990553893635,
+    "odd_rms": 4.321777412049112e-07,
+    "even_fraction": 0.9999999999979247,
+    "unexplained_rms": 0.6403124687233983
+  },
+  "interpretation": "fit intercept is NOT necessarily the antipodal-even physical component",
+  "derived_source_sha256": "d50f1f5b599d5abeb0ca5a4920b2b6c7458f56828259b7f71753dacd9a540fbd"
+}

@@ -1,0 +1,726 @@
+{
+  "seed": 108200,
+  "seed_already_consumed": true,
+  "fresh_pilot_seeds_opened": false,
+  "rows": [
+    {
+      "case": "nominal",
+      "max_step_s": 2.5e-05,
+      "row": {
+        "seed": 108200,
+        "scenario": "nominal",
+        "profile": "normal",
+        "arm": "boundary_motor",
+        "true_family": "nominal",
+        "classification": "uncertain",
+        "final_decision": {
+          "label": "uncertain",
+          "reason": "weak_family_evidence",
+          "family_weights": [
+            0.2617665863553361,
+            0.2340918514079929,
+            0.2608801612274665,
+            0.24326140100920451
+          ],
+          "best_model": "nominal"
+        },
+        "vote_counts": {
+          "nominal": 0,
+          "motor": 0,
+          "inverter": 0,
+          "mixed": 0,
+          "uncertain": 21
+        },
+        "failure": null,
+        "completed_steps": 12000,
+        "expected_steps": 12000,
+        "tracking_mae_rad_s": 0.6993429194744438,
+        "observer_mae_rad_s": [
+          0.16289280283161692,
+          0.23788037159161676,
+          0.16322039724653195,
+          0.16302970515589793,
+          0.16299851559757023,
+          0.21662648197401937,
+          0.22002684425610305,
+          0.23660267852676872
+        ],
+        "peak_current_a": 0.983065458366258,
+        "criterion_violated": false,
+        "stator_copper_j": 7.623310769134538,
+        "received_conversions": 23758,
+        "missed_fraction": 0.010083333333333333,
+        "measured_current_rmse_a": 0.017906593811149292,
+        "mean_adc_time_us": 1.2000000000000004,
+        "model_prediction_rmse_a": [
+          0.018758736471653596,
+          0.01875958732062644,
+          0.01876008894315386,
+          0.01875858974340453,
+          0.01875870671579862,
+          0.01876260373991979,
+          0.018759977032605783,
+          0.01875965815449546
+        ],
+        "model_mean_nll": [
+          -5.944484214193645,
+          -5.944134461360769,
+          -5.944303503680112,
+          -5.944491529873243,
+          -5.944484309235959,
+          -5.943764691200396,
+          -5.944087381294575,
+          -5.94412309235086
+        ],
+        "bound_hits": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "selected_fraction": 0.0,
+        "controller_switches": 0,
+        "tape_sha256": "92935af44d18c6bae685c7d5862dab56a9fc5d444e76cdaac10d524bf9e469d3",
+        "runtime_s": 82.11471500000334
+      }
+    },
+    {
+      "case": "nominal",
+      "max_step_s": 1.25e-05,
+      "row": {
+        "seed": 108200,
+        "scenario": "nominal",
+        "profile": "normal",
+        "arm": "boundary_motor",
+        "true_family": "nominal",
+        "classification": "uncertain",
+        "final_decision": {
+          "label": "uncertain",
+          "reason": "weak_family_evidence",
+          "family_weights": [
+            0.3099068706215265,
+            0.1965356673952939,
+            0.308848877730594,
+            0.1847085842525856
+          ],
+          "best_model": "nominal"
+        },
+        "vote_counts": {
+          "nominal": 0,
+          "motor": 0,
+          "inverter": 0,
+          "mixed": 0,
+          "uncertain": 21
+        },
+        "failure": null,
+        "completed_steps": 12000,
+        "expected_steps": 12000,
+        "tracking_mae_rad_s": 0.6146641046548285,
+        "observer_mae_rad_s": [
+          0.17042062382681103,
+          0.18306210260675387,
+          0.16986626872551272,
+          0.17103931802994976,
+          0.17086064834392053,
+          0.17934425642316384,
+          0.20331949727514173,
+          0.1839210096331273
+        ],
+        "peak_current_a": 0.9825160532367927,
+        "criterion_violated": false,
+        "stator_copper_j": 7.681000972190598,
+        "received_conversions": 23758,
+        "missed_fraction": 0.010083333333333333,
+        "measured_current_rmse_a": 0.018041764429768268,
+        "mean_adc_time_us": 1.2000000000000004,
+        "model_prediction_rmse_a": [
+          0.018830265477335066,
+          0.0188350786209623,
+          0.018831192520731704,
+          0.018830213285228027,
+          0.01883017127080067,
+          0.018849648201498998,
+          0.018834863882218007,
+          0.018835139758556694
+        ],
+        "model_mean_nll": [
+          -5.94804585976653,
+          -5.947349537346282,
+          -5.947881095982813,
+          -5.948076594431588,
+          -5.948055623369099,
+          -5.944588204198431,
+          -5.947417163800536,
+          -5.947338205038119
+        ],
+        "bound_hits": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "selected_fraction": 0.0,
+        "controller_switches": 0,
+        "tape_sha256": "98133924f6511d62875ced044fa74559e6aa0dbeb725d0f34676fcefc1c3c6e6",
+        "runtime_s": 75.10473969999293
+      }
+    },
+    {
+      "case": "motor_Rs",
+      "max_step_s": 2.5e-05,
+      "row": {
+        "seed": 108200,
+        "scenario": "motor_Rs",
+        "profile": "normal",
+        "arm": "boundary_motor",
+        "true_family": "motor",
+        "classification": "uncertain",
+        "final_decision": {
+          "label": "uncertain",
+          "reason": "weak_family_evidence",
+          "family_weights": [
+            1.0290760750569926e-54,
+            0.39411500772073055,
+            0.22803061177862236,
+            0.3778543805006471
+          ],
+          "best_model": "motor"
+        },
+        "vote_counts": {
+          "nominal": 0,
+          "motor": 0,
+          "inverter": 0,
+          "mixed": 0,
+          "uncertain": 21
+        },
+        "failure": null,
+        "completed_steps": 12000,
+        "expected_steps": 12000,
+        "tracking_mae_rad_s": 0.7548363818487831,
+        "observer_mae_rad_s": [
+          0.6142831006173666,
+          0.29712120117918933,
+          1.7237660739024583,
+          0.3922640029417389,
+          0.18614730809389748,
+          0.1914431941724717,
+          0.22318005076515185,
+          0.24448090534384762
+        ],
+        "peak_current_a": 0.971311386143587,
+        "criterion_violated": false,
+        "stator_copper_j": 10.094089906937532,
+        "received_conversions": 23758,
+        "missed_fraction": 0.010083333333333333,
+        "measured_current_rmse_a": 0.017928928521242768,
+        "mean_adc_time_us": 1.2000000000000004,
+        "model_prediction_rmse_a": [
+          0.020161276083299123,
+          0.018728667536262282,
+          0.029229845968923893,
+          0.02066461572280602,
+          0.018727762054968462,
+          0.01873155583231092,
+          0.018728651267405187,
+          0.01872832609219151
+        ],
+        "model_mean_nll": [
+          -5.764708358175164,
+          -5.950785551524662,
+          -3.875816744654889,
+          -5.6709638650582,
+          -5.951432662084582,
+          -5.9505961886722085,
+          -5.95087240711603,
+          -5.950831257784725
+        ],
+        "bound_hits": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0,
+          0
+        ],
+        "selected_fraction": 0.0,
+        "controller_switches": 0,
+        "tape_sha256": "b23627bb18652efbd3b6ba97dd06d82ed77e96c8706367d6cb3a6395a2018851",
+        "runtime_s": 115.62504090000584
+      }
+    },
+    {
+      "case": "motor_Rs",
+      "max_step_s": 1.25e-05,
+      "row": {
+        "seed": 108200,
+        "scenario": "motor_Rs",
+        "profile": "normal",
+        "arm": "boundary_motor",
+        "true_family": "motor",
+        "classification": "uncertain",
+        "final_decision": {
+          "label": "uncertain",
+          "reason": "weak_family_evidence",
+          "family_weights": [
+            2.4926616101184356e-55,
+            0.4282716830274537,
+            0.25974075602612967,
+            0.31198756094641655
+          ],
+          "best_model": "motor"
+        },
+        "vote_counts": {
+          "nominal": 0,
+          "motor": 0,
+          "inverter": 0,
+          "mixed": 0,
+          "uncertain": 21
+        },
+        "failure": null,
+        "completed_steps": 12000,
+        "expected_steps": 12000,
+        "tracking_mae_rad_s": 0.7165840217111613,
+        "observer_mae_rad_s": [
+          0.6327410194797441,
+          0.27882989050528956,
+          1.539881018754405,
+          0.3792844127462758,
+          0.18212681429915742,
+          0.7343146664667862,
+          0.214557449256891,
+          0.2160465445242142
+        ],
+        "peak_current_a": 0.9831064834012395,
+        "criterion_violated": false,
+        "stator_copper_j": 9.99984244710078,
+        "received_conversions": 23758,
+        "missed_fraction": 0.010083333333333333,
+        "measured_current_rmse_a": 0.018012797958490662,
+        "mean_adc_time_us": 1.2000000000000004,
+        "model_prediction_rmse_a": [
+          0.020350332591227063,
+          0.018885627896555197,
+          0.030296675234139373,
+          0.020742953915633,
+          0.018882986393608702,
+          0.01963819951618097,
+          0.018887955002179747,
+          0.018886891367915548
+        ],
+        "model_mean_nll": [
+          -5.754776771129332,
+          -5.940827310001518,
+          -3.9513422437315926,
+          -5.687294746101616,
+          -5.941531010425248,
+          -5.8256429222867725,
+          -5.940833692700487,
+          -5.940890786919394
+        ],
+        "bound_hits": [
+          0,
+          0,
+          0,
+          0,
+          0,
+          752,
+          0,
+          0
+        ],
+        "selected_fraction": 0.0,
+        "controller_switches": 0,
+        "tape_sha256": "61e29fbdc5b84036ab0f0d0a9d781486a0e13d27b207e4b598d95f189ede9d00",
+        "runtime_s": 108.62308109999867
+      }
+    },
+    {
+      "case": "inverter_phase",
+      "max_step_s": 2.5e-05,
+      "row": {
+        "seed": 108200,
+        "scenario": "inverter_phase",
+        "profile": "normal",
+        "arm": "boundary_motor",
+        "true_family": "inverter",
+        "classification": "uncertain",
+        "final_decision": {
+          "label": "uncertain",
+          "reason": "weak_family_evidence",
+          "family_weights": [
+            3.5641552738660885e-158,
+            3.7118111272330035e-80,
+            0.54400752044101,
+            0.45599247955898997
+          ],
+          "best_model": "inverter_phase"
+        },
+        "vote_counts": {
+          "nominal": 0,
+          "motor": 0,
+          "inverter": 0,
+          "mixed": 0,
+          "uncertain": 21
+        },
+        "failure": null,
+        "completed_steps": 12000,
+        "expected_steps": 12000,
+        "tracking_mae_rad_s": 1.0130870596574377,
+        "observer_mae_rad_s": [
+          0.8288912250901694,
+          0.900979844771328,
+          2.0171807272984696,
+          0.16358440868882054,
+          0.4612272321639475,
+          0.8830956315264743,
+          0.16502249537082375,
+          0.8725875077574385
+        ],
+        "peak_current_a": 1.6600899921252175,
+        "criterion_violated": true,
+        "stator_copper_j": 7.671147222068571,
+        "received_conversions": 23758,
+        "missed_fraction": 0.010083333333333333,
+        "measured_current_rmse_a": 0.017894161665271507,
+        "mean_adc_time_us": 1.2000000000000004,
+        "model_prediction_rmse_a": [
+          0.02344623263463086,
+          0.021691062379666868,
+          0.03627345432029564,
+          0.018693380899432684,
+          0.021481804051508433,
+          0.022935204988794942,
+          0.01869674146851455,
+          0.021531877963133564
+        ],
+        "model_mean_nll": [
+          -5.264247217355219,
+          -5.534858020611068,
+          -2.614316485620197,
+          -5.957792448185351,
+          -5.560517545010285,
+          -5.311931585301538,
+          -5.957133094044655,
+          -5.555507301390272
+        ],
+        "bound_hits": [
+          0,
+          49,
+          0,
+          0,
+          0,
+          10,
+          0,
+          164
+        ],
+        "selected_fraction": 0.0,
+        "controller_switches": 0,
+        "tape_sha256": "9b4fb593c92e502a037cdd6fda70c08af533a89a008bbcb7b67fde1339a268e0",
+        "runtime_s": 109.37006230000407
+      }
+    },
+    {
+      "case": "inverter_phase",
+      "max_step_s": 1.25e-05,
+      "row": {
+        "seed": 108200,
+        "scenario": "inverter_phase",
+        "profile": "normal",
+        "arm": "boundary_motor",
+        "true_family": "inverter",
+        "classification": "uncertain",
+        "final_decision": {
+          "label": "uncertain",
+          "reason": "weak_family_evidence",
+          "family_weights": [
+            3.7061145769450634e-177,
+            2.0363795711819722e-88,
+            0.5465992447841673,
+            0.45340075521583273
+          ],
+          "best_model": "inverter_phase"
+        },
+        "vote_counts": {
+          "nominal": 0,
+          "motor": 0,
+          "inverter": 0,
+          "mixed": 0,
+          "uncertain": 21
+        },
+        "failure": null,
+        "completed_steps": 12000,
+        "expected_steps": 12000,
+        "tracking_mae_rad_s": 0.7495128346752548,
+        "observer_mae_rad_s": [
+          0.8245106316360459,
+          0.4982941172444825,
+          2.067199936619014,
+          0.1767550084143063,
+          0.4652760256254893,
+          9.582759596461795,
+          0.17994124826003768,
+          0.49435998811587845
+        ],
+        "peak_current_a": 1.3070707692188863,
+        "criterion_violated": false,
+        "stator_copper_j": 8.006174340233363,
+        "received_conversions": 23758,
+        "missed_fraction": 0.010083333333333333,
+        "measured_current_rmse_a": 0.01792520842184637,
+        "mean_adc_time_us": 1.2000000000000004,
+        "model_prediction_rmse_a": [
+          0.02382878448852968,
+          0.021778327743780412,
+          0.03597257508870591,
+          0.018778195286842294,
+          0.021854700377185312,
+          0.19280889088645473,
+          0.018782549261225627,
+          0.021759101249758273
+        ],
+        "model_mean_nll": [
+          -5.208299065925681,
+          -5.512492598169243,
+          -2.5166135810408563,
+          -5.945550486173753,
+          -5.495302591893465,
+          140.04145538290368,
+          -5.944892354053605,
+          -5.513694655608627
+        ],
+        "bound_hits": [
+          0,
+          50,
+          0,
+          0,
+          0,
+          2433,
+          0,
+          32
+        ],
+        "selected_fraction": 0.0,
+        "controller_switches": 0,
+        "tape_sha256": "8cfe33676bf32cb3930d0cdcbeb732c1763bb4b1e6c40db3654b594b008a8931",
+        "runtime_s": 116.61910640000133
+      }
+    },
+    {
+      "case": "mixed",
+      "max_step_s": 2.5e-05,
+      "row": {
+        "seed": 108200,
+        "scenario": "mixed",
+        "profile": "normal",
+        "arm": "boundary_motor",
+        "true_family": "mixed",
+        "classification": "mixed",
+        "final_decision": {
+          "label": "mixed",
+          "reason": null,
+          "family_weights": [
+            0.0,
+            1.0168812041745733e-95,
+            0.0,
+            1.0
+          ],
+          "best_model": "mixed_phase"
+        },
+        "vote_counts": {
+          "nominal": 0,
+          "motor": 0,
+          "inverter": 0,
+          "mixed": 21,
+          "uncertain": 0
+        },
+        "failure": null,
+        "completed_steps": 12000,
+        "expected_steps": 12000,
+        "tracking_mae_rad_s": 0.6248444420894472,
+        "observer_mae_rad_s": [
+          10.372423581939465,
+          0.5612063909188835,
+          10.495883259567947,
+          10.590209977409808,
+          10.447088959475508,
+          1.5100363064389233,
+          0.17649795432295498,
+          0.6989473499686985
+        ],
+        "peak_current_a": 2.209268038726196,
+        "criterion_violated": true,
+        "stator_copper_j": 11.43971176865332,
+        "received_conversions": 23758,
+        "missed_fraction": 0.010083333333333333,
+        "measured_current_rmse_a": 0.017952293227648134,
+        "mean_adc_time_us": 1.2000000000000004,
+        "model_prediction_rmse_a": [
+          0.09270070133393245,
+          0.022457249313663642,
+          0.09368768347372121,
+          0.09128642471298468,
+          0.09213646623613624,
+          0.023503652196711723,
+          0.018806126671885443,
+          0.022718082120667626
+        ],
+        "model_mean_nll": [
+          22.243616065309496,
+          -5.420360003374141,
+          22.957630819121707,
+          21.42700592857816,
+          21.93053455774181,
+          -5.2418231541306595,
+          -5.945230613882998,
+          -5.378646703937685
+        ],
+        "bound_hits": [
+          0,
+          298,
+          0,
+          0,
+          0,
+          19,
+          0,
+          1285
+        ],
+        "selected_fraction": 0.0,
+        "controller_switches": 0,
+        "tape_sha256": "c509c644fe6a43892d5e63547e694980a02d881f73784feea51ae76eb4e7959a",
+        "runtime_s": 103.96111939998809
+      }
+    },
+    {
+      "case": "mixed",
+      "max_step_s": 1.25e-05,
+      "row": {
+        "seed": 108200,
+        "scenario": "mixed",
+        "profile": "normal",
+        "arm": "boundary_motor",
+        "true_family": "mixed",
+        "classification": "mixed",
+        "final_decision": {
+          "label": "mixed",
+          "reason": null,
+          "family_weights": [
+            0.0,
+            1.2501068703948804e-121,
+            0.0,
+            1.0
+          ],
+          "best_model": "mixed_phase"
+        },
+        "vote_counts": {
+          "nominal": 0,
+          "motor": 0,
+          "inverter": 0,
+          "mixed": 21,
+          "uncertain": 0
+        },
+        "failure": null,
+        "completed_steps": 12000,
+        "expected_steps": 12000,
+        "tracking_mae_rad_s": 0.7657874437026567,
+        "observer_mae_rad_s": [
+          10.288831269155875,
+          0.5822105097363441,
+          10.415180952846107,
+          10.230301936084956,
+          10.159077685521627,
+          0.6633918376559219,
+          0.18710352412163928,
+          0.5697629272358049
+        ],
+        "peak_current_a": 1.3494338772293895,
+        "criterion_violated": false,
+        "stator_copper_j": 11.063226913901664,
+        "received_conversions": 23758,
+        "missed_fraction": 0.010083333333333333,
+        "measured_current_rmse_a": 0.01810872559958695,
+        "mean_adc_time_us": 1.2000000000000004,
+        "model_prediction_rmse_a": [
+          0.0923123749224174,
+          0.022728305498378454,
+          0.09824123463789741,
+          0.09355665207662872,
+          0.09406373896256907,
+          0.022882466452629886,
+          0.018981924238637246,
+          0.02266933275346526
+        ],
+        "model_mean_nll": [
+          21.908213319340174,
+          -5.377752845828655,
+          26.32216181677315,
+          22.83020445279129,
+          23.13779721986421,
+          -5.3466228957214215,
+          -5.928406308296091,
+          -5.383046334216474
+        ],
+        "bound_hits": [
+          0,
+          43,
+          0,
+          0,
+          0,
+          0,
+          0,
+          16
+        ],
+        "selected_fraction": 0.0,
+        "controller_switches": 0,
+        "tape_sha256": "bcff455fe3d834554f337897508bafc6d317fb043584eb9547ef2e863122181d",
+        "runtime_s": 102.129471200009
+      }
+    }
+  ],
+  "comparison": [
+    {
+      "case": "nominal",
+      "relative_differences": {
+        "tracking_mae_rad_s": 0.13776437273357245,
+        "stator_copper_j": 0.007510766274464735,
+        "peak_current_a": 0.000559181834897633
+      },
+      "passed": false
+    },
+    {
+      "case": "motor_Rs",
+      "relative_differences": {
+        "tracking_mae_rad_s": 0.05338154212017923,
+        "stator_copper_j": 0.009424894475620057,
+        "peak_current_a": 0.011997781986794713
+      },
+      "passed": false
+    },
+    {
+      "case": "inverter_phase",
+      "relative_differences": {
+        "tracking_mae_rad_s": 0.35166072252302805,
+        "stator_copper_j": 0.04184609326843944,
+        "peak_current_a": 0.27008424579588575
+      },
+      "passed": false
+    },
+    {
+      "case": "mixed",
+      "relative_differences": {
+        "tracking_mae_rad_s": 0.18404976834268316,
+        "stator_copper_j": 0.03403029312167303,
+        "peak_current_a": 0.6371813958474111
+      },
+      "passed": false
+    }
+  ],
+  "passed": false
+}
