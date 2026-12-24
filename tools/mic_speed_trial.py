@@ -49,8 +49,13 @@ def plant_period(x,m,e,cmd,load,jitter,noise,missing,last,precise,noise_gain):
 
 
 @njit(cache=True)
-def segment(x,m,e,nom,est,record,noise,jitter,missing,target,loads,begin,end,precise,noise_gain,bandwidth):
+def segment(x,m,e,nom,est,record,noise,jitter,missing,target,loads,begin,end,precise,noise_gain,bandwidth,sigma_rs=0.):
     P=np.diag(np.array([1.e-4,1.e-4,1.e-6,1.e-6,.04,.0001]))
+    if sigma_rs>0.:
+        extra=np.zeros((7,7))
+        extra[:6,:6]=P
+        extra[6,6]=sigma_rs*sigma_rs
+        P=extra
     ints=np.zeros(3)
     last=DT if begin==0 else drive.pwm(record[begin-1,0],record[begin-1,1])[0][0]
     gap=0
@@ -82,36 +87,38 @@ from control.speed_calibration import level,PERIOD,DISCARD,identify
 
 
 @njit(cache=True)
-def station(m,e,noise,mask,jitter,precise):
-    counts=np.zeros(PERIOD)
-    total=np.zeros((PERIOD,2))
+def station(m,e,noise,mask,jitter,precise,long_cycle):
+    period=8000 if long_cycle else PERIOD
+    discard=2 if long_cycle else DISCARD
+    counts=np.zeros(period)
+    total=np.zeros((period,2))
     x=np.zeros(8)
     last=DT
     pk=0.
     flux=0.
     for i in range(len(noise)):
-        j=i%PERIOD
-        x,y,_,peak,last,cu,work=plant_period(x,m,e,np.array([level(j),0.]),0.,jitter[i],noise[i],mask[i],last,precise,1.)
+        j=i%period
+        x,y,_,peak,last,cu,work=plant_period(x,m,e,np.array([level(j,long_cycle),0.]),0.,jitter[i],noise[i],mask[i],last,precise,1.)
         pk=max(pk,peak)
         flux=max(flux,math.hypot(x[2],x[3]))
-        if not mask[i] and i>=DISCARD*PERIOD:
+        if not mask[i] and i>=discard*period:
             counts[j]+=1
             total[j]+=y
     if min(counts)<1:
         raise ValueError("calibration gap")
-    return total/counts.reshape((PERIOD,1)),pk,flux
+    return total/counts.reshape((period,1)),pk,flux
 
 
-def station_test(nom,m,e,seed,reps,precise=False):
-    count=(DISCARD+reps)*PERIOD
+def station_test(nom,m,e,seed,reps,precise=False,long_cycle=False):
+    count=(2+reps)*8000 if long_cycle else (DISCARD+reps)*PERIOD
     rng=np.random.default_rng(7200000+seed)
     avg,pk,flux=station(m,e,rng.normal(size=(count,2)),rng.random(count)<.01,
-                         rng.uniform(-.2e-6,.2e-6,count),precise)
-    return identify(nom,avg),pk,flux
+                         rng.uniform(-.2e-6,.2e-6,count),precise,long_cycle)
+    return identify(nom,avg,long_cycle),pk,flux
 
 
-def trial(seed=140200,case='inverter_phase',speed=3.,load=.015,duration=1.2,onset=.75,precise=False,noise_gain=1.,bandwidth=100.,miss=.01,reps=200,cal_precise=False):
-    if duration<=.6 or not (0<=miss<1 and 0<=reps<=1000 and onset>=.2 and
+def trial(seed=140200,case='inverter_phase',speed=3.,load=.015,duration=1.2,onset=.75,precise=False,noise_gain=1.,bandwidth=100.,miss=.01,reps=200,cal_precise=False,long_cycle=False,delta_rs=0.,sigma_rs=0.,station_fn=station_test):
+    if not (0<=sigma_rs<=1) or duration<=.6 or not (0<=miss<1 and 0<=reps<=1000 and onset>=.2 and
                                0<bandwidth<=300 and noise_gain>0):
         raise ValueError("invalid test conditions")
     n=round(duration/DT)
@@ -135,7 +142,11 @@ def trial(seed=140200,case='inverter_phase',speed=3.,load=.015,duration=1.2,onse
     # The calibration experiment and subsequent start are separate simulations.
     pk=flux=0.
     if reps:
-        fitted,pk,flux=station_test(nom,model,err,seed,reps,cal_precise)
+        fitted,pk,flux=station_fn(nom,model,err,seed,reps,cal_precise,long_cycle)
+    # Optional independent stress test. Perturb the hidden winding after identification.
+    if not math.isfinite(delta_rs) or model[0]+delta_rs <= 0:
+        raise ValueError("invalid post-calibration stator resistance")
+    model[0]+=delta_rs
     x=segment(np.zeros(8),model,err,nom,np.zeros(6),*data,0,START,precise,noise_gain,bandwidth)
     if reps:
         est,pred=drive.replay(fitted,trace[:START,:2])
@@ -144,6 +155,7 @@ def trial(seed=140200,case='inverter_phase',speed=3.,load=.015,duration=1.2,onse
             raise ValueError("preflux validation failed")
     else:
         fitted,est,resid=drive.commission(nom,trace[:START,:2],trace[:START,2:4])
-    segment(x,model,err,fitted,est,*data,START,n,precise,noise_gain,bandwidth)
-    trace[:START,9:18]=np.column_stack((np.full((START,6),np.nan),trace[:START,15],np.full((START,2),np.nan)))
+    segment(x,model,err,fitted.copy(),est,*data,START,n,precise,noise_gain,bandwidth,sigma_rs)
+    trace[:START,9:15]=np.nan
+    trace[:START,16:18]=np.nan
     return trace,fitted,resid,pk,flux

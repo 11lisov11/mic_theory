@@ -78,13 +78,16 @@ def rk(x,m,a,b,h):
 
 
 @njit(cache=True)
-def transition(x,m,h):
+def transition(x,m,h,adapt=False):
     """Frozen Jacobian for covariance only. State follows individual edges."""
     ia,ib,pa,pb,w,load=x
     k=m[4]/m[3]
     ar=m[1]/m[3]
     leak=m[2]-k*m[4]
-    f=np.zeros((6,6))
+    n=7 if adapt else 6
+    f=np.zeros((n,n))
+    if adapt:
+        f[0,6],f[1,6]=-ia/leak,-ib/leak
     f[2,0]=f[3,1]=ar*m[4]
     f[2,2]=f[3,3]=-ar
     f[2,3],f[3,2]=-m[7]*w,m[7]*w
@@ -104,7 +107,7 @@ def transition(x,m,h):
     f[4,0],f[4,1],f[4,2],f[4,3]=-z*pb,z*pa,z*ib,-z*ia
     f[4,4],f[4,5]=-m[6]/m[5],-1/m[5]
     a=f*(.5*h)
-    unit=np.eye(6)
+    unit=np.eye(n)
     step=unit+a+(a@a)@(.5*unit+a/6)
     return step@step
 
@@ -164,7 +167,8 @@ def commission(nom,commands,measured):
 
 @njit(cache=True)
 def update(x,P,m,cmd,y,noise2):
-    """Predict to nominal aperture midpoint, correct, then predict to next boundary."""
+    """Advance one period. With 7x7 covariance, m[0] holds the mutable estimated Rsum."""
+    n=P.shape[0]
     t,u=pwm(cmd[0],cmd[1])
     x=rk(x,m,0.,0.,TS)
     if np.isfinite(y[0]) and np.isfinite(y[1]):
@@ -175,13 +179,18 @@ def update(x,P,m,cmd,y,noise2):
         if det<=0.:
             raise ValueError("nonpositive innovation covariance")
         K=P[:,:2].copy()@np.array([[S[1,1],-S[0,1]],[-S[0,1],S[0,0]]])/det
-        x=x+K@(y-x[:2])
-        I=np.eye(6)
+        correction=K@(y-x[:2])
+        x=x+correction[:6]
+        if n==7:
+            m[0]+=correction[6]
+            if not math.isfinite(m[0]) or m[0]<=0:
+                raise ValueError("nonpositive estimated series resistance")
+        I=np.eye(n)
         I[:,:2]-=K
         P=I@P@I.T+K@R@K.T
-    F=transition(x,m,DT)
+    F=transition(x,m,DT,n==7)
     P=F@P@F.T
-    P+=np.diag(np.array([.001,.001,1.e-8,1.e-8,.5,.0004]))*DT
+    P[:6,:6]+=np.diag(np.array([.001,.001,1.e-8,1.e-8,.5,.0004]))*DT
     last=TS
     for j in range(7):
         if t[j]>last:

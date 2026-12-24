@@ -10,7 +10,11 @@ DISCARD=8
 
 
 @njit(cache=True)
-def level(j):
+def level(j,long_cycle=False):
+    if long_cycle:
+        a=j%4000
+        v=10. if a<700 else (6.5 if a<2500 else (1. if a<3100 else -5.))
+        return v if j<4000 else -v
     a=j%1000
     v=11. if a<650 else (4. if a<850 else -3.)
     return v if j<1000 else -v
@@ -34,12 +38,14 @@ def step(i,f,v,m,h):
 
 
 @njit(cache=True)
-def predict(m):
-    out=np.empty(PERIOD)
+def predict(m,long_cycle=False):
+    period=8000 if long_cycle else PERIOD
+    discard=2 if long_cycle else DISCARD
+    out=np.empty(period)
     i,f=0.,0.
-    for loop in range(DISCARD+1):
-        for j in range(PERIOD):
-            v=level(j)
+    for loop in range(discard+1):
+        for j in range(period):
+            v=level(j,long_cycle)
             width=abs(v)*.75*DT/BUS
             quiet=.25*DT-.5*width
             pulse=math.copysign(2*BUS/3,v)
@@ -54,8 +60,9 @@ def predict(m):
     return out
 
 
-def identify(nom,avg):
-    if avg.shape!=(PERIOD,2) or not np.isfinite(avg).all() or np.mean(avg[:,1]**2)>.01**2:
+def identify(nom,avg,long_cycle=False):
+    period=8000 if long_cycle else PERIOD
+    if avg.shape!=(period,2) or not np.isfinite(avg).all() or np.mean(avg[:,1]**2)> .01**2:
         raise ValueError("asymmetric stationary response")
     def unpack(p):
         m=nom.copy()
@@ -65,7 +72,7 @@ def identify(nom,avg):
         m[8]=p[3]
         return m
     def residual(p):
-        return predict(unpack(p))-avg[:,0]
+        return predict(unpack(p),long_cycle)-avg[:,0]
     fit=least_squares(residual,[1.,1.,1.,.9],bounds=([.65,.65,.7,0.],[1.6,1.6,1.3,2.5]),ftol=1e-8)
     if not fit.success or np.mean(fit.fun**2)>.005**2:
         raise ValueError("calibration not reliable")

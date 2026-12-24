@@ -7,6 +7,20 @@ import numpy as np
 sys.path.insert(0,str(Path(__file__).resolve().parents[1]))
 from tools.mic_speed_trial import trial,DT,START,drive
 
+def second_cases():
+    # Same count of recorded PWM periods, slower identification waveform.
+    for seed in range(479310,479322):
+        yield 'fresh',seed,{}
+    for seed in [140200,361713,361716]:
+        yield 'paired',seed,{}
+    yield 'long',479330,dict(duration=6.,onset=1.31)
+    yield 'reverse',479331,dict(speed=-3.,load=-.015)
+    yield 'extra_load',479332,dict(load=.03,onset=.83)
+    yield 'double_noise',479333,dict(miss=.05,noise_gain=2.)
+    for k,case in enumerate(['nominal','motor_Rs','motor_Rr','motor_Lm','mixed','inverter_resistive','inverter_constant']):
+        yield 'fault',479340+k,dict(case=case)
+
+
 def cases():
     for seed in range(361710,361722):
         yield 'holdout',seed,{}
@@ -44,10 +58,12 @@ def metrics(a):
         response_sha256=hashlib.sha256(a[:,[0,1,2,3,8,13]].astype('<f8').tobytes()).hexdigest())
 
 
-def run(out):
+def run(out,second=False):
     out.mkdir(parents=True,exist_ok=False)
     rows=[]
-    for tag,seed,kw in cases():
+    for tag,seed,kw in (second_cases() if second else cases()):
+        if second:
+            kw.update(long_cycle=True,reps=50)
         row=dict(group=tag,seed=seed,case=kw.get('case','inverter_phase'),target=kw.get('speed',3.),
                  load=kw.get('load',.015),onset=kw.get('onset',.75),seconds=kw.get('duration',1.2),
                  repetitions=kw.get('reps',200),noise_factor=kw.get('noise_gain',1.),miss=kw.get('miss',.01))
@@ -56,7 +72,7 @@ def run(out):
             row.update(metrics(a))
             row.update(Rsum=m[0],Rr=m[1],Lm=m[4],phase_V=m[8],precheck_alpha=r[0],
                        precheck_beta=r[1],cal_peak=pk,cal_flux=flux)
-            if (seed==140200 or tag=='long' or seed==361710):
+            if (seed==140200 or tag=='long' or seed in (361710,479310)):
                 idx=sorted(set(range(0,len(a),20))|{len(a)-1,6000+int(np.argmin(a[6000:,8]))})
                 np.savetxt(out/(tag+'.csv'),np.column_stack(((np.array(idx)+1)*DT,a[idx,18],a[idx,8],
                          a[idx,13],a[idx,19],a[idx,15],a[idx,0],a[idx,1])),delimiter=',',fmt='%.10g',
@@ -73,5 +89,5 @@ def run(out):
             writer.writerows(rows)
 
 if __name__=='__main__':
-    run(Path(sys.argv[1]))
+    run(Path(sys.argv[1]),'--second' in sys.argv)
 
