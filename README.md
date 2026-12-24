@@ -1,6 +1,8 @@
 # MIC AI · Induction-drive research
 
-[Рукопись v4, PDF](https://github.com/11lisov11/mic_practice/blob/2dafea17a0a093f6ca326674fa5e54a20ee226fd/docs/dissertation_2_9_3/MIC_dissertation_v4.pdf) · [Данные и сборка рукописи](https://github.com/11lisov11/mic_practice/blob/2dafea17a0a093f6ca326674fa5e54a20ee226fd/docs/MIC_REVISION_V4_RU.md) · [Сравнение 600 точек](https://github.com/11lisov11/mic_practice/blob/2dafea17a0a093f6ca326674fa5e54a20ee226fd/docs/dissertation_2_9_3/MIC_loss_summary_v4.csv)
+[Рукопись v5, PDF](https://github.com/11lisov11/mic_practice/blob/9c930fe7b2926ea4603d57231dbc0d11f9fb3b6f/docs/dissertation_2_9_3/MIC_dissertation_v5.pdf) · [Данные и сборка рукописи](https://github.com/11lisov11/mic_practice/blob/9c930fe7b2926ea4603d57231dbc0d11f9fb3b6f/docs/MIC_REVISION_V5_RU.md) · [Сравнение 600 точек](https://github.com/11lisov11/mic_practice/blob/9c930fe7b2926ea4603d57231dbc0d11f9fb3b6f/docs/dissertation_2_9_3/MIC_loss_summary_v4.csv)
+
+[Проверка +3 рад/с и разбор статей](research/mic_speed/README_RU.md) · [Парные пуски при изменении сопротивления](research/mic_speed/tracking.csv) · [Правила проверки](research/mic_speed/PROTOCOL_RU.md)
 
 
 [Проверка наблюдателя и потерь](research/mic_validation/) · [Текст статьи](research/mic_validation/ARTICLE_RU.md) · [Обзор работ и патентов](research/mic_validation/PRIOR_ART_RU.md)
