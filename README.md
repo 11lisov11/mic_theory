@@ -1,5 +1,8 @@
 # MIC AI · Induction-drive research
 
+[Рукопись v4, PDF](https://github.com/11lisov11/mic_practice/blob/2dafea17a0a093f6ca326674fa5e54a20ee226fd/docs/dissertation_2_9_3/MIC_dissertation_v4.pdf) · [Данные и сборка рукописи](https://github.com/11lisov11/mic_practice/blob/2dafea17a0a093f6ca326674fa5e54a20ee226fd/docs/MIC_REVISION_V4_RU.md) · [Сравнение 600 точек](https://github.com/11lisov11/mic_practice/blob/2dafea17a0a093f6ca326674fa5e54a20ee226fd/docs/dissertation_2_9_3/MIC_loss_summary_v4.csv)
+
+
 [Проверка наблюдателя и потерь](research/mic_validation/) · [Текст статьи](research/mic_validation/ARTICLE_RU.md) · [Обзор работ и патентов](research/mic_validation/PRIOR_ART_RU.md)
 
 [Задачи Codex](CODEX_TASKS_RU.md) · [Токи и единицы](docs/CURRENT_BASIS_RU.md) · [Новые расчёты](research/current_basis/) · [Виртуальный стенд](research/current_basis/MIC_lab.html)
