@@ -1,0 +1,6 @@
+fault,accepted,leg_changes,blocked
+none,3200,4110,False
+missing,530,710,True
+stale,530,710,True
+late,530,710,True
+mismatch,530,710,True

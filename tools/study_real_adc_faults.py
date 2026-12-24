@@ -57,13 +57,15 @@ def reference(t, profile):
     return target*min(1., max(0., (t-.2)/.4))
 
 
-def run_trial(nominal, seed, case, profile, arm, *, duration=DURATION, max_step=25e-6, trace=True):
+def run_trial(nominal, seed, case, profile, arm, *, duration=DURATION, max_step=25e-6, trace=True,
+              series_mode="october"):
+    """Keep the registered October protocol reproducible. Use effective for the new bank."""
     if case not in CASES or profile not in PROFILES or arm not in ARMS:
         raise ValueError('registered scenario/arm required')
     started = time.perf_counter()
     actual, errors = prepare(nominal, seed, case)
     plant = SwitchedInduction(actual, **errors)
-    bank = CurrentFaultBank(nominal)
+    bank = CurrentFaultBank(nominal, series_mode=series_mode)
     cfg = SpeedFocConfig(current_limit=OCTOBER_DQ_COMMAND_BUDGET_A, torque_limit=.6, preflux_s=.2,
                          speed_bandwidth=40., current_bandwidth=400., load_feedforward=True)
     controller = CurrentOnlySpeedFOC(nominal, cfg)
@@ -192,7 +194,7 @@ def run_trial(nominal, seed, case, profile, arm, *, duration=DURATION, max_step=
     candidate = max(counts, key=counts.get) if votes else 'uncertain'
     classification = candidate if votes and counts[candidate]/len(votes) >= .8 else 'uncertain'
     true_family = ('motor' if case.startswith('motor') else 'inverter' if case.startswith('inverter') else case)
-    row = dict(seed=seed, scenario=case, profile=profile, arm=arm, true_family=true_family,
+    row = dict(seed=seed, series_mode=bank.series_mode, scenario=case, profile=profile, arm=arm, true_family=true_family,
         classification=classification, final_decision=bank.decision(), vote_counts=counts,
         failure=failure, completed_steps=complete, expected_steps=steps,
         tracking_mae_rad_s=float(np.mean(speed_error)) if speed_error else None,

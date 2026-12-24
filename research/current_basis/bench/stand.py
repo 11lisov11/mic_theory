@@ -90,7 +90,13 @@ def simulate(mode='window',bus='floating',skew=0,temp=20,nonlin=True,load=.015,s
         stress=[h+2*v-1 for h,v in zip(stress,cmd)];peakstress=max(peakstress,max(map(abs,stress)))
         sw+=count(cmd,prev)
         tl=load*m.tanh(x[3]/.3) if t>=duration/2 else 0.
-        if skew and not single: parts=((skew*1e-6,dif(cmd[:3],prev[3:])),(tick-skew*1e-6,d))
+        if skew and not single:
+            # Positive skew means B changes later. Negative means A changes later.
+            lag=abs(skew)*1e-6
+            if not 0 < lag < tick:
+                raise ValueError("relative delay must fit one tick")
+            intermediate=dif(cmd[:3],prev[3:]) if skew>0 else dif(prev[:3],cmd[3:])
+            parts=((lag,intermediate),(tick-lag,d))
         else:parts=((tick,d),)
         for width,lev in parts:
             assert 0 < width<=tick
