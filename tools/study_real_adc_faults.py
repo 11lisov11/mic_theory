@@ -16,6 +16,7 @@ os.environ['OMP_NUM_THREADS'] = '1'
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
 import numpy as np
+from control.current_basis import OCTOBER_DQ_COMMAND_BUDGET_A, report_current
 from control.real_edge_adc import Acquisition, PHASE, CLARKE, duties, edges, gate, adc_options, update_wrap_history, finish_history, choose_option
 from control.current_fault_bank import CurrentFaultBank, NAMES, derivative
 from control.leakage_adaptive_induction_ekf import motor_from_logs
@@ -63,7 +64,7 @@ def run_trial(nominal, seed, case, profile, arm, *, duration=DURATION, max_step=
     actual, errors = prepare(nominal, seed, case)
     plant = SwitchedInduction(actual, **errors)
     bank = CurrentFaultBank(nominal)
-    cfg = SpeedFocConfig(current_limit=1.25, torque_limit=.6, preflux_s=.2,
+    cfg = SpeedFocConfig(current_limit=OCTOBER_DQ_COMMAND_BUDGET_A, torque_limit=.6, preflux_s=.2,
                          speed_bandwidth=40., current_bandwidth=400., load_feedforward=True)
     controller = CurrentOnlySpeedFOC(nominal, cfg)
     period, vdc = CONFIG.period, 325.
@@ -83,6 +84,8 @@ def run_trial(nominal, seed, case, profile, arm, *, duration=DURATION, max_step=
     received = missed = complete = selected_cycles = switches = 0
     speed_error = []; observer_error = [[] for _ in NAMES]
     traces = []; decisions = []; measured_sq = 0.; adc_times = []
+    max_command = 0.0
+    command_excess_steps = 0
     tape_hash = hashlib.sha256()
     failure = None
     pending = None; pending_count = 0; active_index = 1
@@ -100,6 +103,9 @@ def run_trial(nominal, seed, case, profile, arm, *, duration=DURATION, max_step=
             controller.motor = motor_from_logs(nominal, bank.x[active_index, 6:10])
             u = np.array(controller.command(estimated, speed_reference=reference(t, profile),
                        vdc=vdc, time_s=t, dt=period))
+            norm_command = math.hypot(*controller.last_reference)
+            max_command = max(max_command, norm_command)
+            command_excess_steps += int(norm_command > cfg.current_limit + 1e-10)
             if active_index != 1:
                 # Estimated inverter correction only, no physical current input.
                 u -= bank.x[active_index, 10:12]
@@ -191,7 +197,11 @@ def run_trial(nominal, seed, case, profile, arm, *, duration=DURATION, max_step=
         failure=failure, completed_steps=complete, expected_steps=steps,
         tracking_mae_rad_s=float(np.mean(speed_error)) if speed_error else None,
         observer_mae_rad_s=[float(np.mean(v)) if v else None for v in observer_error],
-        peak_current_a=plant.peak, criterion_violated=plant.peak > 1.35,
+        peak_current_a=plant.peak,  # compatible peak field for October tools
+        dq_command_budget_a=cfg.current_limit, dq_command_peak_a=max_command,
+        dq_command_excess_steps=command_excess_steps,
+        **report_current(plant.peak, plant.copper, actual.rs, complete*period,
+                         complete=failure is None and complete == steps),
         stator_copper_j=plant.copper, received_conversions=2*received,
         missed_fraction=missed/max(1, complete), measured_current_rmse_a=math.sqrt(measured_sq/max(1, received)),
         mean_adc_time_us=float(np.mean(adc_times))*1e6 if adc_times else None,
@@ -213,7 +223,7 @@ def main():
     p.add_argument('--jobs', type=int, default=8)
     args = p.parse_args()
     if args.out.exists(): p.error('fresh output directory required')
-    paths = [ROOT/name for name in ('control/real_edge_adc.py', 'control/current_fault_bank.py',
+    paths = [ROOT/name for name in ('control/current_basis.py', 'control/real_edge_adc.py', 'control/current_fault_bank.py',
         'control/current_fault_kernels.py', 'tests/test_real_adc_faults.py',
         'models/switched_induction_pilot.py', 'models/switched_induction_kernels.py', 'tools/study_real_adc_faults.py',
         'control/current_only_induction_ekf.py', 'control/current_only_speed_foc.py',
@@ -231,7 +241,7 @@ def main():
     jobs = [dict(nominal=nominal, seed=s, case=c, profile=f, arm=a)
             for s in SEEDS for c in CASES for f in PROFILES for a in ARMS]
     args.out.mkdir(parents=True)
-    manifest = dict(seeds=SEEDS, cases=CASES, profiles=PROFILES, arms=ARMS,
+    manifest = dict(current_schema='equivalent_y_line_amplitude_clarke_v2', seeds=SEEDS, cases=CASES, profiles=PROFILES, arms=ARMS,
         models=NAMES, duration_s=DURATION, acquisition=asdict(CONFIG), dc_bus_v=325.,
         max_physical_integration_step_s=25e-6, source_sha256=hashes, exploratory=True,
         worker_processes=args.jobs,

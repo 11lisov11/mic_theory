@@ -9,13 +9,14 @@ from pathlib import Path
 import time
 from unittest.mock import patch
 
+from control.current_basis import OCTOBER_ALPHA_BETA_MARKER_A
 from tools import study_two_timescale_commissioning as frozen
 from control.current_constrained_commissioning import CurrentConstrainedCommissioningFOC
 
 
 FREQUENCIES = (0, 10, 40, 80)
 DENSITIES = dict(q00001=1e-5)
-REFERENCE_LIMIT, PREDICTION_LIMIT, ACTUAL_ENVELOPE = 1.25, 1.25, 1.35
+REFERENCE_LIMIT, PREDICTION_LIMIT, ACTUAL_ENVELOPE = 1.25, 1.25, OCTOBER_ALPHA_BETA_MARKER_A
 METHODS = tuple(f"{p}_f{f}_q00001_{a}" for p in frozen.FAST for f in FREQUENCIES for a in ("off", "on"))
 
 

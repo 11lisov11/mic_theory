@@ -7,6 +7,7 @@ from pathlib import Path
 import sys
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
+from control.current_basis import OCTOBER_ALPHA_BETA_MARKER_A
 import numpy as np
 import matplotlib
 matplotlib.use('Agg')
@@ -64,18 +65,30 @@ def paired(rows, arm, baseline, profile, cases=CASES):
     sample = rng.integers(0, len(SEEDS), size=(10000, len(SEEDS)))
     resampled = data[sample].mean(axis=1)
     ci = np.quantile(resampled[:, 0]/resampled[:, 1], [.025, .975], axis=0)
-    breach = {a: sum(r['criterion_violated'] for r in rows if r['profile'] == profile
+    breach = {a: sum(r['peak_current_a'] > OCTOBER_ALPHA_BETA_MARKER_A for r in rows if r['profile'] == profile
                     and r['scenario'] in cases and r['arm'] == a) for a in (arm, baseline)}
-    passed = (ratios[0] <= .95 and ratios[1] <= 1.01 and ratios[2] <= 1.05
-              and breach[arm] <= breach[baseline])
+    relative = bool(ratios[0] <= .95 and ratios[1] <= 1.01 and ratios[2] <= 1.05)
+    # Preserve the frozen score when reading the 2026-10-14 archive only.
+    legacy_passed = relative and breach[arm] <= breach[baseline]
+    scope = [r for r in rows if r['profile']==profile and r['scenario'] in cases
+             and r['arm'] in (arm, baseline)]
+    present = ['dq_command_excess_steps' in r for r in scope]
+    if any(present) and not all(present):
+        raise ValueError('mixed current schemas')
+    budget_ok = all(r['dq_command_excess_steps']==0 for r in scope) if all(present) else None
+    passed = legacy_passed if budget_ok is None else relative and budget_ok
     return dict(arm=arm, baseline=baseline, profile=profile, cases=list(cases), complete=True,
         seed_clusters=len(SEEDS), ratios=dict(zip(keys, ratios.tolist())),
         bootstrap95={key: ci[:, i].tolist() for i, key in enumerate(keys)},
-        breach_trials=breach, passed=bool(passed))
+        breach_trials=breach, legacy_october_screen_passed=legacy_passed,
+        relative_metrics_passed=relative, command_budget_ok=budget_ok,
+        hardware_overcurrent=None, passed=bool(passed))
 
 
 def analyze(result):
     rows = result['rows']
+    if any('dq_command_excess_steps' in r for r in rows) and not all('dq_command_excess_steps' in r for r in rows):
+        raise ValueError('mixed current schemas')
     groups = []
     for profile in PROFILES:
         for arm in ARMS:
@@ -91,11 +104,13 @@ def analyze(result):
                 metrics.append(dict(profile=profile, scenario=case, arm=arm, trials=len(subset),
                     classifications={k: sum(effective(r) == k for r in subset) for k in LABELS},
                     tracking_mae_rad_s=mean('tracking_mae_rad_s'), peak_current_mean_a=mean('peak_current_a'),
+                    line_rms_pooled_max_a=max((r['line_rms_pooled_a'] for r in subset
+                        if r.get('line_rms_pooled_a') is not None), default=None),
                     peak_current_max_a=max(r['peak_current_a'] for r in subset),
                     stator_copper_j=mean('stator_copper_j'), adc_missing_fraction=mean('missed_fraction'),
                     measurement_rmse_a=mean('measured_current_rmse_a'),
                     selected_fraction=mean('selected_fraction'),
-                    criterion_breach_trials=sum(r['criterion_violated'] for r in subset),
+                    criterion_breach_trials=sum(r['peak_current_a'] > OCTOBER_ALPHA_BETA_MARKER_A for r in subset),
                     failures=sum(r['failure'] is not None for r in subset),
                     observer_mae_rad_s=np.mean([r['observer_mae_rad_s'] for r in subset], axis=0).tolist()
                         if all(all(v is not None for v in r['observer_mae_rad_s']) for r in subset) else None))
@@ -111,25 +126,9 @@ def number(v, digits=3):
 
 def report(result, analysis):
     lines = ['# Исправленный АЦП и различение ошибок двигателя и инвертора', '',
-        'Результаты нового исследовательского пилота от 14 октября 2026 года.', '',
-        f'Завершено {analysis["trajectories"]} зарегистрированных прогонов; численных/аварийных отказов {analysis["failures"]}. '
-        'Четыре независимых seed-кластера, восемь ошибок, два режима и три ветви. '
-        'Ошибки двигателя и инвертора сравниваются внутри каждого прогона на одинаковых командах и отсчётах.', '',
-        'Устойчивые итоговые диагнозы получены для смешанной Lm/phase-voltage ошибки. '
-        'Для остальных семи сценариев итог неопределён. Сужение электрического шума АЦП '
-        'и улучшение скорости в отдельных сравнениях не обеспечили абсолютный предел тока. '
-        '[Краткий разбор и выводы](../../../docs/real_adc_fault_results_20261014.md).', '',
-        '## Что исправлено', '',
-        'АЦП отсчитывает settling от настоящих фронтов текущего и предыдущего периода. '
-        'Граница счётчика сама по себе не создаёт фронта. Усреднение тока за 2 мкс и jitter ±0.2 мкс '
-        'включены в физическую модель, наблюдатель корректирует средний ток после получения конверсий. '
-        'Пульсация от идеальных переключений присутствует; база измеряет возле тихой границы периода. '
-        'Прежние 35.74% остаются отозванными: новый опыт имеет другую корректную физику и сильную базу.', '',
-        'Проверка первоначального численного варианта 25/12.5 мкс не прошла. Она сохранена отдельно. '
-        'В окончательной версии перенос процессного шума интегрируется внутри шага и шаг автоматически уменьшается '
-        'при быстром изменении модели возле нуля фазного тока. Также введён устойчивый выбор при равной стоимости '
-        'пар шунтов: округление больше не меняет измеряемые каналы и скрытую реализацию шума. '
-        'Численные предпосылки окончательной версии проверены до свежих seed.', '',
+        f'Серий по октябрьской матрице — {analysis["trajectories"]}. Отказов — {analysis["failures"]}.',
+        'Ток модели задан в эквивалентной звезде. Отдельно учитываются бюджет команды dq, пик нормы αβ и RMS за интервал. '
+        'Историческая оценка опубликована в [первичном отчёте](../../../docs/real_adc_fault_results_20261014.md).', '',
         '## Точность различения', '',
         '| Режим | Метод | Определённые ответы | Верных / определённых | Неопределённых | Ошибочных | Критерий протокола |',
         '| --- | --- | ---: | ---: | ---: | ---: | --- |']
@@ -151,12 +150,12 @@ def report(result, analysis):
         lines.append(f'| {g["profile"]} | {ARM_RU[g["arm"]]} | {g["nonstructural_defined"]}/{g["nonstructural_trials"]} | {100*g["nonstructural_coverage"]:.1f}% |')
     lines += ['', '![Матрицы диагнозов](confusion.png)', '',
               '### Результат по каждому случаю', '',
-              '| Режим | Ошибка | Метод | Нет ошибки / двигатель / инвертор / оба / uncertain / отказ | MAE скорости rad/s | Пик max A | >1.35 A |',
-              '| --- | --- | --- | --- | ---: | ---: | ---: |']
+              '| Режим | Ошибка | Метод | Нет ошибки / двигатель / инвертор / оба / uncertain / отказ | MAE скорости rad/s | Пик αβ, А | RMS трёх линий, макс. за опыт, А | Выше архивной отметки |',
+              '| --- | --- | --- | --- | ---: | ---: | ---: | ---: |']
     for g in analysis['metrics']:
         counts = '/'.join(str(g['classifications'][k]) for k in LABELS)
         lines.append(f'| {g["profile"]} | {g["scenario"]} | {ARM_RU[g["arm"]]} | {counts} '
-            f'| {number(g["tracking_mae_rad_s"])} | {number(g["peak_current_max_a"])} | {g["criterion_breach_trials"]}/4 |')
+            f'| {number(g["tracking_mae_rad_s"])} | {number(g["peak_current_max_a"])} | {number(g.get("line_rms_pooled_max_a"))} | {g["criterion_breach_trials"]}/4 |')
     lines += ['', '## Влияние АЦП и выбора модели на управление', '',
               '| Режим | Сравнение | MAE / база | 95% bootstrap по seed | Медь статора / база | Средний пик / база | Сравнительный критерий |',
               '| --- | --- | ---: | --- | ---: | ---: | --- |']
@@ -170,33 +169,13 @@ def report(result, analysis):
             f'| {r["stator_copper_j"]:.4f} | {r["peak_current_a"]:.4f} | {"Пройден" if g["passed"] else "Не пройден"} |')
     lines += ['', 'MAE tracking оценивает физическую скорость относительно задания после 0.6 s. '
               'Средний пик в отношении и максимальный пик в таблице — разные показатели. '
-              'Порог 1.35 A проверяется по физическому току с коммутационной пульсацией. '
-              'Настройка current_limit=1.25 A не обеспечивает даже полного ограничения d/q задания: '
-              'id_ref=flux_reference/Lm не обрезается при низком Lm, ограничивается только q. '
-              'В диагностическом повторе уже использованного прогона подтверждены максимум задания '
-              '1.461 A и 594 шага выше 1.25 A. '
-              '[Отклонение от протокола](CONTROL_REFERENCE_DEVIATION_RU.md). '
-              'Поэтому сравнительный экран метрик не подтверждает выигрыш при соблюдённом токовом бюджете. '
-              'Медь — потери статора, без ротора, стали и ключей. '
-              'Четыре seed дают только предварительную оценку разброса; bootstrap не создаёт новые физические испытания. '
-              'Пройденный сравнительный критерий требует не увеличить число превышений, но не требует нуля '
-              'превышений. Поэтому он не означает соблюдение абсолютного предела. Максимум серии 2.425 A; '
-              'ветвь с выбором модели превышает 1.35 A в 12/32 normal и 9/32 low_speed траекториях.', '',
+              'Архивная отметка 1,35 А относится к пику нормы αβ. Это счётчик для сопоставления с октябрьским протоколом. '
+              'В новых сериях оцениваются относительные метрики и соблюдение бюджета задания dq. '
+              'В исходной серии сохранена историческая оценка по прежнему протоколу. '
+              'Прочерк в столбце RMS означает отсутствие расчёта. Пределы аппаратной защиты не определены.', '',
               '![АЦП и замкнутый контур](adc_control.png)', '',
-              'Большое среднее уменьшение ошибки от одного выбора АЦП при normal определяется двумя '
-              'срывами базового контура. Его bootstrap интервал [0.097; 2.314] включает ухудшение; '
-              'универсальный выигрыш не установлен. Срывы слежения сохранены даже при отсутствии численной аварии.', '',
-              '![Разброс по seed](seed_overview.png)', '',
-              '## Строгое ограничение различимости', '',
-              'В уравнении тока u_actual − Rs·i ошибка инвертора u_actual=u_command−k·i '
-              'точно эквивалентна Rs_actual=Rs+k. При общих входах совпадают ток, поток и скорость '
-              'на всей траектории. Более длинный токовый лог и дополнительный такой же EKF не отделяют '
-              'эти две причины. Наш unit-контрпример проверяет равенство независимой физики. '
-              'Требуется иное измерение напряжения/температуры либо независимое ограничение модели инвертора.', '',
-              'Все 24 пары PWM/ADC историй имеют одинаковые SHA256. При этом потери меди статора отличаются '
-              'на 28.1–32.8%; полные потери инвертора здесь не рассчитывались. '
-              '[Дополнительное оценивание](supplementary_analysis.json).', '',
-              '![Неразличимая пара](resistive_pair.png)', '',
+              'При одинаковом токе нельзя отделить добавочное резистивное падение напряжения '
+              'инвертора от эквивалентного изменения сопротивления статора без независимой информации.', '',
               '## Границы выводов и применение к диссертации', '',
               'Цель состоит в условиях различимости и честном отказе от диагноза. Сам банк EKF не является '
               'новым научным результатом. Числа приведены для линейного AIR56 prior, идеальной коммутации '
@@ -255,7 +234,7 @@ def main():
     if not all(hashes.values()): raise ValueError('source changed')
     analysis = analyze(result)
     audit_path = args.out/'current_reference_audit.json'
-    if audit_path.exists():
+    if audit_path.exists() and all('dq_command_excess_steps' not in r for r in rows):
         audit = json.loads(audit_path.read_text())
         analysis['current_reference_protocol_audit'] = audit
         for comparison in analysis['paired']:

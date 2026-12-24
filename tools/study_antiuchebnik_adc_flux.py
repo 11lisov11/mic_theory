@@ -15,6 +15,7 @@ os.environ['OPENBLAS_NUM_THREADS']='1'
 os.environ['OMP_NUM_THREADS']='1'
 ROOT=Path(__file__).resolve().parents[1]
 sys.path.insert(0,str(ROOT))
+from control.current_basis import OCTOBER_ALPHA_BETA_MARKER_A
 import numpy as np
 
 from control.antiuchebnik_pilot import (PHASE,TIMES,PERIOD,GUARD,SCALES,select_adc_voltage,
@@ -89,7 +90,7 @@ def run_adc(nominal,seed,case,arm,*,duration=2.5,dt=DT):
                     observer.r=option['covariance']+(.002**2/12)*(option['inverse']@option['inverse'].T)
                     observer.correct(tuple(measured))
                     measurement_squared+=float(np.sum((measured-true)**2))
-            missing+=int(option is None); complete+=1; breaches+=int(output.current_abs_a>1.35)
+            missing+=int(option is None); complete+=1; breaches+=int(output.current_abs_a>OCTOBER_ALPHA_BETA_MARKER_A)
             if t>=.8: tracking.append(abs(output.state.omega_m_rad_s-speed_reference(t+dt,'startup_load')))
             if t>=1.7: torque_values.append(output.torque_nm)
             if k%100==0: trace.append(dict(time_s=t+dt,speed_true=output.state.omega_m_rad_s,speed_estimated=float(observer.x[4]),speed_reference=speed_reference(t+dt,'startup_load'),current_a=output.current_abs_a,adc_time_us=None if option is None else option['time']*1e6))
@@ -97,7 +98,7 @@ def run_adc(nominal,seed,case,arm,*,duration=2.5,dt=DT):
         failure=str(e)
     row=dict(study='adc',seed=seed,scenario=case,mode=arm,duration_s=duration,completed_steps=complete,failure=failure,
         tracking_mae_rad_s=float(np.mean(tracking)) if tracking else None,peak_current_a=peak,copper_energy_j=copper,
-        criterion_breach_steps=breaches,criterion_violated=peak>1.35,steady_torque_std_nm=float(np.std(torque_values)) if torque_values else None,
+        criterion_breach_steps=breaches,criterion_violated=peak>OCTOBER_ALPHA_BETA_MARKER_A,steady_torque_std_nm=float(np.std(torque_values)) if torque_values else None,
         missed_adc_fraction=missing/max(1,complete),measured_current_rmse_a=math.sqrt(measurement_squared/max(1,complete-missing)),voltage_limited_steps=limited,
         runtime_s=time.perf_counter()-started,dc_bus_v=vdc)
     return row,trace
@@ -130,7 +131,7 @@ def run_flux(nominal,seed,case,arm,*,duration=3.,dt=DT,plant_substeps=2):
             observer.predict(command,dt)
             _,current=energy_and_currents(x[:4],physical)
             observer.correct(tuple(.002*np.round((current[:2]+noise[k])/.002)))
-            norm=float(np.linalg.norm(current[:2])); peak=max(peak,norm); breaches+=int(norm>1.35)
+            norm=float(np.linalg.norm(current[:2])); peak=max(peak,norm); breaches+=int(norm>OCTOBER_ALPHA_BETA_MARKER_A)
             copper+=1.5*actual.rs*norm*norm*dt; rotor_copper+=1.5*actual.rr*float(current[2:]@current[2:])*dt
             torque=1.5*actual.pole_pairs*(x[0]*current[1]-x[1]*current[0])
             complete+=1
@@ -144,7 +145,7 @@ def run_flux(nominal,seed,case,arm,*,duration=3.,dt=DT,plant_substeps=2):
     row=dict(study='flux',seed=seed,scenario=case,mode=arm,duration_s=duration,completed_steps=complete,failure=failure,
         tracking_mae_rad_s=float(np.mean(tracking)) if tracking else None,peak_current_a=peak,copper_energy_j=copper,
         rotor_copper_energy_j=rotor_copper,total_copper_energy_j=copper+rotor_copper,criterion_breach_steps=breaches,
-        criterion_violated=peak>1.35,steady_torque_std_nm=float(np.std(torque_values)) if torque_values else None,runtime_s=time.perf_counter()-started,
+        criterion_violated=peak>OCTOBER_ALPHA_BETA_MARKER_A,steady_torque_std_nm=float(np.std(torque_values)) if torque_values else None,runtime_s=time.perf_counter()-started,
         actual_saturation=k_actual,assumed_saturation=k_assumed)
     return row,trace
 

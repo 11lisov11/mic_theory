@@ -1,5 +1,7 @@
 # MIC AI · Induction-drive research
 
+[Задачи Codex](CODEX_TASKS_RU.md) · [Токи и единицы](docs/CURRENT_BASIS_RU.md) · [Новые расчёты](research/current_basis/) · [Виртуальный стенд](research/current_basis/MIC_lab.html)
+
 Simulation, estimation and supervisory control for induction motors. This repository contains the machine models, controller comparisons, experiment protocols and publication artifacts. The companion [MIC AI Drive Bench](https://github.com/11lisov11/mic_practice) documents the STM32G431 development stand and its firmware.
 
 ## Research data and replication

@@ -6,6 +6,8 @@ import hashlib
 import json
 from pathlib import Path
 import sys
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+from control.current_basis import OCTOBER_ALPHA_BETA_MARKER_A
 
 import numpy as np
 
@@ -40,7 +42,9 @@ def summarize(study,rows):
         for metric in (*METRICS,'total_copper_energy_j','rotor_copper_energy_j','measured_current_rmse_a'):
             values=[r.get(metric) for r in full]
             entry['mean_'+metric]=float(np.mean(values)) if values and all(v is not None for v in values) else None
-        entry['absolute_1_35a_envelope']=len(full)==len(group) and entry['max_current_a']<=1.35
+        entry['legacy_october_peak_marker_pass']=len(full)==len(group) and entry['max_current_a']<=OCTOBER_ALPHA_BETA_MARKER_A
+        # Deprecated archive alias only. No hardware current evaluation.
+        entry['absolute_1_35a_envelope']=entry['legacy_october_peak_marker_pass']
         result.append(entry)
     return result
 
@@ -77,7 +81,9 @@ def paired_comparison(study,case,candidate,baseline,a,b):
     else:
         cost=result['copper_energy_j']['ratio_of_means']
         gates=dict(tracking=speed<=.95,copper=cost<=1.01,peak=peak<=1.05,no_new_breaches=current)
-    result.update(gates=gates,screen_pass=all(gates.values()),absolute_current_pass=all(ma[s]['peak_current_a']<=1.35 for s in seeds))
+    marker_pass=all(ma[s]['peak_current_a']<=OCTOBER_ALPHA_BETA_MARKER_A for s in seeds)
+    result.update(gates=gates,screen_pass=all(gates.values()),legacy_peak_marker_pass=marker_pass,
+                  absolute_current_pass=marker_pass, hardware_overcurrent=None)  # legacy alias
     return result
 
 
@@ -107,7 +113,7 @@ def write_report(result,out):
         f"Выполнено {result['total_trials']} новых полных сравнительных прогонов; вычислительных отказов {result['computational_failures']}. Шесть общих независимых seed-кластеров. Это exploratory пилот, финальный holdout не открывался.",'',
         'Средние MAE и энергия в таблицах относятся к завершённым траекториям. Отказы показаны отдельно; они автоматически запрещают положительный screen по соответствующей паре. Max current включает и частичные траектории. Время отдельных отсчётов не является независимой выборкой.','']
     for study,title in [('inverter','Ошибки напряжения инвертора'),('adc','Напряжение и окна АЦП'),('flux','Изменение потока при насыщении')]:
-        lines+=['## '+title,'','| Режим | Метод | Полные | MAE скорости rad/s | Статор J | Статор и ротор J | Max A | Seed >1.35 A | Пропуски АЦП |','| --- | --- | --- | --- | --- | --- | --- | --- | --- |']
+        lines+=['## '+title,'','| Режим | Метод | Полные | MAE скорости rad/s | Статор J | Статор и ротор J | Max A | Выше архивной отметки 1,35 А | Пропуски АЦП |','| --- | --- | --- | --- | --- | --- | --- | --- | --- |']
         for r in result['summaries']:
             if r['study']!=study: continue
             missed='-' if r['mean_missed_adc_fraction'] is None else f"{100*r['mean_missed_adc_fraction']:.2f}%"
@@ -121,7 +127,7 @@ def write_report(result,out):
             cost='total_copper_energy_j' if study=='flux' else 'copper_energy_j'
             values=[100*(c[m]['ratio_of_means']-1) for m in ('tracking_mae_rad_s',cost,'peak_current_a')]
             lines.append(f"| {c['case']} | {ARM_LABELS[c['candidate']]} / {ARM_LABELS[c['baseline']]} | {values[0]:+.2f}% | {values[1]:+.2f}% | {values[2]:+.2f}% | {'Пройден' if c['screen_pass'] else 'Не пройден'} |")
-        lines+=['','Diagnostic screen - заранее заданная оценка пользы на этих шести seed, не статистическое подтверждение. Относительный screen не подтверждает абсолютный предел тока, если хотя бы один peak превышает1.35 A.','']
+        lines+=['','Diagnostic screen - заранее заданная оценка пользы на этих шести seed, не статистическое подтверждение. Счётчик по отметке 1,35 А относится исключительно к историческому сравнению симуляций. Аппаратная защита здесь не оценивается.','']
     lines+=['## Ограничения и воспроизведение','',
         'Опыт инвертора использует усреднённое напряжение и условное tanh-искажение по alpha/beta. Совпадение формы модели и генератора не устанавливает поведение реального IPM. ADC pilot имеет идеальную геометрию доступности шунтов и точечную выборку без switching ripple и реального deadtime. Flux pilot использует общее энергетическое семейство predictor/plant; проверка шага не является независимой проверкой физики. Потери стали и силовых ключей отсутствуют, полный КПД не вычислялся.','',
         'Для опыта АЦП сильная база joint10 адаптирует параметры; для потока общий nonlinear EKF оценивает состояния, но не параметры. Результаты разных опытов не сравниваются как единый рейтинг контроллеров. В парных отношениях и bootstrap CI используются все шесть завершённых seed; при отказе хотя бы одного пары gain не вычисляется. CI95 описательные, без поправки на семейство сравнений и без заявления подтверждения.','',

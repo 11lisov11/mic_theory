@@ -1,0 +1,38 @@
+{
+  "source": "experiments/real_adc_faults/pilot_20261014/rows.jsonl",
+  "rows_lf_sha256": "b57af38e33e25b8e4f431d1120e463c4086f33be49797ccbb099cf62644bf338",
+  "incomplete": 0,
+  "catalogue_sine_references": {
+    "line_rms_a": 1.24,
+    "line_sine_peak_a": 1.7536248173426379,
+    "delta_winding_rms_a": 0.715914333795136,
+    "delta_winding_sine_peak_a": 1.0124557603503803
+  },
+  "complete": {
+    "count": 192,
+    "max_peak_ab_a": 2.4250349384207586,
+    "max_line_rms_pooled_a": 0.7852075305361862,
+    "above_october_marker": 59,
+    "above_sine_peak_reference": 28,
+    "above_catalogue_pooled_rms_reference": 0
+  },
+  "hardware_overcurrent": null,
+  "profiles": {
+    "normal": {
+      "count": 96,
+      "max_peak_ab_a": 2.4250349384207586,
+      "max_line_rms_pooled_a": 0.7852075305361862,
+      "above_october_marker": 33,
+      "above_sine_peak_reference": 14,
+      "above_catalogue_pooled_rms_reference": 0
+    },
+    "low_speed": {
+      "count": 96,
+      "max_peak_ab_a": 2.4250349384207586,
+      "max_line_rms_pooled_a": 0.7812495660079406,
+      "above_october_marker": 26,
+      "above_sine_peak_reference": 14,
+      "above_catalogue_pooled_rms_reference": 0
+    }
+  }
+}

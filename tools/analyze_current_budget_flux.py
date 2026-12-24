@@ -56,14 +56,14 @@ def main():
         writer.writerows(analysis["aggregates"])
     lines = ["# Common current-reference budget and flux commissioning", "", analysis["verdict"], "",
         f"{len(result['rows'])} trajectories, {analysis['seed_clusters']} paired seeds: training only.",
-        "Every baseline/candidate uses1.25A reference limit; actual1.35A is explicitly measured, not assumed enforced.", "",
+        "Every baseline/candidate uses1.25A reference limit; 1.35 A only flags a historical simulation comparison.", "",
         "| Case | Selected slow / strong no-slow | Dense MAE change % | Peak change % | Copper change % | Torque SD change % | Flux peak change % |",
         "|---|---|---:|---:|---:|---:|---:|"]
     for r in analysis["selected_slow_vs_strong_no_slow"]:
         values = [r["metrics"][k] for k in ("tracking_mae_rad_s", "peak_current_a", "copper_energy_j", "steady_torque_std_nm", "actual_flux_peak_wb")]
         changes = ["invalid" if v is None else f"{100*(v['ratio']-1):.2f}" for v in values]
         lines.append(f"| {r['case']} | {r['candidate']} / {r['reference']} | "+" | ".join(changes)+" |")
-    lines += ["", f"Actual1.35A violations across allcells:{analysis['actual_envelope_breaches_all_cells']}; selected-candidate pass:{analysis['actual_envelope_selected_pass']}.",
+    lines += ["", f"Historical peak-marker counts (1.35 A) across allcells:{analysis['actual_envelope_breaches_all_cells']}; selected-candidate pass:{analysis['actual_envelope_selected_pass']}.",
         "All fixed cells/budgets/censoring/parameter errors are retained. No thresholds weakened, no historical files changed.",
         "Per-case training selections are not a deployed adaptive law. No holdout, statistical, novelty, angle or hardware claim."]
     (args.directory/"results_report.md").write_text("\n".join(lines)+"\n", encoding="utf-8")

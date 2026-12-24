@@ -9,6 +9,7 @@ import math
 
 import numpy as np
 
+from control.current_basis import OCTOBER_ALPHA_BETA_MARKER_A
 from control.current_only_induction_ekf import rk4_transition
 from control.current_only_speed_foc import SpeedFocConfig
 from control.current_constrained_commissioning import CurrentConstrainedCommissioningFOC
@@ -106,7 +107,7 @@ def preview(snapshot, *, frequency_hz, perturbation=None, noise=None, received=N
     peak = max(initial_current, float(np.max(np.linalg.norm(states[:, :2], axis=1)))) if len(states) else initial_current
     return dict(hypothetical_states=states, observer_estimates=estimates, commands=np.asarray(commands),
         branches=np.asarray(branches), failure=failure, completed_steps=len(states), corrected_indices=corrected_indices,
-        hypothetical_peak_current_a=peak, hypothetical_envelope_violated=peak > 1.35,
+        hypothetical_peak_current_a=peak, hypothetical_envelope_violated=peak > OCTOBER_ALPHA_BETA_MARKER_A,
         received_samples=len(corrected_indices), replay_steps=replay.replay_steps,
         filter_calls=controller.filter_calls,
         filter_infeasible_events=controller.filter_infeasible, solver_unsuccessful_steps=controller.solver_unsuccessful,

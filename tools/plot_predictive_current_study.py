@@ -3,6 +3,9 @@
 import argparse
 import json
 from pathlib import Path
+import sys
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+from control.current_basis import OCTOBER_ALPHA_BETA_MARKER_A
 
 import numpy as np
 
@@ -47,7 +50,7 @@ def main():
             upper.append(max(values)-np.mean(values))
         axes[1].errorbar(np.arange(len(cases))+(j-1)*.2, means, yerr=[lower, upper], fmt=marker,
             color="black", mfc="white" if j < 2 else ".5", capsize=3, label=label)
-    axes[1].axhline(1.35, color=".3", ls="--", lw=1)
+    axes[1].axhline(OCTOBER_ALPHA_BETA_MARKER_A, label="October simulation marker", color=".3", ls="--", lw=1)
     axes[1].set_ylabel("Actual trial peak current (A)\nMean and observed seed min--max (not CI)")
     axes[0].legend(loc="lower left", bbox_to_anchor=(-.05, 1.02), frameon=False, fontsize=10)
     axes[1].legend(loc="lower left", bbox_to_anchor=(-.05, 1.02), frameon=False, fontsize=10)

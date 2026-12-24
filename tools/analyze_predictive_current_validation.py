@@ -8,6 +8,7 @@ from pathlib import Path
 
 import numpy as np
 
+from control.current_basis import OCTOBER_ALPHA_BETA_MARKER_A
 from tools.analyze_control_relevant_probe import complete
 from tools.analyze_leakage_commissioning import derive
 from tools.study_predictive_current_validation import METHODS, CANDIDATE
@@ -39,7 +40,7 @@ def analyze(result, nominal):
     if len(keys) != len(raw) or keys != {(s, c, m) for s in seeds for c in cases for m in METHODS}:
         raise ValueError("complete unique common-seed grid required")
     if result["settings"] != dict(dt_s=.0001, duration_s=2.5, torque_limit_nm=.6,
-        current_reference_limit_a=1.25, prediction_limit_a=1.25, actual_current_envelope_a=1.35):
+        current_reference_limit_a=1.25, prediction_limit_a=1.25, actual_current_envelope_a=OCTOBER_ALPHA_BETA_MARKER_A):
         raise ValueError("current/torque/timing budget changed")
     rows = derive(result, nominal)
     dt = result["settings"]["dt_s"]
@@ -57,9 +58,9 @@ def analyze(result, nominal):
                 if (r["projection_enabled"] != (arm == "on") or r["profile"] != p
                         or r["frequency_hz"] != int(f[1:]) or r["rs_process_density"] != 1e-5
                         or r["current_reference_limit_a"] != 1.25 or r["prediction_limit_a"] != 1.25
-                        or r["actual_current_envelope_a"] != 1.35 or r["torque_limit_nm"] != .6
+                        or r["actual_current_envelope_a"] != OCTOBER_ALPHA_BETA_MARKER_A or r["torque_limit_nm"] != .6
                         or r["base_method"] != "joint_coupled"
-                        or r["actual_current_envelope_violated"] != (r["peak_current_a"] > 1.35)
+                        or r["actual_current_envelope_violated"] != (r["peak_current_a"] > OCTOBER_ALPHA_BETA_MARKER_A)
                         or bool(r["actual_envelope_breach_steps"]) != r["actual_current_envelope_violated"]
                         or r["prediction_residual_steps"] != r["completed_steps"]
                         or (r["filter_infeasible_events"] and r["failure"] is None)

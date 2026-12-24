@@ -11,6 +11,7 @@ import time
 
 import numpy as np
 
+from control.current_basis import OCTOBER_ALPHA_BETA_MARKER_A
 from control.leakage_adaptive_induction_ekf import LeakageAdaptiveInductionEKF
 from control.voltage_bias_induction_ekf import VoltageBiasInductionEKF
 from control.voltage_bias_fixed80_foc import BiasAwareFixed80FOC, MODES
@@ -93,7 +94,7 @@ def run_trial(nominal, seed, case, distortion, mode, *, duration=2.5):
             replay.predict(tuple(predicted_voltage), DT)
             complete += 1
             peak = max(peak, output.current_abs_a)
-            breaches += int(output.current_abs_a > 1.35)
+            breaches += int(output.current_abs_a > OCTOBER_ALPHA_BETA_MARKER_A)
             copper += 1.5*plant.params.rs_ohm*output.current_abs_a**2*DT
             voltage_cost += float(command@command)*DT
             residual = np.array([output.state.i_s_alpha_a, output.state.i_s_beta_a])-controller.predicted_next_current
@@ -131,7 +132,7 @@ def run_trial(nominal, seed, case, distortion, mode, *, duration=2.5):
         completed_steps=complete, failure=failure,
         tracking_mae_rad_s=float(np.mean(tracking)) if tracking else None,
         estimation_mae_rad_s=float(np.mean(estimation)) if estimation else None,
-        peak_current_a=peak, criterion_breach_steps=breaches, criterion_violated=peak > 1.35,
+        peak_current_a=peak, criterion_breach_steps=breaches, criterion_violated=peak > OCTOBER_ALPHA_BETA_MARKER_A,
         copper_energy_j=copper, command_voltage_norm_integral_v2s=voltage_cost,
         steady_torque_std_nm=float(np.std(torques)) if torques else None,
         steady_current_std_a=float(np.std(currents)) if currents else None,
