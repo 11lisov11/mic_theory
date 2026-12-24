@@ -2,7 +2,7 @@
 
 ## MIC hardware decision · 24 December 2026
 
-The planned bench uses **two NUCLEO-G474RE controllers**, one for each ordered IPM05F. Channel A is the first single-drive target. Keep a separate hardware profile for channel B. Use Uno Q for scenario coordination, telemetry and diagnostics. Keep time-critical control local to the Nucleo boards. Dual operation on one motor is a simulation study pending independent checks. Retain G431RB support for the earlier bench. Exclude the reported faulty STEVAL-IPM15B. SNR8652M is a separate platform.
+The planned bench uses **two NUCLEO-G474RE controllers**, one for each ordered IPM05F. Channel A is the first single-drive target. Keep a separate hardware profile for channel B. Use Uno Q for scenario coordination, telemetry and diagnostics. Keep time-critical control local to the Nucleo boards. Dual operation on one motor is a simulation study pending independent checks. The G431RB board was discarded. Keep the old build for reproducibility only. Exclude the reported faulty STEVAL-IPM15B. SNR8652M is a separate platform.
 
 [Hardware status](https://github.com/11lisov11/mic_practice/blob/main/docs/MIC_HARDWARE_STATUS_RU.md) · [Current controller and calibration work](https://github.com/11lisov11/mic_theory/blob/codex/current-basis-20261224/CODEX_TASKS_RU.md)
 

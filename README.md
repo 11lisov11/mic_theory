@@ -1,6 +1,6 @@
 # MIC AI · Induction-drive research
 
-**MIC bench target · 24 December 2026.** Two NUCLEO-G474RE controllers are planned, one per IPM05F (A and B). Uno Q handles scenario coordination, logging and diagnostics. Start with a single channel. Dual-inverter operation is a simulation study. Hardware receipt, compatibility and timing remain unverified. The NUCLEO-G431RB build is retained as a fallback.
+**MIC bench target · 24 December 2026.** Two NUCLEO-G474RE controllers are planned, one per IPM05F (A and B). Uno Q handles scenario coordination, logging and diagnostics. Start with a single channel. Dual-inverter operation is a simulation study. Hardware receipt, compatibility and timing remain unverified. The NUCLEO-G431RB board was discarded. Its firmware is archived for reproducibility.
 
 [Hardware status](https://github.com/11lisov11/mic_practice/blob/main/docs/MIC_HARDWARE_STATUS_RU.md) · [Porting and validation tasks](https://github.com/11lisov11/mic_theory/blob/codex/current-basis-20261224/CODEX_TASKS_RU.md)
 
