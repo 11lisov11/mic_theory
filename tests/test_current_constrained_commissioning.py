@@ -69,3 +69,16 @@ def test_disabled_filter_does_not_change_unsaturated_frozen_command():
     assert c.command(obs.x[:6], **args()) == expected
     np.testing.assert_array_equal(c.current_integral, original.current_integral)
     assert c.speed_integral == original.speed_integral
+
+
+def test_torque_bound_without_current_projection_and_preflux_reset():
+    from dataclasses import replace
+    c, obs = controller(False)
+    c.config = replace(c.config, torque_limit=.05)
+    c.speed_integral = .04
+    c.command(obs.x[:6], **dict(args(), speed_reference=105.))
+    assert c.last_scale == 1. and c.speed_aw_steps == 1 and c.speed_integral == .04
+    c, obs = controller(False)
+    c.speed_integral = .04
+    c.command(obs.x[:6], **dict(args(), speed_reference=105., time_s=.01))
+    assert c.speed_integral == 0. and c.speed_aw_steps == 0

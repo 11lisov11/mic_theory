@@ -71,9 +71,14 @@ def reference_current(controller, estimate, speed_reference, time_s, old_integra
     if cfg.load_feedforward:
         torque += float(np.clip(load, -cfg.torque_limit, cfg.torque_limit))
     torque = float(np.clip(torque, -cfg.torque_limit, cfg.torque_limit)) if time_s >= cfg.preflux_s else 0.
-    d = cfg.flux_reference/m.lm*min(1., time_s/.05)
-    limit = math.sqrt(max(0., cfg.current_limit**2-d*d))
-    q = float(np.clip(torque/(1.5*m.pole_pairs*(m.lm/m.lr)*max(flux,.08)), -limit, limit))
+    d = cfg.flux_reference/m.lm*max(0., min(1., time_s/.05))
+    q = torque/(1.5*m.pole_pairs*(m.lm/m.lr)*max(flux,.08))
+    norm = math.hypot(d, q)
+    if not math.isfinite(norm) or not math.isfinite(cfg.current_limit) or cfg.current_limit <= 0:
+        raise ValueError("invalid dq budget or reference")
+    if norm > cfg.current_limit:
+        scale = cfg.current_limit / norm
+        d, q = d*scale, q*scale
     c, s = math.cos(theta), math.sin(theta)
     return np.array([c*d-s*q, s*d+c*q])
 

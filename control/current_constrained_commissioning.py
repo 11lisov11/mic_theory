@@ -39,12 +39,9 @@ class CurrentConstrainedCommissioningFOC(TwoTimescaleCommissioningFOC):
         torque_raw = 2*motor.inertia*cfg.speed_bandwidth*speed_error+old_speed_integral
         if cfg.load_feedforward:
             torque_raw += float(np.clip(estimate[5], -cfg.torque_limit, cfg.torque_limit))
-        id_ref = cfg.flux_reference/motor.lm*min(1., time_s/.05)
-        iq_limit = math.sqrt(max(0., cfg.current_limit**2-id_ref**2))
-        available_torque = 1.5*motor.pole_pairs*(motor.lm/motor.lr)*max(flux, .08)*iq_limit
-        # The parent handles torque/voltage saturation, but not the iq ellipse.
-        # Apply the identical outward-integration rule to ALL comparison arms.
-        freeze_speed = abs(torque_raw) > available_torque and speed_error*torque_raw > 0
+        # The parent clips torque before the radial projection. Either bound can bind.
+        freeze_speed = ((self.last_scale < 1. or abs(torque_raw) >= cfg.torque_limit)
+                        and speed_error * torque_raw > 0.)
         started = time.perf_counter()
         self.filter_calls += 1
         if self.projection_enabled:

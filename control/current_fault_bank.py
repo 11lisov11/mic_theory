@@ -95,7 +95,16 @@ def transition(x, voltage, dt, nominal, **kwargs):
 
 
 class CurrentFaultBank:
-    def __init__(self, nominal):
+    def __init__(self, nominal, *, series_mode="effective"):
+        """The last slot estimates total series resistance by default.
+
+        'october' reproduces the historical pair of unidentifiable coordinates.
+        In effective mode slot 7 remains a sensitivity model with a wider prior,
+        not evidence that two physical causes have been separately identified.
+        """
+        if series_mode not in ("effective", "october"):
+            raise ValueError("invalid series resistance mode")
+        self.series_mode = series_mode
         self.nominal = nominal
         self.motor_array = np.array([nominal.rs, nominal.rr, nominal.ls, nominal.lr,
                                     nominal.lm, nominal.inertia, nominal.friction, nominal.pole_pairs])
@@ -115,6 +124,12 @@ class CurrentFaultBank:
                 self.p[j, 12, 12] = 2.**2
             if name.endswith('resistive'):
                 self.p[j, 12, 12] = .2**2
+        if series_mode == "effective":
+            # At the nominal point d(log R_total) = d(log Rs) + d(log drop).
+            # Independent priors: add variances. Slot 12 has zero process noise.
+            j = NAMES.index("mixed_resistive")
+            self.p[j, 6, 6] += self.p[j, 12, 12]
+            self.p[j, 12, 12] = 0.
         self.evidence = np.zeros(len(NAMES))
         self.weights = PRIOR.copy()
         self.nis = np.zeros(len(NAMES))

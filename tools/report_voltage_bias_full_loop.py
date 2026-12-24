@@ -7,6 +7,7 @@ from pathlib import Path
 
 import numpy as np
 
+from control.current_basis import OCTOBER_ALPHA_BETA_MARKER_A
 from tools.analyze_voltage_bias_full_loop import summarize, CASES, DISTORTIONS
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -54,7 +55,7 @@ def plot(summary, directory):
                                       rotation=90, ha='center', fontsize=8)
         axis.set_title(f'Extra voltage distortion: {distortion.replace("_", " ")}', fontsize=11, pad=12)
         axis.set_yscale('symlog', linthresh=.1)
-        current_axis.axhline(1.35, color='black', ls='--', lw=1)
+        current_axis.axhline(OCTOBER_ALPHA_BETA_MARKER_A, label="October simulation marker", color='black', ls='--', lw=1)
         if j == 0:
             axis.set_ylabel('Actual speed tracking MAE (rad/s)')
             current_axis.set_ylabel('Maximum alpha-beta current (A)')

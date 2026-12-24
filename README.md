@@ -2,7 +2,16 @@
 
 **MIC bench target · 24 December 2026.** Two NUCLEO-G474RE controllers are planned, one per IPM05F (A and B). Uno Q handles scenario coordination, logging and diagnostics. Start with a single channel. Dual-inverter operation is a simulation study. Hardware receipt, compatibility and timing remain unverified. The NUCLEO-G431RB board was discarded. Its firmware is archived for reproducibility.
 
-[Hardware status](https://github.com/11lisov11/mic_practice/blob/main/docs/MIC_HARDWARE_STATUS_RU.md) · [Porting and validation tasks](https://github.com/11lisov11/mic_theory/blob/codex/current-basis-20261224/CODEX_TASKS_RU.md)
+[Hardware status](https://github.com/11lisov11/mic_practice/blob/main/docs/MIC_HARDWARE_STATUS_RU.md) · [Porting and validation tasks](CODEX_TASKS_RU.md)
+
+[Рукопись v5, PDF](https://github.com/11lisov11/mic_practice/blob/9c930fe7b2926ea4603d57231dbc0d11f9fb3b6f/docs/dissertation_2_9_3/MIC_dissertation_v5.pdf) · [Данные и сборка рукописи](https://github.com/11lisov11/mic_practice/blob/9c930fe7b2926ea4603d57231dbc0d11f9fb3b6f/docs/MIC_REVISION_V5_RU.md) · [Сравнение 600 точек](https://github.com/11lisov11/mic_practice/blob/9c930fe7b2926ea4603d57231dbc0d11f9fb3b6f/docs/dissertation_2_9_3/MIC_loss_summary_v4.csv)
+
+[Проверка +3 рад/с и разбор статей](research/mic_speed/README_RU.md) · [Парные пуски при изменении сопротивления](research/mic_speed/tracking.csv) · [Правила проверки](research/mic_speed/PROTOCOL_RU.md)
+
+
+[Проверка наблюдателя и потерь](research/mic_validation/) · [Текст статьи](research/mic_validation/ARTICLE_RU.md) · [Обзор работ и патентов](research/mic_validation/PRIOR_ART_RU.md)
+
+[Токи и единицы](docs/CURRENT_BASIS_RU.md) · [Новые расчёты](research/current_basis/) · [Виртуальный стенд](research/current_basis/MIC_lab.html)
 
 Simulation, estimation and supervisory control for induction motors. This repository contains the machine models, controller comparisons, experiment protocols and publication artifacts. The companion [MIC AI Drive Bench](https://github.com/11lisov11/mic_practice) tracks the planned hardware and preserves the earlier STM32G431 firmware.
 

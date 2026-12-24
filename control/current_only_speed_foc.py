@@ -16,7 +16,7 @@ class SpeedFocConfig:
     current_bandwidth: float = 400.0
     speed_bandwidth: float = 20.0
     torque_limit: float = 1.1
-    current_limit: float = 2.8
+    current_limit: float = 2.8  # dq command norm, peak convention, not a trip setting
     preflux_s: float = 0.25
     load_feedforward: bool = False
 
@@ -27,6 +27,7 @@ class CurrentOnlySpeedFOC:
         self.config = config or SpeedFocConfig()
         self.current_integral = np.zeros(2)
         self.speed_integral = 0.0
+        self.last_scale = 1.0
 
     def command(self, estimate: np.ndarray, *, speed_reference: float,
                 vdc: float, time_s: float, dt: float) -> tuple[float, float]:
@@ -43,16 +44,28 @@ class CurrentOnlySpeedFOC:
         if cfg.load_feedforward:
             torque_raw += float(np.clip(load_estimate, -cfg.torque_limit, cfg.torque_limit))
         torque = float(np.clip(torque_raw, -cfg.torque_limit, cfg.torque_limit))
-        if time_s < cfg.preflux_s:
+        if not (math.isfinite(cfg.current_limit) and cfg.current_limit > 0 and
+                math.isfinite(cfg.torque_limit) and cfg.torque_limit > 0):
+            raise ValueError("finite positive limits required")
+        preflux = time_s < cfg.preflux_s
+        if preflux:
             torque = 0.0
             self.speed_integral = 0.0
-        elif abs(torque_raw) < cfg.torque_limit or speed_error * torque_raw < 0:
-            self.speed_integral += ki_speed * speed_error * dt
         kr, ar = motor.lm / motor.lr, motor.rr / motor.lr
-        id_ref = cfg.flux_reference / motor.lm * min(1.0, time_s / 0.05)
-        iq_limit = math.sqrt(max(0.0, cfg.current_limit**2 - id_ref**2))
-        iq_ref = float(np.clip(torque / (1.5 * motor.pole_pairs * kr * max(flux, 0.08)),
-                              -iq_limit, iq_limit))
+        d_raw = cfg.flux_reference / motor.lm * max(0., min(1., time_s / 0.05))
+        kt = 1.5 * motor.pole_pairs * kr * max(flux, 0.08)
+        q_raw = torque / kt
+        magnitude_ref = math.hypot(d_raw, q_raw)
+        if not math.isfinite(magnitude_ref):
+            raise ValueError("nonfinite reference")
+        scale = cfg.current_limit / magnitude_ref if magnitude_ref > cfg.current_limit else 1.
+        id_ref, iq_ref = d_raw * scale, q_raw * scale
+        self.last_reference = (id_ref, iq_ref)
+        self.last_scale = scale
+        # Conditional integration accounts for both torque and current saturation.
+        if not preflux and (abs(torque_raw) < cfg.torque_limit and scale == 1.
+                            or speed_error * torque_raw < 0.):
+            self.speed_integral += ki_speed * speed_error * dt
         error = np.array([id_ref, iq_ref]) - current
         omega_sync = motor.pole_pairs * omega + ar * motor.lm * current[1] / max(flux, 0.025)
         omega_sync = float(np.clip(omega_sync, -600.0, 600.0))

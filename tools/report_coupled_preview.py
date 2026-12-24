@@ -133,7 +133,7 @@ before command at.35/.8s. No new independent seeds or holdout were used.
 
 Point/common-noise futures: {p['full_previews']} complete100ms10/40/80Hz forecasts,
 {p['failed_previews']} failures, {p['hypothetical_envelope_violations']} hypothetical
-1.35A criterion breaches, maximum {p['max_hypothetical_current_a']:.9f}A.
+historical 1.35 A marker crossings, maximum {p['max_hypothetical_current_a']:.9f}A.
 All three spectra have equal finite complete-cycle5% reference budgets.
 20ms central finite-difference checks: {p['usable_coordinates']}/{p['checked_coordinates']}
 local directions usable; {p['changed_branch_coordinates']} changed branches,

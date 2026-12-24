@@ -7,6 +7,7 @@ import json
 from pathlib import Path
 import time
 
+from control.current_basis import OCTOBER_ALPHA_BETA_MARKER_A
 from tools import study_predictive_current_commissioning as pilot
 
 
@@ -51,7 +52,7 @@ def main():
         seeds=seeds, runtime_s=time.perf_counter()-started, source_sha256=hashes, bundle_sha256=bundle_hash,
         stage="prospective eight-seed predicted-current validation", frozen_candidate=CANDIDATE,
         settings=dict(dt_s=benchmark.DT, duration_s=2.5, torque_limit_nm=.6,
-            current_reference_limit_a=1.25, prediction_limit_a=1.25, actual_current_envelope_a=1.35),
+            current_reference_limit_a=1.25, prediction_limit_a=1.25, actual_current_envelope_a=OCTOBER_ALPHA_BETA_MARKER_A),
         hardware_claim=False, novelty_claim=False, confirmation_holdout_opened=False,
         contract="one global candidate frozen before fresh seeds; strong equally-excited references; no case oracle")
     (args.out/"results.json").write_text(json.dumps(result, indent=2, allow_nan=False), encoding="utf-8")

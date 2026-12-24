@@ -1,0 +1,14 @@
+{
+  "seed": 140200,
+  "steps": 12000,
+  "max_abs_alpha_A": 5.712687057152221e-07,
+  "max_abs_beta_A": 1.7878999192255662e-07,
+  "max_abs_speed_rad_s": 9.090044617465765e-06,
+  "energy_residual_J": -4.96927561044469e-08,
+  "terminal_energy_J": 6.71868002249636,
+  "copper_J": 6.505187675565945,
+  "shaft_J": 0.020183252521379983,
+  "friction_J": 0.0007427678015025217,
+  "stored_J": 0.19256637630028936,
+  "controller_replay_max_abs_V": 0.0
+}

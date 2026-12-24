@@ -5,6 +5,9 @@ import hashlib
 import json
 import math
 from pathlib import Path
+import sys
+sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
+from control.current_basis import OCTOBER_ALPHA_BETA_MARKER_A
 
 
 def digest(path):
@@ -42,7 +45,7 @@ def main():
                 assert close(sum(r[in_key] for r in selected)/4, group[out_key])
         expected = Counter('failed' if r['failure'] else r['classification'] for r in selected)
         assert all(group['classifications'][name] == expected[name] for name in group['classifications'])
-        assert group['criterion_breach_trials'] == sum(r['peak_current_a'] > 1.35 for r in selected)
+        assert group['criterion_breach_trials'] == sum(r['peak_current_a'] > OCTOBER_ALPHA_BETA_MARKER_A for r in selected)
         numerical.append((group['profile'], group['scenario'], group['arm']))
     for group in analysis['diagnosis']:
         selected = [r for r in lines if (r['profile'], r['arm']) == (group['profile'], group['arm'])]

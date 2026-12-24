@@ -123,7 +123,7 @@ def main():
         writer.writeheader()
         writer.writerows(analysis["aggregates"])
     lines = ["# Paired predictive-current commissioning", "", "TRAINING ONLY: no confirmation/novelty/hardware guarantee.",
-        f"{len(result['rows'])} trajectories; failures:{analysis['failures']}; infeasible:{analysis['infeasible_events']}; actual1.35A breaches:{analysis['actual_envelope_breaches']}.", "",
+        f"{len(result['rows'])} trajectories; failures:{analysis['failures']}; infeasible:{analysis['infeasible_events']}; historical peak-marker counts (1.35 A):{analysis['actual_envelope_breaches']}.", "",
         "| Arm | Case | Selected slow / strong no-slow | Dense MAE change % | Peak change % | Costs pass |",
         "|---|---|---|---:|---:|---|"]
     for arm, data in analysis["arms"].items():

@@ -9,6 +9,7 @@ from pathlib import Path
 import time
 from unittest.mock import patch
 
+from control.current_basis import OCTOBER_ALPHA_BETA_MARKER_A
 from tools import study_two_timescale_commissioning as frozen
 
 
@@ -16,7 +17,7 @@ FREQUENCIES = (0, 10, 40, 80)
 DENSITIES = dict(q00001=1e-5)
 METHODS = tuple(f"{p}_f{f}_q00001" for p in frozen.FAST for f in FREQUENCIES)
 REFERENCE_LIMIT = 1.25
-ACTUAL_ENVELOPE = 1.35
+ACTUAL_ENVELOPE = OCTOBER_ALPHA_BETA_MARKER_A
 
 
 def execute(job):
@@ -83,7 +84,7 @@ def main():
             rs_densities=DENSITIES, flux_relative_amplitude=.05, slow_interval_s=[.3, 1.3],
             current_reference_limit_a=REFERENCE_LIMIT, actual_current_envelope_a=ACTUAL_ENVELOPE),
         hardware_claim=False, novelty_claim=False, confirmation_holdout_opened=False,
-        contract="same1.25A reference on every baseline/candidate; measured1.35A flag, not an asserted physical limiter")
+        contract="same1.25A reference on every baseline/candidate; legacy simulation marker 1.35 A, not an asserted physical limiter")
     (args.out/"results.json").write_text(json.dumps(result, indent=2, allow_nan=False), encoding="utf-8")
     print(json.dumps(dict(trials=len(rows), runtime_s=result["runtime_s"])))
 
