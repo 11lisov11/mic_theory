@@ -1,6 +1,10 @@
 # MIC AI · Induction-drive research
 
-Simulation, estimation and supervisory control for induction motors. This repository contains the machine models, controller comparisons, experiment protocols and publication artifacts. The companion [MIC AI Drive Bench](https://github.com/11lisov11/mic_practice) documents the STM32G431 development stand and its firmware.
+**MIC bench target · 24 December 2026.** Two NUCLEO-G474RE controllers are planned, one per IPM05F (A and B). Uno Q handles scenario coordination, logging and diagnostics. Start with a single channel. Dual-inverter operation is a simulation study. Hardware receipt, compatibility and timing remain unverified. The NUCLEO-G431RB build is retained as a fallback.
+
+[Hardware status](https://github.com/11lisov11/mic_practice/blob/main/docs/MIC_HARDWARE_STATUS_RU.md) · [Porting and validation tasks](https://github.com/11lisov11/mic_theory/blob/codex/current-basis-20261224/CODEX_TASKS_RU.md)
+
+Simulation, estimation and supervisory control for induction motors. This repository contains the machine models, controller comparisons, experiment protocols and publication artifacts. The companion [MIC AI Drive Bench](https://github.com/11lisov11/mic_practice) tracks the planned hardware and preserves the earlier STM32G431 firmware.
 
 ## Research data and replication
 
@@ -15,7 +19,7 @@ The [experiment directory](experiments/) contains protocols, summaries and small
 | Supervisory flux optimization | [Three-motor benchmark package](paper/ieee_2026/data/step28/20260412_postrestore_ai_3motors_release/), [verification report](paper/ieee_2026/data/step28/20260412_postrestore_ai_3motors_release/VERIFY_SUBMISSION_CANDIDATE.json) | Software benchmark for AIR56, AL31 and AO2. The verification report records the publication-package checks for that run. |
 | Safe neural-horizon PWM | [Method and baseline audits](docs/safe_neural_horizon_pwm_research.md) | Host-side controller research, including baseline strength and algorithm-identity checks. |
 
-The coded-PWM results are simulations with prescribed motion and synthetic observation channels. Hardware and safety validation are separate milestones. The [Uno Q deployment prototype](docs/air56_unoq_bringup.md) describes a different architecture from the G431 bench.
+The coded-PWM results are simulations with prescribed motion and synthetic observation channels. Hardware and safety validation are separate milestones. The [Uno Q deployment prototype](docs/air56_unoq_bringup.md) describes a separate STM32U585 experiment. Its results do not validate either G474RE channel.
 
 ## Reproduce a small experiment
 

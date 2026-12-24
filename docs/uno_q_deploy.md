@@ -1,5 +1,7 @@
 # UNO Q Deployment Plan (Linux AI + STM PWM)
 
+> **Standalone Uno Q prototype.** This document covers the STM32U585 experiment. The [current MIC plan](https://github.com/11lisov11/mic_practice/blob/main/docs/MIC_HARDWARE_STATUS_RU.md) assigns one NUCLEO-G474RE to each IPM05F and uses Uno Q for coordination, diagnostics and logging. The prototype does not establish hardware readiness for channels A or B.
+
 UNO Q hardware note: the board couples a Linux-capable Qualcomm Dragonwing QRB2210 MPU
 with an STM32U585 MCU for real-time control, so the Linux/STM split below maps directly
 to the target hardware.
