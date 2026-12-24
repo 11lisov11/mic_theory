@@ -39,8 +39,9 @@ class CurrentConstrainedCommissioningFOC(TwoTimescaleCommissioningFOC):
         torque_raw = 2*motor.inertia*cfg.speed_bandwidth*speed_error+old_speed_integral
         if cfg.load_feedforward:
             torque_raw += float(np.clip(estimate[5], -cfg.torque_limit, cfg.torque_limit))
-        # Use the same radial projection as the parent, including the flux ramp.
-        freeze_speed = self.last_scale < 1. and speed_error*torque_raw > 0
+        # The parent clips torque before the radial projection. Either bound can bind.
+        freeze_speed = ((self.last_scale < 1. or abs(torque_raw) >= cfg.torque_limit)
+                        and speed_error * torque_raw > 0.)
         started = time.perf_counter()
         self.filter_calls += 1
         if self.projection_enabled:

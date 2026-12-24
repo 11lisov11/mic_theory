@@ -27,6 +27,7 @@ class CurrentOnlySpeedFOC:
         self.config = config or SpeedFocConfig()
         self.current_integral = np.zeros(2)
         self.speed_integral = 0.0
+        self.last_scale = 1.0
 
     def command(self, estimate: np.ndarray, *, speed_reference: float,
                 vdc: float, time_s: float, dt: float) -> tuple[float, float]:
