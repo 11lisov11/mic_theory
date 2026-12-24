@@ -1,6 +1,14 @@
 # PROJECT MASTER PLAN (ACTIVE)
 
-Date updated: `2026-05-25`
+## MIC hardware decision · 24 December 2026
+
+The planned bench uses **two NUCLEO-G474RE controllers**, one for each ordered IPM05F. Channel A is the first single-drive target. Keep a separate hardware profile for channel B. Use Uno Q for scenario coordination, telemetry and diagnostics. Keep time-critical control local to the Nucleo boards. Dual operation on one motor is a simulation study pending independent checks. Retain G431RB support for the earlier bench. Exclude the reported faulty STEVAL-IPM15B. SNR8652M is a separate platform.
+
+[Hardware status](https://github.com/11lisov11/mic_practice/blob/main/docs/MIC_HARDWARE_STATUS_RU.md) · [Current controller and calibration work](https://github.com/11lisov11/mic_theory/blob/codex/current-basis-20261224/CODEX_TASKS_RU.md)
+
+## Research and release baseline
+
+Baseline dated `2026-05-25`
 Repository: `C:\mic_theory`
 
 ## Status
@@ -17,9 +25,9 @@ Historical strict-verified release package:
 - [VERIFY_SUBMISSION_CANDIDATE.json](C:/mic_theory/paper/ieee_2026/data/step28/20260412_postrestore_ai_3motors_release/VERIFY_SUBMISSION_CANDIDATE.json)
 - `verification_ok = true`
 
-Hardware-productization is now tracked separately:
+The earlier Uno Q prototype has its own completion criteria.
 
-- `AIR56 UNO Q` is the active hardware deployment path.
+- `AIR56 UNO Q` describes the standalone Uno Q prototype.
 - Split architecture is fixed: `STM32U585` owns realtime FOC/safety/fallback; `QRB2210/Linux` owns AI `id_ref` decisions.
 - Repository-ready as of this plan: firmware adapter contract, mock-only compile target, env-based Linux service, bridge startup checks, bridge fallback command, staged bring-up protocol.
 - Additional repo-side hardening: Stage 0 protocol loopback self-test, deploy-smoke runner, and STM32U585 adapter template.
@@ -70,6 +78,8 @@ Status on `2026-05-19` full training refresh:
 - `train_3motors_pipeline.py --step27-select` full refresh passed `3/3`; `AIR56` and `AO2` kept canonical baselines, `AL31` promoted the new fine-tuned checkpoint
 
 ## Hardware Completion Criteria
+
+These criteria apply only to the standalone Uno Q prototype. They do not qualify the two NUCLEO-G474RE channels.
 
 The `AIR56 UNO Q` board deployment counts as complete only when all items below are true.
 

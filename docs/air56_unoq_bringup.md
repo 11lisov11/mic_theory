@@ -1,5 +1,7 @@
 # AIR56 UNO Q Bring-Up Protocol
 
+> **Standalone Uno Q prototype.** This document covers the STM32U585 experiment. The [current MIC plan](https://github.com/11lisov11/mic_practice/blob/main/docs/MIC_HARDWARE_STATUS_RU.md) assigns one NUCLEO-G474RE to each IPM05F and uses Uno Q for coordination, diagnostics and logging. The prototype does not establish hardware readiness for channels A or B.
+
 This protocol is the required path before calling the AIR56 UNO Q hardware
 deployment complete. It keeps fast control on STM32U585 and uses QRB2210/Linux
 only as an AI `id_ref` decision layer.

@@ -1,6 +1,8 @@
 ﻿# AIR56 UNO Q Deploy Package
 
-This package is the AIR56 hardware-productization path for UNO Q split control.
+> **Standalone Uno Q prototype.** This document covers the STM32U585 experiment. The [current MIC plan](https://github.com/11lisov11/mic_practice/blob/main/docs/MIC_HARDWARE_STATUS_RU.md) assigns one NUCLEO-G474RE to each IPM05F and uses Uno Q for coordination, diagnostics and logging. The prototype does not establish hardware readiness for channels A or B.
+
+This package implements the earlier AIR56 split-control prototype for Uno Q.
 
 Important: in this repository `UNO Q` means the split board architecture:
 

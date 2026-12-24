@@ -1,5 +1,9 @@
 # MIC AI · Induction-drive research
 
+**MIC bench target · 24 December 2026.** Two NUCLEO-G474RE controllers are planned, one per IPM05F (A and B). Uno Q handles scenario coordination, logging and diagnostics. Start with a single channel. Dual-inverter operation is a simulation study. Hardware receipt, compatibility and timing remain unverified. The NUCLEO-G431RB build is retained as a fallback.
+
+[Hardware status](https://github.com/11lisov11/mic_practice/blob/main/docs/MIC_HARDWARE_STATUS_RU.md) · [Porting and validation tasks](CODEX_TASKS_RU.md)
+
 [Рукопись v5, PDF](https://github.com/11lisov11/mic_practice/blob/9c930fe7b2926ea4603d57231dbc0d11f9fb3b6f/docs/dissertation_2_9_3/MIC_dissertation_v5.pdf) · [Данные и сборка рукописи](https://github.com/11lisov11/mic_practice/blob/9c930fe7b2926ea4603d57231dbc0d11f9fb3b6f/docs/MIC_REVISION_V5_RU.md) · [Сравнение 600 точек](https://github.com/11lisov11/mic_practice/blob/9c930fe7b2926ea4603d57231dbc0d11f9fb3b6f/docs/dissertation_2_9_3/MIC_loss_summary_v4.csv)
 
 [Проверка +3 рад/с и разбор статей](research/mic_speed/README_RU.md) · [Парные пуски при изменении сопротивления](research/mic_speed/tracking.csv) · [Правила проверки](research/mic_speed/PROTOCOL_RU.md)
@@ -7,9 +11,9 @@
 
 [Проверка наблюдателя и потерь](research/mic_validation/) · [Текст статьи](research/mic_validation/ARTICLE_RU.md) · [Обзор работ и патентов](research/mic_validation/PRIOR_ART_RU.md)
 
-[Задачи Codex](CODEX_TASKS_RU.md) · [Токи и единицы](docs/CURRENT_BASIS_RU.md) · [Новые расчёты](research/current_basis/) · [Виртуальный стенд](research/current_basis/MIC_lab.html)
+[Токи и единицы](docs/CURRENT_BASIS_RU.md) · [Новые расчёты](research/current_basis/) · [Виртуальный стенд](research/current_basis/MIC_lab.html)
 
-Simulation, estimation and supervisory control for induction motors. This repository contains the machine models, controller comparisons, experiment protocols and publication artifacts. The companion [MIC AI Drive Bench](https://github.com/11lisov11/mic_practice) documents the STM32G431 development stand and its firmware.
+Simulation, estimation and supervisory control for induction motors. This repository contains the machine models, controller comparisons, experiment protocols and publication artifacts. The companion [MIC AI Drive Bench](https://github.com/11lisov11/mic_practice) tracks the planned hardware and preserves the earlier STM32G431 firmware.
 
 ## Research data and replication
 
@@ -24,7 +28,7 @@ The [experiment directory](experiments/) contains protocols, summaries and small
 | Supervisory flux optimization | [Three-motor benchmark package](paper/ieee_2026/data/step28/20260412_postrestore_ai_3motors_release/), [verification report](paper/ieee_2026/data/step28/20260412_postrestore_ai_3motors_release/VERIFY_SUBMISSION_CANDIDATE.json) | Software benchmark for AIR56, AL31 and AO2. The verification report records the publication-package checks for that run. |
 | Safe neural-horizon PWM | [Method and baseline audits](docs/safe_neural_horizon_pwm_research.md) | Host-side controller research, including baseline strength and algorithm-identity checks. |
 
-The coded-PWM results are simulations with prescribed motion and synthetic observation channels. Hardware and safety validation are separate milestones. The [Uno Q deployment prototype](docs/air56_unoq_bringup.md) describes a different architecture from the G431 bench.
+The coded-PWM results are simulations with prescribed motion and synthetic observation channels. Hardware and safety validation are separate milestones. The [Uno Q deployment prototype](docs/air56_unoq_bringup.md) describes a separate STM32U585 experiment. Its results do not validate either G474RE channel.
 
 ## Reproduce a small experiment
 
